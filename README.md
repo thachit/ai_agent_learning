@@ -2,6 +2,8 @@
 
 A 6-week practical repository for learning about **AI Agents**, from basic to advanced concepts, including popular frameworks such as OpenAI Agents SDK, CrewAI, LangGraph, Autogen, and MCP.
 
+Course: https://www.udemy.com/share/10dasB3@AwLOI8WzCopEqS0BoKOut3tfANOpzaXX9049toZ5CUwQEpJ0InNzcJJBUCZINn8G/
+
 ---
 
 ## Project Structure
