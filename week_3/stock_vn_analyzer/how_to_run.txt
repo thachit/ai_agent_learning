@@ -1,3 +1,0 @@
-cd first_ai_agent/week_3/stock_vn_analyzer
-source .venv/bin/activate
-python src/stock_vn_analyzer/main.py
