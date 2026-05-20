@@ -1,0 +1,541 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Skip to main content":
+      - /url: "#site-main"
+    - generic [ref=e9]:
+      - navigation "Quick links" [ref=e11]:
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - link "Subscribe" [ref=e14] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/subscribe
+          - listitem [ref=e15]:
+            - link "Sustainability" [ref=e16] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/feature/sustainability
+          - listitem [ref=e17]:
+            - link "Good Food Shows" [ref=e18] [cursor=pointer]:
+              - /url: https://www.goodfoodshow.com/summer/?utm_source=bbcgoodfood.com&utm_medium=referral&utm_campaign=eyebrowbanner
+          - listitem [ref=e19]:
+            - link "GF x Gousto" [ref=e20] [cursor=pointer]:
+              - /url: https://cook.gousto.co.uk/goodfood/?utm_source=goodfood&utm_medium=email&utm_campaign=goodfood&?promo_code=GOODFOOD50
+          - listitem [ref=e21]:
+            - link "Download our app" [ref=e22] [cursor=pointer]:
+              - /url: https://immediate.onelink.me/OQap?af_xp=custom&pid=website&c=homepage_eyebrow&is_may26_nutracheck_retargeting=true&af_reengagement_window=30d&af_dp=bbcgoodfood%3A%2F%2F
+          - listitem [ref=e23]:
+            - link "GF x Laithwaites Wine" [ref=e24] [cursor=pointer]:
+              - /url: https://www.laithwaites.co.uk/partnerships/goodfood?cid=PRT/8715001/goodfood/GFEYENAV&/partner&/20251015&/LW&utm_medium=PRT&utm_source=gf&utm_campaign=GFEYENAV
+      - navigation "Account" [ref=e27]:
+        - list [ref=e28]:
+          - listitem [ref=e29]:
+            - img [ref=e31]
+          - listitem [ref=e33]:
+            - link "Sign in" [ref=e34] [cursor=pointer]:
+              - /url: /api/auth/login
+          - listitem [ref=e35]:
+            - link "Register" [ref=e36] [cursor=pointer]:
+              - /url: /api/auth/signup
+    - link "Good Food logo in black" [ref=e43] [cursor=pointer]:
+      - /url: https://www.bbcgoodfood.com
+      - img "Good Food logo in black" [ref=e45]
+    - navigation "Main" [ref=e47]:
+      - generic [ref=e48]:
+        - menubar [ref=e49]:
+          - menuitem "Recipes" [ref=e50] [cursor=pointer]:
+            - generic [ref=e51]: Recipes
+            - img [ref=e53]
+          - menuitem "Health" [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: Health
+            - img [ref=e58]
+          - menuitem "What to buy" [ref=e60] [cursor=pointer]:
+            - generic [ref=e61]: What to buy
+            - img [ref=e63]
+          - menuitem "Budget" [ref=e65] [cursor=pointer]:
+            - generic [ref=e66]: Budget
+            - img [ref=e68]
+          - menuitem "Baking" [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]: Baking
+          - menuitem "Subscribe" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: Subscribe
+        - search [ref=e75]:
+          - generic [ref=e76]:
+            - generic [ref=e77]: Search
+            - generic [ref=e79]:
+              - img [ref=e82]
+              - textbox "Search" [ref=e84]:
+                - /placeholder: Search recipes...
+    - main [ref=e86]:
+      - generic [ref=e87]:
+        - navigation "Breadcrumb" [ref=e88]:
+          - list [ref=e89]:
+            - listitem [ref=e90]:
+              - link "Home" [ref=e91] [cursor=pointer]:
+                - /url: https://www.bbcgoodfood.com:443
+            - listitem [ref=e92]:
+              - img [ref=e94]
+              - link "Recipes" [ref=e96] [cursor=pointer]:
+                - /url: https://www.bbcgoodfood.com/recipes
+            - listitem [ref=e97]:
+              - img [ref=e99]
+              - generic [ref=e101]: Banoffee pie
+        - generic [ref=e103]:
+          - img "Banoffee pie" [ref=e110]
+          - banner [ref=e111]:
+            - heading "Banoffee pie" [level=1] [ref=e113]
+            - list [ref=e116]:
+              - listitem [ref=e117]:
+                - link "Miriam Nice" [ref=e118] [cursor=pointer]:
+                  - /url: /author/miriamnice
+            - generic [ref=e120]:
+              - button "Save recipe" [ref=e121] [cursor=pointer]:
+                - generic [ref=e123]:
+                  - img [ref=e125]
+                  - generic [ref=e127]: Save recipe
+              - button "Manage Collections":
+                - img [ref=e130] [cursor=pointer]
+            - generic [ref=e132]:
+              - generic [ref=e133]:
+                - strong [ref=e135]: Serves 8 - 10
+                - strong [ref=e137]: Easy
+              - generic [ref=e138]:
+                - generic [ref=e139]:
+                  - text: "Prep:"
+                  - strong [ref=e140]:
+                    - time [ref=e142]: 30 mins
+                - generic [ref=e143]:
+                  - text: "Cook:"
+                  - strong [ref=e144]:
+                    - generic [ref=e145]:
+                      - time [ref=e146]: 30 mins
+                      - text: "-"
+                      - time [ref=e147]: 35 mins
+            - generic [ref=e150]:
+              - link "rating" [ref=e151] [cursor=pointer]:
+                - /url: "#rating"
+                - generic "rating" [ref=e153]:
+                  - generic [ref=e154]:
+                    - img [ref=e156]
+                    - img [ref=e159]
+                    - img [ref=e162]
+                    - img [ref=e165]
+                    - img [ref=e168]
+                  - generic [ref=e170]: A star rating of 4.8 out of 5.
+                  - generic [ref=e171]: 16 ratings
+                  - generic [ref=e172]: Rate
+              - generic [ref=e173]:
+                - generic [ref=e174]: loading...
+                - img [ref=e175]
+            - paragraph [ref=e181]: An easy family favourite with buttery pastry and sweet dulce de leche. We recommend a generous dollop of cream to serve
+            - button "Print" [ref=e182] [cursor=pointer]:
+              - generic [ref=e183]:
+                - img [ref=e185]
+                - text: Print
+        - main [ref=e187]:
+          - link "Skip to ingredients":
+            - /url: "#ingredients-list"
+          - generic [ref=e188]:
+            - generic [ref=e190]:
+              - button "Alternatives" [ref=e191] [cursor=pointer]:
+                - generic [ref=e192]: Alternatives
+              - button "Complete the dish" [ref=e193] [cursor=pointer]:
+                - generic [ref=e194]: Complete the dish
+            - generic [ref=e196]: Loading...
+          - generic [ref=e197]:
+            - generic [ref=e199]:
+              - generic [ref=e202]:
+                - generic [ref=e203]:
+                  - generic [ref=e204]:
+                    - heading "Ingredients" [level=2] [ref=e205]:
+                      - button "Ingredients" [ref=e206] [cursor=pointer]
+                    - heading "Nutrition" [level=2] [ref=e207]:
+                      - button "Nutrition" [ref=e208] [cursor=pointer]
+                  - generic [ref=e211]:
+                    - list [ref=e213]:
+                      - listitem [ref=e214]:
+                        - text: "4"
+                        - link "bananas" [ref=e215] [cursor=pointer]:
+                          - /url: /glossary/banana-glossary
+                        - generic [ref=e216]: sliced
+                      - listitem [ref=e217]:
+                        - text: 394g
+                        - link "caramel" [ref=e218] [cursor=pointer]:
+                          - /url: /glossary/caramel-glossary
+                        - generic [ref=e219]: or dulce de leche
+                      - listitem [ref=e220]:
+                        - text: 300ml
+                        - link "double cream" [ref=e221] [cursor=pointer]:
+                          - /url: /glossary/cream-glossary
+                      - listitem [ref=e222]:
+                        - link "dark chocolate" [ref=e223] [cursor=pointer]:
+                          - /url: /glossary/dark-chocolate-glossary
+                        - generic [ref=e224]: (optional)
+                    - generic [ref=e225]:
+                      - heading "For the pastry" [level=3] [ref=e226]
+                      - list [ref=e227]:
+                        - listitem [ref=e228]:
+                          - text: 100g
+                          - link "butter" [ref=e229] [cursor=pointer]:
+                            - /url: /glossary/butter-glossary
+                          - generic [ref=e230]: chilled (plus extra for greasing)
+                        - listitem [ref=e231]:
+                          - text: 200g
+                          - link "plain flour" [ref=e232] [cursor=pointer]:
+                            - /url: /glossary/flour-glossary
+                        - listitem [ref=e233]:
+                          - text: "1"
+                          - link "medium egg" [ref=e234] [cursor=pointer]:
+                            - /url: /glossary/egg-glossary
+                          - generic [ref=e235]: separated
+                        - listitem [ref=e236]:
+                          - text: 1 tbsp
+                          - link "golden caster sugar" [ref=e237] [cursor=pointer]:
+                            - /url: /glossary/sugar-glossary
+                    - generic [ref=e242]:
+                      - text: Keep the screen awake with cook mode on the
+                      - link "Good Food app." [ref=e243] [cursor=pointer]:
+                        - /url: https://immediate.onelink.me/OQap?af_xp=custom&pid=website&c=ingredients_CTA&is_retargeting=true&af_reengagement_window=30d&af_dp=bbcgoodfood%3A%2F%2F
+                - generic [ref=e247]: Ad
+                - generic [ref=e249]:
+                  - heading "Method" [level=2] [ref=e250]
+                  - list [ref=e251]:
+                    - listitem [ref=e252]:
+                      - heading "step 1" [level=3] [ref=e253]
+                      - paragraph [ref=e255]: Start by making the pastry case. Put the butter and flour in a food processor and pulse until it resembles fresh breadcrumbs. Add the yolk of the egg and the sugar and pulse again until mixed through then, add a tbsp at a time of very cold water pulsing the processor after each addition. Stop adding water as soon as the dough starts to come together as one piece.
+                    - listitem [ref=e256]:
+                      - heading "step 2" [level=3] [ref=e257]
+                      - paragraph [ref=e259]: Remove the dough from the processor and continue to bring together by kneading gently with your hands. Once you have a smooth ball of dough wrap it tightly in cling film and chill in the fridge for 30mins.
+                    - listitem [ref=e260]:
+                      - heading "step 3" [level=3] [ref=e261]
+                      - paragraph [ref=e263]: Heat oven to 190C/170C/gas 4 and grease a 23cm loose bottomed fluted tart tin. Roll out the chilled pastry on a lightly floured surface and use it to line the tin. Leave about half a cm of pastry proud of the edge of the tin - snipping it to length with kitchen scissors.
+                    - listitem [ref=e264]:
+                      - heading "step 4" [level=3] [ref=e265]
+                      - paragraph [ref=e267]: Line the base with a piece of baking parchment and weigh it down with baking beans or uncooked rice. Bake for 15 mins then remove the paper and beans and brush the pastry surface with beaten egg white. Return to the oven for a further 15-20 mins or until crisp, golden and cooked through. Leave to cool completely (can be done a day ahead).
+                    - listitem [ref=e268]:
+                      - heading "step 5" [level=3] [ref=e269]
+                      - paragraph [ref=e271]: Spread half of the caramel on the case of the pastry case and layer the sliced bananas on top. Cover with the rest of the caramel and place in the fridge.
+                    - listitem [ref=e272]:
+                      - heading "step 6" [level=3] [ref=e273]
+                      - paragraph [ref=e275]: Whip the cream until billowy thick and spoon it over the top of the tart. To serve finely grate over a 1-2 pieces of dark chocolate to garnish.
+              - heading "Sponsored content" [level=2] [ref=e276]
+              - generic [ref=e278]:
+                - heading "Comments, questions and tips" [level=2] [ref=e279]
+                - generic [ref=e283]:
+                  - heading "Rate this recipe" [level=3] [ref=e284]
+                  - group "What is your star rating out of 5?" [ref=e285]:
+                    - generic [ref=e286]: What is your star rating out of 5?
+                    - generic [ref=e287] [cursor=pointer]:
+                      - generic [ref=e288]: 1 star out of 5
+                      - radio "1 star out of 5" [ref=e289]
+                      - img [ref=e291]
+                    - generic [ref=e293] [cursor=pointer]:
+                      - generic [ref=e294]: 2 stars out of 5
+                      - radio "2 stars out of 5" [ref=e295]
+                      - img [ref=e297]
+                    - generic [ref=e299] [cursor=pointer]:
+                      - generic [ref=e300]: 3 stars out of 5
+                      - radio "3 stars out of 5" [ref=e301]
+                      - img [ref=e303]
+                    - generic [ref=e305] [cursor=pointer]:
+                      - generic [ref=e306]: 4 stars out of 5
+                      - radio "4 stars out of 5" [ref=e307]
+                      - img [ref=e309]
+                    - generic [ref=e311] [cursor=pointer]:
+                      - generic [ref=e312]: 5 stars out of 5
+                      - radio "5 stars out of 5" [ref=e313]
+                      - img [ref=e315]
+                - generic [ref=e320]:
+                  - heading "Choose the type of message you'd like to post" [level=3] [ref=e321]
+                  - group "Choose the type of message you'd like to post" [ref=e322]:
+                    - generic [ref=e323]: Choose the type of message you'd like to post
+                    - generic [ref=e324] [cursor=pointer]:
+                      - radio "Comment" [ref=e325]
+                      - generic [ref=e326]:
+                        - img [ref=e328]
+                        - generic [ref=e330]: Comment
+                    - generic [ref=e331] [cursor=pointer]:
+                      - radio "Question" [ref=e332]
+                      - generic [ref=e333]:
+                        - img [ref=e335]
+                        - generic [ref=e337]: Question
+                    - generic [ref=e338] [cursor=pointer]:
+                      - radio "Tip" [ref=e339]
+                      - generic [ref=e340]:
+                        - img [ref=e342]
+                        - generic [ref=e344]: Tip
+                - generic [ref=e345]:
+                  - heading "Overall rating" [level=3] [ref=e346]
+                  - generic "rating" [ref=e348]:
+                    - generic [ref=e349]:
+                      - img [ref=e351]
+                      - img [ref=e354]
+                      - img [ref=e357]
+                      - img [ref=e360]
+                      - img [ref=e363]
+                    - generic [ref=e365]: A star rating of 4.8 out of 5.
+                    - generic [ref=e366]: 16 ratings
+            - generic [ref=e392]:
+              - generic [ref=e397]: Ad
+              - generic [ref=e404]: Ad
+              - generic [ref=e407]:
+                - generic [ref=e409]:
+                  - link "Subscribe to Good Food All Access" [ref=e410] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/subscribe/?utm_medium=brandsite&utm_source=brandsite&utm_content=sidebar-widget&utm_campaign=c-airfryer-incentive-may-2026
+                    - img "Subscribe to Good Food All Access" [ref=e414]
+                  - generic [ref=e415]:
+                    - link "Get 1 year of Good Food All Access + a free air fryer for £59.99" [ref=e416] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/subscribe/?utm_medium=brandsite&utm_source=brandsite&utm_content=sidebar-widget&utm_campaign=c-airfryer-incentive-may-2026
+                      - heading "Get 1 year of Good Food All Access + a free air fryer for £59.99" [level=2] [ref=e417]
+                    - generic [ref=e418]: Get 1 year of Good Food All Access, plus, for a limited time only, receive a Tower 7L Vortx Air Fryer –subscribe now for just £59.99. With recipes and kit working together, everyday cooking becomes simple, quick and full of flavour.
+                    - button "Subscribe now" [ref=e419] [cursor=pointer]:
+                      - generic [ref=e420]: Subscribe now
+                - generic [ref=e421]: Loading...
+              - generic [ref=e427]: Ad
+          - generic [ref=e429]:
+            - generic [ref=e430]: Loading...
+            - heading "Sponsored content" [level=2] [ref=e431]
+            - generic [ref=e432]: Loading...
+    - generic [ref=e438]:
+      - article [ref=e440]:
+        - link "View Explore our recipe app" [ref=e443] [cursor=pointer]:
+          - /url: https://immediate.onelink.me/OQap/0z02hljc
+          - img "Good Food App Footer Prepped Not Processed" [ref=e447]
+        - generic [ref=e448]:
+          - link "Explore our recipe app" [ref=e449] [cursor=pointer]:
+            - /url: https://immediate.onelink.me/OQap/0z02hljc
+            - heading "Explore our recipe app" [level=4] [ref=e450]
+          - paragraph [ref=e452]: Subscribe now and get access to exclusive recipes, meal plans, podcasts and more.
+          - button "Try today" [ref=e453] [cursor=pointer]:
+            - generic [ref=e454]: Try today
+      - article [ref=e456]:
+        - 'link "View All Access subscription: Magazine &amp; App" [ref=e459] [cursor=pointer]':
+          - /url: https://www.bbcgoodfood.com/subscribe/?utm_medium=brandsite&utm_source=brandsite&utm_content=homepage-widget&utm_campaign=c-airfryer-incentive-may-2026
+          - img "SM00264_AllAccess-brandsite footer Widget-Hosting-180x180" [ref=e463]
+        - generic [ref=e464]:
+          - 'link "All Access subscription: Magazine & App" [ref=e465] [cursor=pointer]':
+            - /url: https://www.bbcgoodfood.com/subscribe/?utm_medium=brandsite&utm_source=brandsite&utm_content=homepage-widget&utm_campaign=c-airfryer-incentive-may-2026
+            - 'heading "All Access subscription: Magazine & App" [level=4] [ref=e466]'
+          - paragraph [ref=e468]: Good Food magazine and our award winning app in one simple subscription. Now from £3.17 per month
+          - button "Subscribe today" [ref=e469] [cursor=pointer]:
+            - generic [ref=e470]: Subscribe today
+      - article [ref=e472]:
+        - link "View Podcast" [ref=e475] [cursor=pointer]:
+          - /url: https://www.bbcgoodfood.com/feature/podcasts
+          - img "Good Food Podcast with Samuel Goldsmith cover" [ref=e479]
+        - generic [ref=e480]:
+          - link "Podcast" [ref=e481] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/feature/podcasts
+            - heading "Podcast" [level=4] [ref=e482]
+          - paragraph [ref=e484]: Our food team shares tips, techniques and their all-time favourite recipes in our lively weekly podcast.
+          - button "More" [ref=e485] [cursor=pointer]:
+            - generic [ref=e486]: More
+    - contentinfo [ref=e487]:
+      - generic [ref=e489]:
+        - link "Good Food logo in white colour" [ref=e491] [cursor=pointer]:
+          - /url: https://www.bbcgoodfood.com
+          - img "Good Food logo in white colour" [ref=e493]
+        - list [ref=e495]:
+          - listitem [ref=e496]:
+            - link "Visit us on Facebook" [ref=e497] [cursor=pointer]:
+              - /url: https://www.facebook.com/goodfoodeveryday
+              - generic [ref=e498]:
+                - generic [ref=e499]: Visit us on Facebook
+                - img [ref=e502]
+          - listitem [ref=e504]:
+            - link "Visit us on Twitter" [ref=e505] [cursor=pointer]:
+              - /url: https://twitter.com/@BBCgoodfood
+              - generic [ref=e506]:
+                - generic [ref=e507]: Visit us on Twitter
+                - img [ref=e510]
+          - listitem [ref=e512]:
+            - link "Visit us on Instagram" [ref=e513] [cursor=pointer]:
+              - /url: https://www.instagram.com/goodfoodeveryday
+              - generic [ref=e514]:
+                - generic [ref=e515]: Visit us on Instagram
+                - img [ref=e518]
+          - listitem [ref=e520]:
+            - link "Visit us on Pinterest" [ref=e521] [cursor=pointer]:
+              - /url: http://uk.pinterest.com/goodfood
+              - generic [ref=e522]:
+                - generic [ref=e523]: Visit us on Pinterest
+                - img [ref=e526]
+          - listitem [ref=e528]:
+            - link "Visit us on Youtube" [ref=e529] [cursor=pointer]:
+              - /url: https://www.youtube.com/@GoodFood
+              - generic [ref=e530]:
+                - generic [ref=e531]: Visit us on Youtube
+                - img [ref=e534]
+          - listitem [ref=e536]:
+            - link "Visit us on Tiktok" [ref=e537] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@goodfood
+              - generic [ref=e538]:
+                - generic [ref=e539]: Visit us on Tiktok
+                - img [ref=e542]
+          - listitem [ref=e544]:
+            - link "Visit us on Rss" [ref=e545] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/feed/atom/
+              - generic [ref=e546]:
+                - generic [ref=e547]: Visit us on Rss
+                - img [ref=e550]
+      - generic [ref=e553]:
+        - list [ref=e555]:
+          - listitem [ref=e556]:
+            - link "About us" [ref=e557] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/about-bbc-good-food
+          - listitem [ref=e558]:
+            - link "Contact Us" [ref=e559] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/contact-us
+          - listitem [ref=e560]:
+            - link "Privacy Queries" [ref=e561] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/privacy-policy-form
+          - listitem [ref=e562]:
+            - link "Privacy Policy" [ref=e563] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/privacy/
+          - listitem [ref=e564]:
+            - link "Terms & Conditions" [ref=e565] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/terms-and-conditions/
+          - listitem [ref=e566]:
+            - link "Cookies Policy" [ref=e567] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/cookies/
+          - listitem [ref=e568]:
+            - link "Complaints escalation" [ref=e569] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/complaints-escalation/
+          - listitem [ref=e570]:
+            - link "Advertise" [ref=e571] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/brands/bbc-good-food-magazine/#advertising
+          - listitem [ref=e572]:
+            - link "Accessibility" [ref=e573] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/accessibility/
+          - listitem [ref=e574]:
+            - link "Sustainability" [ref=e575] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/feature/sustainability
+          - listitem [ref=e576]:
+            - link "AI Policy" [ref=e577] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/genai/
+          - listitem [ref=e578]:
+            - link "Manage Privacy Settings" [ref=e579] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e580]:
+          - link "Immediate company logo in white" [ref=e582] [cursor=pointer]:
+            - /url: https://www.immediate.co.uk
+            - img "Immediate company logo in white" [ref=e586]
+          - generic [ref=e587]:
+            - generic [ref=e588]: This website is owned and published by Immediate Media Company Limited. The domain name is used under licence from BBC Studios Distribution Limited.
+            - generic [ref=e589]: © Immediate 2026
+      - list [ref=e592]:
+        - listitem [ref=e593]:
+          - link "Nutracheck.co.uk" [ref=e594] [cursor=pointer]:
+            - /url: https://www.nutracheck.co.uk/Home?utm_source=goodfood&utm_medium=footer&utm_campaign=gf-footer
+        - listitem [ref=e595]:
+          - link "OliveMagazine.com" [ref=e596] [cursor=pointer]:
+            - /url: https://www.olivemagazine.com
+        - listitem [ref=e597]:
+          - link "GoodFoodShow.com" [ref=e598] [cursor=pointer]:
+            - /url: https://www.goodfoodshow.com/summer/?utm_source=bbcgoodfood.com&utm_medium=referral&utm_campaign=footer
+        - listitem [ref=e599]:
+          - link "RadioTimes.com" [ref=e600] [cursor=pointer]:
+            - /url: https://www.radiotimes.com
+        - listitem [ref=e601]:
+          - link "HistoryExtra.com" [ref=e602] [cursor=pointer]:
+            - /url: https://www.historyextra.com
+        - listitem [ref=e603]:
+          - link "GardenersWorld.com" [ref=e604] [cursor=pointer]:
+            - /url: https://www.gardenersworld.com
+        - listitem [ref=e605]:
+          - link "MadeForMums.com" [ref=e606] [cursor=pointer]:
+            - /url: https://www.madeformums.com
+      - list [ref=e609]:
+        - listitem [ref=e610]:
+          - link "Barbecue" [ref=e611] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/barbecue-collections
+        - listitem [ref=e612]:
+          - link "Dietary needs" [ref=e613] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dietary-needs-collections
+        - listitem [ref=e614]:
+          - link "Healthy eating" [ref=e615] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/healthy-eating-collections
+        - listitem [ref=e616]:
+          - link "Seasonal" [ref=e617] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/seasonal-food-collections
+        - listitem [ref=e618]:
+          - link "Bread, pastry & cakes" [ref=e619] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/bread-pastry-cake-collections
+        - listitem [ref=e620]:
+          - link "Dinner ideas" [ref=e621] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dinner-idea-collections
+        - listitem [ref=e622]:
+          - link "Nuts & seeds" [ref=e623] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/nuts-and-seeds-collections
+        - listitem [ref=e624]:
+          - link "Soups" [ref=e625] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/soup-collections
+        - listitem [ref=e626]:
+          - link "Breakfast" [ref=e627] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/breakfast-collections
+        - listitem [ref=e628]:
+          - link "Dinner party" [ref=e629] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dinner-party-collections
+        - listitem [ref=e630]:
+          - link "Poultry" [ref=e631] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/poultry-collections
+        - listitem [ref=e632]:
+          - link "Special occasions" [ref=e633] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/special-occasion-collections
+        - listitem [ref=e634]:
+          - link "Casserole & slow cooker" [ref=e635] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/casserole-slow-cooker-collections
+        - listitem [ref=e636]:
+          - link "Drinks" [ref=e637] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/drinks-collections
+        - listitem [ref=e638]:
+          - link "Pulses & grains" [ref=e639] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/pulses-and-grains-collections
+        - listitem [ref=e640]:
+          - link "Sweet treats" [ref=e641] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/sweet-treat-collections
+        - listitem [ref=e642]:
+          - link "Cheese" [ref=e643] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/cheese-collections
+        - listitem [ref=e644]:
+          - link "Easter" [ref=e645] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/all-easter-collections
+        - listitem [ref=e646]:
+          - link "Quick & easy budget meals" [ref=e647] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/easy-and-budget-collections
+        - listitem [ref=e648]:
+          - link "Vegan" [ref=e649] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/vegan-collections
+        - listitem [ref=e650]:
+          - link "Christmas" [ref=e651] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/christmas-collections
+        - listitem [ref=e652]:
+          - link "Family friendly" [ref=e653] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/family-friendly-collections
+        - listitem [ref=e654]:
+          - link "Red meat & game" [ref=e655] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/red-meat-and-game-collections
+        - listitem [ref=e656]:
+          - link "Vegetables" [ref=e657] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/vegetable-collections
+        - listitem [ref=e658]:
+          - link "Cuisine" [ref=e659] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/cuisine-collections
+        - listitem [ref=e660]:
+          - link "Fish & seafood" [ref=e661] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/fish-seafood-collections
+        - listitem [ref=e662]:
+          - link "Religious events" [ref=e663] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/religious-events-collections
+        - listitem [ref=e664]:
+          - link "Vegetarian" [ref=e665] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/vegetarian-collections
+        - listitem [ref=e666]:
+          - link "Desserts" [ref=e667] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dessert-collections
+        - listitem [ref=e668]:
+          - link "Fruit" [ref=e669] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/fruit-collections
+        - listitem [ref=e670]:
+          - link "Salads" [ref=e671] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/collection/salad-collections
+        - listitem [ref=e672]:
+          - link "US recipes" [ref=e673] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/us
+  - alert [ref=e674]

@@ -1,0 +1,291 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Hugging Face's logo Hugging Face" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Hugging Face's logo" [ref=e8]
+          - generic [ref=e9]: Hugging Face
+        - generic [ref=e10]:
+          - textbox "Search models, datasets, users..." [ref=e11]
+          - img [ref=e12]
+      - navigation "Main" [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Models" [ref=e17] [cursor=pointer]:
+              - /url: /models
+              - img [ref=e18]
+              - text: Models
+          - listitem [ref=e22]:
+            - link "Datasets" [ref=e23] [cursor=pointer]:
+              - /url: /datasets
+              - img [ref=e24]
+              - text: Datasets
+          - listitem [ref=e29]:
+            - link "Spaces" [ref=e30] [cursor=pointer]:
+              - /url: /spaces
+              - img [ref=e31]
+              - text: Spaces
+          - listitem [ref=e35]:
+            - link "Docs" [ref=e36] [cursor=pointer]:
+              - /url: /docs
+              - img [ref=e37]
+              - text: Docs
+          - listitem [ref=e41]:
+            - link "Pricing" [ref=e42] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e43]:
+            - button [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+          - listitem [ref=e51]:
+            - separator [ref=e52]
+          - listitem [ref=e53]:
+            - link "Log In" [ref=e54] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e55]:
+            - link "Sign Up" [ref=e56] [cursor=pointer]:
+              - /url: /join
+  - main [ref=e57]:
+    - generic [ref=e60]:
+      - heading "ttkn / vietnamese-finance like 0" [level=1] [ref=e61]:
+        - generic [ref=e62]:
+          - link [ref=e66] [cursor=pointer]:
+            - /url: /ttkn
+          - link "ttkn" [ref=e70] [cursor=pointer]:
+            - /url: /ttkn
+          - generic [ref=e71]: /
+        - generic [ref=e72]:
+          - link "vietnamese-finance" [ref=e73] [cursor=pointer]:
+            - /url: /ttkn/vietnamese-finance
+          - button "Copy model name to clipboard" [ref=e74] [cursor=pointer]:
+            - img [ref=e75]
+        - generic [ref=e79]:
+          - button "like" [ref=e80] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e83]: like
+          - button "0" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - link "Transformers" [ref=e86] [cursor=pointer]:
+          - /url: /models?library=transformers
+          - generic [ref=e87]:
+            - img [ref=e88]
+            - generic [ref=e99]: Transformers
+        - link "Safetensors" [ref=e100] [cursor=pointer]:
+          - /url: /models?library=safetensors
+          - generic [ref=e101]:
+            - img [ref=e102]
+            - generic [ref=e104]: Safetensors
+        - link "English" [ref=e105] [cursor=pointer]:
+          - /url: /models?language=en
+          - generic [ref=e106]:
+            - img [ref=e107]
+            - generic [ref=e109]: English
+        - link "text-generation-inference" [ref=e110] [cursor=pointer]:
+          - /url: /models?other=text-generation-inference
+          - generic [ref=e111]:
+            - img [ref=e112]
+            - generic [ref=e117]: text-generation-inference
+        - link "unsloth" [ref=e118] [cursor=pointer]:
+          - /url: /models?other=unsloth
+          - generic [ref=e119]:
+            - img [ref=e120]
+            - generic [ref=e122]: unsloth
+        - link "qwen2" [ref=e123] [cursor=pointer]:
+          - /url: /models?other=qwen2
+          - generic [ref=e125]: qwen2
+        - link "trl" [ref=e126] [cursor=pointer]:
+          - /url: /models?other=trl
+          - generic [ref=e127]:
+            - img [ref=e128]
+            - generic [ref=e131]: trl
+        - 'button "License: apache-2.0" [ref=e133] [cursor=pointer]':
+          - generic [ref=e135]:
+            - img [ref=e136]
+            - generic [ref=e138]: "License:"
+            - generic [ref=e139]: apache-2.0
+      - generic [ref=e141]:
+        - generic [ref=e142]:
+          - link "Model card" [ref=e143] [cursor=pointer]:
+            - /url: /ttkn/vietnamese-finance
+            - img [ref=e144]
+            - text: Model card
+          - link "Files xet" [ref=e148] [cursor=pointer]:
+            - /url: /ttkn/vietnamese-finance/tree/main
+            - img [ref=e149]
+            - generic [ref=e152]: Files
+            - generic [ref=e155]:
+              - img [ref=e156]
+              - generic [ref=e159]: xet
+          - link "Community" [ref=e160] [cursor=pointer]:
+            - /url: /ttkn/vietnamese-finance/discussions
+            - img [ref=e161]
+            - text: Community
+        - generic [ref=e164]:
+          - button [ref=e167] [cursor=pointer]:
+            - img [ref=e168]
+          - generic [ref=e172]:
+            - button "Deploy" [ref=e174] [cursor=pointer]:
+              - img [ref=e175]
+              - text: Deploy
+              - img [ref=e178]
+            - dialog
+          - generic [ref=e180]:
+            - button "Use this model" [ref=e181] [cursor=pointer]:
+              - img [ref=e182]
+              - text: Use this model
+              - img [ref=e184]
+            - navigation [ref=e186]:
+              - heading "Instructions to use ttkn/vietnamese-finance with libraries, inference providers, notebooks, and local apps. Follow these links to get started." [level=3] [ref=e187]
+              - list [ref=e188]:
+                - listitem [ref=e189]: Libraries
+                - listitem [ref=e190]:
+                  - link "Transformers" [ref=e191] [cursor=pointer]:
+                    - /url: /ttkn/vietnamese-finance?library=transformers
+                    - img [ref=e192]
+                    - generic: Transformers
+                  - paragraph [ref=e203]: "How to use ttkn/vietnamese-finance with Transformers:"
+                  - generic [ref=e204]: "# Load model directly from transformers import AutoModel model = AutoModel.from_pretrained(\"ttkn/vietnamese-finance\", dtype=\"auto\")"
+                - listitem [ref=e205]: Notebooks
+                - listitem [ref=e206]:
+                  - link "Google Colab" [ref=e207] [cursor=pointer]:
+                    - /url: /ttkn/vietnamese-finance/colab
+                    - img [ref=e208]
+                    - generic: Google Colab
+                - listitem [ref=e214]:
+                  - link "Kaggle" [ref=e215] [cursor=pointer]:
+                    - /url: /ttkn/vietnamese-finance/kaggle
+                    - img [ref=e216]
+                    - generic: Kaggle
+                - listitem [ref=e219]:
+                  - generic [ref=e220]: Local Apps
+                  - link "Set up your favorite local applications" [ref=e221] [cursor=pointer]:
+                    - /url: /settings/local-apps#local-apps
+                    - img [ref=e222]
+                - listitem [ref=e224]:
+                  - link "Unsloth Studio new" [ref=e225] [cursor=pointer]:
+                    - /url: /ttkn/vietnamese-finance?local-app=unsloth
+                    - img [ref=e226]
+                    - generic: Unsloth Studio
+                    - generic [ref=e228]: new
+                  - paragraph [ref=e229]: "How to use ttkn/vietnamese-finance with Unsloth Studio:"
+                  - heading "Install Unsloth Studio (macOS, Linux, WSL)" [level=5] [ref=e230]
+                  - generic [ref=e231]: "curl -fsSL https://unsloth.ai/install.sh | sh # Run unsloth studio unsloth studio -H 0.0.0.0 -p 8888 # Then open http://localhost:8888 in your browser # Search for ttkn/vietnamese-finance to start chatting"
+                  - heading "Install Unsloth Studio (Windows)" [level=5] [ref=e232]
+                  - generic [ref=e233]: "irm https://unsloth.ai/install.ps1 | iex # Run unsloth studio unsloth studio -H 0.0.0.0 -p 8888 # Then open http://localhost:8888 in your browser # Search for ttkn/vietnamese-finance to start chatting"
+                  - heading "Using HuggingFace Spaces for Unsloth" [level=5] [ref=e234]
+                  - generic [ref=e235]: "# No setup required # Open https://huggingface.co/spaces/unsloth/studio in your browser # Search for ttkn/vietnamese-finance to start chatting"
+                  - heading "Load model with FastModel" [level=5] [ref=e236]
+                  - generic [ref=e237]: pip install unsloth from unsloth import FastModel model, tokenizer = FastModel.from_pretrained( model_name="ttkn/vietnamese-finance", max_seq_length=2048, )
+    - generic [ref=e238]:
+      - generic [ref=e240]:
+        - button [ref=e246] [cursor=pointer]:
+          - img [ref=e247]
+        - generic [ref=e249]:
+          - heading "Uploaded model" [level=1] [ref=e250]:
+            - link [ref=e251] [cursor=pointer]:
+              - /url: "#uploaded--model"
+              - img [ref=e253]
+            - generic [ref=e255]: Uploaded model
+          - list [ref=e256]:
+            - listitem [ref=e257]:
+              - strong [ref=e258]: "Developed by:"
+              - text: ttkn
+            - listitem [ref=e259]:
+              - strong [ref=e260]: "License:"
+              - text: apache-2.0
+            - listitem [ref=e261]:
+              - strong [ref=e262]: "Finetuned from model :"
+              - text: unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+          - paragraph [ref=e263]:
+            - text: This qwen2 model was trained 2x faster with
+            - link "Unsloth" [ref=e264] [cursor=pointer]:
+              - /url: https://github.com/unslothai/unsloth
+          - paragraph [ref=e265]:
+            - link [ref=e266] [cursor=pointer]:
+              - /url: https://github.com/unslothai/unsloth
+              - img [ref=e267]
+      - generic [ref=e268]:
+        - generic [ref=e270]:
+          - term [ref=e271]: Downloads last month
+          - definition [ref=e272]:
+            - generic "Downloads are not tracked for this repo." [ref=e273]:
+              - paragraph [ref=e274]: "-"
+          - definition [ref=e275]:
+            - generic [ref=e276]:
+              - text: Downloads are not tracked for this model.
+              - link "How to track" [ref=e277] [cursor=pointer]:
+                - /url: https://huggingface.co/docs/hub/models-download-stats
+                - text: How to track
+                - img [ref=e278]
+        - generic [ref=e285]:
+          - generic [ref=e286]:
+            - img [ref=e287]
+            - generic [ref=e289]: Inference Providers
+            - link "NEW" [ref=e290] [cursor=pointer]:
+              - /url: https://huggingface.co/docs/inference-providers
+          - generic [ref=e291]:
+            - generic [ref=e292]: This model isn't deployed by any Inference Provider.
+            - link "🙋 Ask for provider support" [ref=e293] [cursor=pointer]:
+              - /url: /spaces/huggingface/InferenceSupport/discussions/new?title=ttkn/vietnamese-finance&description=React%20to%20this%20comment%20with%20an%20emoji%20to%20vote%20for%20%5Bttkn%2Fvietnamese-finance%5D(%2Fttkn%2Fvietnamese-finance)%20to%20be%20supported%20by%20Inference%20Providers.%0A%0A(optional)%20Which%20providers%20are%20you%20interested%20in%3F%20(Novita%2C%20Hyperbolic%2C%20Together%E2%80%A6)%0A
+              - generic [ref=e295]: 🙋
+              - generic [ref=e296]: Ask for provider support
+        - heading "Model tree for ttkn/vietnamese-finance" [level=2] [ref=e298]:
+          - img [ref=e299]
+          - text: Model tree for
+          - generic [ref=e302]: ttkn/vietnamese-finance
+        - generic [ref=e303]:
+          - generic [ref=e304]:
+            - paragraph [ref=e305]: Base model
+            - link "Qwen/Qwen2.5-7B" [ref=e307] [cursor=pointer]:
+              - /url: /Qwen/Qwen2.5-7B
+          - generic [ref=e308]:
+            - img [ref=e310]
+            - generic [ref=e312]:
+              - img [ref=e313]
+              - text: Finetuned
+            - link "Qwen/Qwen2.5-7B-Instruct" [ref=e321] [cursor=pointer]:
+              - /url: /Qwen/Qwen2.5-7B-Instruct
+          - generic [ref=e322]:
+            - img [ref=e324]
+            - generic [ref=e326]:
+              - img [ref=e327]
+              - text: Quantized
+            - link "unsloth/Qwen2.5-7B-Instruct-bnb-4bit" [ref=e334] [cursor=pointer]:
+              - /url: /unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+          - generic [ref=e335]:
+            - img [ref=e337]
+            - generic [ref=e339]:
+              - img [ref=e340]
+              - text: Finetuned
+            - generic [ref=e347]:
+              - text: (
+              - link "122" [ref=e348] [cursor=pointer]:
+                - /url: /models?other=base_model:finetune:unsloth/Qwen2.5-7B-Instruct-bnb-4bit
+              - text: )
+            - generic "ttkn/vietnamese-finance" [ref=e350]: this model
+  - contentinfo [ref=e351]:
+    - navigation [ref=e352]:
+      - button "System theme" [ref=e355] [cursor=pointer]:
+        - img [ref=e356]
+        - text: System theme
+      - link "TOS" [ref=e361] [cursor=pointer]:
+        - /url: /terms-of-service
+      - link "Privacy" [ref=e362] [cursor=pointer]:
+        - /url: /privacy
+      - link "About" [ref=e363] [cursor=pointer]:
+        - /url: /huggingface
+      - link "Careers" [ref=e364] [cursor=pointer]:
+        - /url: https://apply.workable.com/huggingface/
+      - link "Hugging Face" [ref=e365] [cursor=pointer]:
+        - /url: /
+        - img [ref=e366]
+      - link "Models" [ref=e380] [cursor=pointer]:
+        - /url: /models
+      - link "Datasets" [ref=e381] [cursor=pointer]:
+        - /url: /datasets
+      - link "Spaces" [ref=e382] [cursor=pointer]:
+        - /url: /spaces
+      - link "Pricing" [ref=e383] [cursor=pointer]:
+        - /url: /pricing
+      - link "Docs" [ref=e384] [cursor=pointer]:
+        - /url: /docs

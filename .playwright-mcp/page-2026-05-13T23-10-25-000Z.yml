@@ -1,0 +1,685 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Hugging Face's logo Hugging Face" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Hugging Face's logo" [ref=e8]
+          - generic [ref=e9]: Hugging Face
+        - generic [ref=e10]:
+          - textbox "Search models, datasets, users..." [ref=e11]
+          - img [ref=e12]
+      - navigation "Main" [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Models" [ref=e17] [cursor=pointer]:
+              - /url: /models
+              - img [ref=e18]
+              - text: Models
+          - listitem [ref=e22]:
+            - link "Datasets" [ref=e23] [cursor=pointer]:
+              - /url: /datasets
+              - img [ref=e24]
+              - text: Datasets
+          - listitem [ref=e29]:
+            - link "Spaces" [ref=e30] [cursor=pointer]:
+              - /url: /spaces
+              - img [ref=e31]
+              - text: Spaces
+          - listitem [ref=e35]:
+            - link "Docs" [ref=e36] [cursor=pointer]:
+              - /url: /docs
+              - img [ref=e37]
+              - text: Docs
+          - listitem [ref=e41]:
+            - link "Pricing" [ref=e42] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e43]:
+            - button [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+          - listitem [ref=e51]:
+            - separator [ref=e52]
+          - listitem [ref=e53]:
+            - link "Log In" [ref=e54] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e55]:
+            - link "Sign Up" [ref=e56] [cursor=pointer]:
+              - /url: /join
+  - main [ref=e57]:
+    - generic [ref=e59]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - heading "Community Blog & Articles" [level=1] [ref=e62]
+          - button "New Article" [ref=e63] [cursor=pointer]:
+            - img [ref=e64]
+            - text: New Article
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - navigation [ref=e68]:
+              - button "community" [ref=e69] [cursor=pointer]
+              - button "guide" [ref=e70] [cursor=pointer]
+              - button "open source collab" [ref=e71] [cursor=pointer]
+              - button "partnerships" [ref=e72] [cursor=pointer]
+              - button "research" [ref=e73] [cursor=pointer]
+              - button "NLP" [ref=e74] [cursor=pointer]
+              - button "Audio" [ref=e75] [cursor=pointer]
+              - button "CV" [ref=e76] [cursor=pointer]
+              - button "RL" [ref=e77] [cursor=pointer]
+              - button "ethics" [ref=e78] [cursor=pointer]
+              - button "Diffusion" [ref=e79] [cursor=pointer]
+              - button "Game Development" [ref=e80] [cursor=pointer]
+              - button "RLHF" [ref=e81] [cursor=pointer]
+              - button "Leaderboard" [ref=e82] [cursor=pointer]
+              - button "Case Studies" [ref=e83] [cursor=pointer]
+              - button "LeRobot" [ref=e84] [cursor=pointer]
+              - button "Inference Providers" [ref=e85] [cursor=pointer]
+            - button [ref=e86] [cursor=pointer]:
+              - img [ref=e87]
+          - button [ref=e89] [cursor=pointer]:
+            - img [ref=e90]
+        - generic [ref=e92]:
+          - link "Building Blocks for Foundation Model Training and Inference on AWS amazon Enterprise 14 May 12, 2026" [ref=e93] [cursor=pointer]:
+            - /url: /blog/amazon/foundation-model-building-blocks
+            - generic [ref=e96]:
+              - heading "Building Blocks for Foundation Model Training and Inference on AWS" [level=2] [ref=e97]
+              - generic [ref=e98]:
+                - list [ref=e100]:
+                  - listitem "amazon" [ref=e101]
+                  - listitem
+                - generic [ref=e103]:
+                  - text: amazon
+                  - generic [ref=e104]: Enterprise
+                - generic [ref=e105]:
+                  - generic [ref=e106]:
+                    - img [ref=e107]
+                    - text: "14"
+                  - generic [ref=e109]: May 12, 2026
+          - 'link "EMO: Pretraining mixture of experts for emergent modularity allenai Team 30 May 8, 2026" [ref=e110] [cursor=pointer]':
+            - /url: /blog/allenai/emo
+            - generic [ref=e113]:
+              - 'heading "EMO: Pretraining mixture of experts for emergent modularity" [level=2] [ref=e114]'
+              - generic [ref=e115]:
+                - list [ref=e117]:
+                  - listitem "allenai" [ref=e118]
+                  - listitem
+                - generic [ref=e120]:
+                  - text: allenai
+                  - generic [ref=e121]: Team
+                - generic [ref=e122]:
+                  - generic [ref=e123]:
+                    - img [ref=e124]
+                    - text: "30"
+                  - generic [ref=e126]: May 8, 2026
+          - 'link "vLLM V0 to V1: Correctness Before Corrections in RL ServiceNow-AI Enterprise 6 May 7, 2026" [ref=e127] [cursor=pointer]':
+            - /url: /blog/ServiceNow-AI/correctness-before-corrections
+            - generic [ref=e130]:
+              - 'heading "vLLM V0 to V1: Correctness Before Corrections in RL" [level=2] [ref=e131]'
+              - generic [ref=e132]:
+                - list [ref=e134]:
+                  - listitem "ServiceNow-AI" [ref=e135]
+                  - listitem
+                - generic [ref=e137]:
+                  - text: ServiceNow-AI
+                  - generic [ref=e138]: Enterprise
+                - generic [ref=e139]:
+                  - generic [ref=e140]:
+                    - img [ref=e141]
+                    - text: "6"
+                  - generic [ref=e143]: May 7, 2026
+          - link "audio speech leaderboard Adding Benchmaxxer Repellant to the Open ASR Leaderboard +7 15 May 6, 2026" [ref=e144] [cursor=pointer]:
+            - /url: /blog/open-asr-leaderboard-private-data
+            - generic [ref=e147]:
+              - generic [ref=e149]:
+                - generic [ref=e150]: audio
+                - generic [ref=e151]: speech
+                - generic [ref=e152]: leaderboard
+              - heading "Adding Benchmaxxer Repellant to the Open ASR Leaderboard" [level=2] [ref=e153]
+              - generic [ref=e154]:
+                - list [ref=e156]:
+                  - listitem "bezzam" [ref=e157]
+                  - listitem "Steveeeeeeen" [ref=e158]
+                  - listitem "eustlb" [ref=e159]
+                  - listitem "SBruccoleriAppen" [ref=e160]
+                  - listitem [ref=e161]: "+7"
+                - generic [ref=e162]:
+                  - generic [ref=e163]:
+                    - img [ref=e164]
+                    - text: "15"
+                  - generic [ref=e166]: May 6, 2026
+          - 'link "Granite 4.1 LLMs: How They’re Built ibm-granite Enterprise 68 April 29, 2026" [ref=e167] [cursor=pointer]':
+            - /url: /blog/ibm-granite/granite-4-1
+            - generic [ref=e170]:
+              - 'heading "Granite 4.1 LLMs: How They’re Built" [level=2] [ref=e171]'
+              - generic [ref=e172]:
+                - list [ref=e174]:
+                  - listitem "ibm-granite" [ref=e175]
+                  - listitem
+                - generic [ref=e177]:
+                  - text: ibm-granite
+                  - generic [ref=e178]: Enterprise
+                - generic [ref=e179]:
+                  - generic [ref=e180]:
+                    - img [ref=e181]
+                    - text: "68"
+                  - generic [ref=e183]: April 29, 2026
+          - link "llms inference-providers deepinfra DeepInfra on Hugging Face Inference Providers 🔥 +4 7 April 29, 2026" [ref=e184] [cursor=pointer]:
+            - /url: /blog/inference-providers-deepinfra
+            - generic [ref=e187]:
+              - generic [ref=e189]:
+                - generic [ref=e190]: llms
+                - generic [ref=e191]: inference-providers
+                - generic [ref=e192]: deepinfra
+              - heading "DeepInfra on Hugging Face Inference Providers 🔥" [level=2] [ref=e193]
+              - generic [ref=e194]:
+                - list [ref=e196]:
+                  - listitem "araikin" [ref=e197]
+                  - listitem "shang-pin-deepinfra" [ref=e198]
+                  - listitem "Pernekhan" [ref=e199]
+                  - listitem "yessenzhar" [ref=e200]
+                  - listitem [ref=e201]: "+4"
+                - generic [ref=e202]:
+                  - generic [ref=e203]:
+                    - img [ref=e204]
+                    - text: "7"
+                  - generic [ref=e206]: April 29, 2026
+          - 'link "Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents nvidia Enterprise + 51 April 28, 2026" [ref=e207] [cursor=pointer]':
+            - /url: /blog/nvidia/nemotron-3-nano-omni-multimodal-intelligence
+            - generic [ref=e210]:
+              - 'heading "Introducing NVIDIA Nemotron 3 Nano Omni: Long-Context Multimodal Intelligence for Documents, Audio and Video Agents" [level=2] [ref=e211]'
+              - generic [ref=e212]:
+                - list [ref=e214]:
+                  - listitem "nvidia" [ref=e215]
+                  - listitem
+                - generic [ref=e217]:
+                  - text: nvidia
+                  - generic [ref=e218]:
+                    - text: Enterprise
+                    - generic [ref=e219]: +
+                - generic [ref=e220]:
+                  - generic [ref=e221]:
+                    - img [ref=e222]
+                    - text: "51"
+                  - generic [ref=e224]: April 28, 2026
+          - link "openai privacy-filter web-apps How to build scalable web apps with OpenAI's Privacy Filter 7 April 27, 2026" [ref=e225] [cursor=pointer]:
+            - /url: /blog/openai-privacy-filter-web-apps
+            - generic [ref=e228]:
+              - generic [ref=e230]:
+                - generic [ref=e231]: openai
+                - generic [ref=e232]: privacy-filter
+                - generic [ref=e233]: web-apps
+              - heading "How to build scalable web apps with OpenAI's Privacy Filter" [level=2] [ref=e234]
+              - generic [ref=e235]:
+                - list [ref=e237]:
+                  - listitem "ysharma" [ref=e238]
+                  - listitem "freddyaboulton" [ref=e239]
+                  - listitem "abidlabs" [ref=e240]
+                  - listitem
+                - generic [ref=e241]:
+                  - generic [ref=e242]:
+                    - img [ref=e243]
+                    - text: "7"
+                  - generic [ref=e245]: April 27, 2026
+          - 'link "llm moe long-context DeepSeek-V4: a million-token context that agents can actually use burtenshaw 44 April 24, 2026" [ref=e246] [cursor=pointer]':
+            - /url: /blog/deepseekv4
+            - generic [ref=e249]:
+              - generic [ref=e251]:
+                - generic [ref=e252]: llm
+                - generic [ref=e253]: moe
+                - generic [ref=e254]: long-context
+              - 'heading "DeepSeek-V4: a million-token context that agents can actually use" [level=2] [ref=e255]'
+              - generic [ref=e256]:
+                - list [ref=e258]:
+                  - listitem "burtenshaw" [ref=e259]
+                  - listitem
+                - generic [ref=e261]: burtenshaw
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - img [ref=e264]
+                    - text: "44"
+                  - generic [ref=e266]: April 24, 2026
+          - link "guide transformers.js javascript How to Use Transformers.js in a Chrome Extension nico-martin 34 April 23, 2026" [ref=e267] [cursor=pointer]:
+            - /url: /blog/transformersjs-chrome-extension
+            - generic [ref=e270]:
+              - generic [ref=e272]:
+                - generic [ref=e273]: guide
+                - generic [ref=e274]: transformers.js
+                - generic [ref=e275]: javascript
+              - heading "How to Use Transformers.js in a Chrome Extension" [level=2] [ref=e276]
+              - generic [ref=e277]:
+                - list [ref=e279]:
+                  - listitem "nico-martin" [ref=e280]
+                  - listitem
+                - generic [ref=e282]: nico-martin
+                - generic [ref=e283]:
+                  - generic [ref=e284]:
+                    - img [ref=e285]
+                    - text: "34"
+                  - generic [ref=e287]: April 23, 2026
+          - 'link "QIMMA قِمّة ⛰: A Quality-First Arabic LLM Leaderboard tiiuae 12 April 21, 2026" [ref=e288] [cursor=pointer]':
+            - /url: /blog/tiiuae/qimma-arabic-leaderboard
+            - generic [ref=e291]:
+              - 'heading "QIMMA قِمّة ⛰: A Quality-First Arabic LLM Leaderboard" [level=2] [ref=e292]'
+              - generic [ref=e293]:
+                - list [ref=e295]:
+                  - listitem "tiiuae" [ref=e296]
+                  - listitem
+                - generic [ref=e298]: tiiuae
+                - generic [ref=e299]:
+                  - generic [ref=e300]:
+                    - img [ref=e301]
+                    - text: "12"
+                  - generic [ref=e303]: April 21, 2026
+          - 'link "cybersecurity open-source community AI and the Future of Cybersecurity: Why Openness Matters 38 April 21, 2026" [ref=e304] [cursor=pointer]':
+            - /url: /blog/cybersecurity-openness
+            - generic [ref=e308]:
+              - generic [ref=e310]:
+                - generic [ref=e311]: cybersecurity
+                - generic [ref=e312]: open-source
+                - generic [ref=e313]: community
+              - 'heading "AI and the Future of Cybersecurity: Why Openness Matters" [level=2] [ref=e314]'
+              - generic [ref=e315]:
+                - list [ref=e317]:
+                  - listitem "meg" [ref=e318]
+                  - listitem "yjernite" [ref=e319]
+                  - listitem "clem" [ref=e320]
+                  - listitem
+                - generic [ref=e321]:
+                  - generic [ref=e322]:
+                    - img [ref=e323]
+                    - text: "38"
+                  - generic [ref=e325]: April 21, 2026
+          - 'link "reinforcement-learning rlvr e-commerce Ecom-RLVE: Adaptive Verifiable Environments for E-Commerce Conversational Agents 18 April 16, 2026" [ref=e326] [cursor=pointer]':
+            - /url: /blog/ecom-rlve
+            - generic [ref=e330]:
+              - generic [ref=e332]:
+                - generic [ref=e333]: reinforcement-learning
+                - generic [ref=e334]: rlvr
+                - generic [ref=e335]: e-commerce
+              - 'heading "Ecom-RLVE: Adaptive Verifiable Environments for E-Commerce Conversational Agents" [level=2] [ref=e336]'
+              - generic [ref=e337]:
+                - list [ref=e339]:
+                  - listitem "thebajajra" [ref=e340]
+                  - listitem "ai-queen" [ref=e341]
+                  - listitem "pmonad" [ref=e342]
+                  - listitem "burtenshaw" [ref=e343]
+                  - listitem
+                - generic [ref=e344]:
+                  - generic [ref=e345]:
+                    - img [ref=e346]
+                    - text: "18"
+                  - generic [ref=e348]: April 16, 2026
+          - link "announcement mlx llm The PR you would have opened yourself 70 April 16, 2026" [ref=e349] [cursor=pointer]:
+            - /url: /blog/transformers-to-mlx
+            - generic [ref=e353]:
+              - generic [ref=e355]:
+                - generic [ref=e356]: announcement
+                - generic [ref=e357]: mlx
+                - generic [ref=e358]: llm
+              - heading "The PR you would have opened yourself" [level=2] [ref=e359]
+              - generic [ref=e360]:
+                - list [ref=e362]:
+                  - listitem "pcuenq" [ref=e363]
+                  - listitem "awni" [ref=e364]
+                  - listitem
+                - generic [ref=e365]:
+                  - generic [ref=e366]:
+                    - img [ref=e367]
+                    - text: "70"
+                  - generic [ref=e369]: April 16, 2026
+        - navigation [ref=e370]:
+          - list [ref=e371]:
+            - listitem [ref=e372]:
+              - link "Previous":
+                - /url: ""
+                - img
+                - text: Previous
+            - listitem [ref=e373]:
+              - link "1" [ref=e374] [cursor=pointer]:
+                - /url: /blog?p=0
+            - listitem [ref=e375]:
+              - link "2" [ref=e376] [cursor=pointer]:
+                - /url: /blog?p=1
+            - listitem [ref=e377]:
+              - link "3" [ref=e378] [cursor=pointer]:
+                - /url: /blog?p=2
+            - listitem [ref=e379]:
+              - link "...":
+                - /url: "#"
+            - listitem [ref=e380]:
+              - link "56" [ref=e381] [cursor=pointer]:
+                - /url: /blog?p=55
+            - listitem [ref=e382]:
+              - link "Next" [ref=e383] [cursor=pointer]:
+                - /url: /blog?p=1
+                - text: Next
+                - img [ref=e384]
+      - generic [ref=e387]:
+        - generic [ref=e388]:
+          - generic [ref=e389]:
+            - img [ref=e390]
+            - link "Community Articles" [ref=e393] [cursor=pointer]:
+              - /url: /blog/community
+          - 'button "Sort: Trending" [ref=e395] [cursor=pointer]':
+            - img [ref=e396]
+            - text: "Sort: Trending"
+        - generic [ref=e400]:
+          - text: NEW Articles from
+          - img [ref=e402]
+          - link "Team" [ref=e404] [cursor=pointer]:
+            - /url: /enterprise
+          - text: or
+          - img [ref=e406]
+          - link "Enterprise" [ref=e408] [cursor=pointer]:
+            - /url: /enterprise
+          - text: organizations will get promoted to the main section.
+        - generic [ref=e410]:
+          - article [ref=e411]:
+            - link "Introducing the agentic robotics appstore for 10,000 Reachy Minis clem • 7 days ago • 34" [ref=e412] [cursor=pointer]:
+              - /url: /blog/clem/reachymini-appstore
+              - heading "Introducing the agentic robotics appstore for 10,000 Reachy Minis" [level=4] [ref=e413]
+              - generic [ref=e414]:
+                - list [ref=e416]:
+                  - listitem "clem" [ref=e417]
+                  - listitem
+                - generic [ref=e418]: clem
+                - generic [ref=e419]: •
+                - time [ref=e421]: 7 days ago
+                - generic [ref=e422]: •
+                - img [ref=e423]
+                - text: "34"
+          - article [ref=e425]:
+            - 'link "Two Years of Local AI on a Laptop: When Open Models Outpaced Moore''s Law mishig • 3 days ago • 19" [ref=e426] [cursor=pointer]':
+              - /url: /blog/mishig/local-moores-law
+              - 'heading "Two Years of Local AI on a Laptop: When Open Models Outpaced Moore''s Law" [level=4] [ref=e427]'
+              - generic [ref=e428]:
+                - list [ref=e430]:
+                  - listitem "mishig" [ref=e431]
+                  - listitem
+                - generic [ref=e432]: mishig
+                - generic [ref=e433]: •
+                - time [ref=e435]: 3 days ago
+                - generic [ref=e436]: •
+                - img [ref=e437]
+                - text: "19"
+          - article [ref=e439]:
+            - 'link "QVAC MedPsy: State-of-the-Art Medical and Healthcare Language Models for Edge Devices qvac • 6 days ago • 15" [ref=e440] [cursor=pointer]':
+              - /url: /blog/qvac/medpsy
+              - 'heading "QVAC MedPsy: State-of-the-Art Medical and Healthcare Language Models for Edge Devices" [level=4] [ref=e441]'
+              - generic [ref=e442]:
+                - list [ref=e444]:
+                  - listitem "qvac" [ref=e445]
+                  - listitem
+                - generic [ref=e446]: qvac
+                - generic [ref=e447]: •
+                - time [ref=e449]: 6 days ago
+                - generic [ref=e450]: •
+                - img [ref=e451]
+                - text: "15"
+          - article [ref=e453]:
+            - link "Improving Depth Anything V2 Robustness to Video Compression BEAMR-LTD • 6 days ago • 10" [ref=e454] [cursor=pointer]:
+              - /url: /blog/BEAMR-LTD/improving-dav2-robustness-to-video-compression
+              - heading "Improving Depth Anything V2 Robustness to Video Compression" [level=4] [ref=e455]
+              - generic [ref=e456]:
+                - list [ref=e458]:
+                  - listitem "BEAMR-LTD" [ref=e459]
+                  - listitem
+                - generic [ref=e460]: BEAMR-LTD
+                - generic [ref=e461]: •
+                - time [ref=e463]: 6 days ago
+                - generic [ref=e464]: •
+                - img [ref=e465]
+                - text: "10"
+          - article [ref=e467]:
+            - 'link "KV Caching Explained: Optimizing Transformer Inference Efficiency not-lain • Jan 30, 2025 • 327" [ref=e468] [cursor=pointer]':
+              - /url: /blog/not-lain/kv-caching
+              - 'heading "KV Caching Explained: Optimizing Transformer Inference Efficiency" [level=4] [ref=e469]'
+              - generic [ref=e470]:
+                - list [ref=e472]:
+                  - listitem "not-lain" [ref=e473]
+                  - listitem
+                - generic [ref=e474]: not-lain
+                - generic [ref=e475]: •
+                - time [ref=e477]: Jan 30, 2025
+                - generic [ref=e478]: •
+                - img [ref=e479]
+                - text: "327"
+          - article [ref=e481]:
+            - 'link "NEO-unify: Building Native Multimodal Unified Models End to End sensenova • Mar 6 • 159" [ref=e482] [cursor=pointer]':
+              - /url: /blog/sensenova/neo-unify
+              - 'heading "NEO-unify: Building Native Multimodal Unified Models End to End" [level=4] [ref=e483]'
+              - generic [ref=e484]:
+                - list [ref=e486]:
+                  - listitem "sensenova" [ref=e487]
+                  - listitem
+                - generic [ref=e488]: sensenova
+                - generic [ref=e489]: •
+                - time [ref=e491]: Mar 6
+                - generic [ref=e492]: •
+                - img [ref=e493]
+                - text: "159"
+          - article [ref=e495]:
+            - 'link "\"OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support\" lablab-ai-amd-developer-hackathon • 4 days ago • 9" [ref=e496] [cursor=pointer]':
+              - /url: /blog/lablab-ai-amd-developer-hackathon/oncoagent-official-paper
+              - 'heading "\"OncoAgent: A Dual-Tier Multi-Agent Framework for Privacy-Preserving Oncology Clinical Decision Support\"" [level=4] [ref=e497]'
+              - generic [ref=e498]:
+                - list [ref=e500]:
+                  - listitem "lablab-ai-amd-developer-hackathon" [ref=e501]
+                  - listitem
+                - generic [ref=e502]: lablab-ai-amd-developer-hackathon
+                - generic [ref=e503]: •
+                - time [ref=e505]: 4 days ago
+                - generic [ref=e506]: •
+                - img [ref=e507]
+                - text: "9"
+          - article [ref=e509]:
+            - link "Learning Maths for the Last Time Crownelius • 7 days ago • 8" [ref=e510] [cursor=pointer]:
+              - /url: /blog/Crownelius/loud-cawwing
+              - heading "Learning Maths for the Last Time" [level=4] [ref=e511]
+              - generic [ref=e512]:
+                - list [ref=e514]:
+                  - listitem "Crownelius" [ref=e515]
+                  - listitem
+                - generic [ref=e516]: Crownelius
+                - generic [ref=e517]: •
+                - time [ref=e519]: 7 days ago
+                - generic [ref=e520]: •
+                - img [ref=e521]
+                - text: "8"
+          - article [ref=e523]:
+            - 'link "CyberSecQwen-4B: Why Defensive Cyber Needs Small, Specialized, Locally-Runnable Models lablab-ai-amd-developer-hackathon • 5 days ago • 7" [ref=e524] [cursor=pointer]':
+              - /url: /blog/lablab-ai-amd-developer-hackathon/cybersecqwen-4b
+              - 'heading "CyberSecQwen-4B: Why Defensive Cyber Needs Small, Specialized, Locally-Runnable Models" [level=4] [ref=e525]'
+              - generic [ref=e526]:
+                - list [ref=e528]:
+                  - listitem "lablab-ai-amd-developer-hackathon" [ref=e529]
+                  - listitem
+                - generic [ref=e530]: lablab-ai-amd-developer-hackathon
+                - generic [ref=e531]: •
+                - time [ref=e533]: 5 days ago
+                - generic [ref=e534]: •
+                - img [ref=e535]
+                - text: "7"
+          - article [ref=e537]:
+            - link "🧠 I trained my own French LLM from scratch — alone, with a 1080 Ti, and the power went out ⚡🇫🇷 RDTvlokip • 8 days ago • 6" [ref=e538] [cursor=pointer]:
+              - /url: /blog/RDTvlokip/i-trained-my-own-french-llm-from-scratch
+              - heading "🧠 I trained my own French LLM from scratch — alone, with a 1080 Ti, and the power went out ⚡🇫🇷" [level=4] [ref=e539]
+              - generic [ref=e540]:
+                - list [ref=e542]:
+                  - listitem "RDTvlokip" [ref=e543]
+                  - listitem
+                - generic [ref=e544]: RDTvlokip
+                - generic [ref=e545]: •
+                - time [ref=e547]: 8 days ago
+                - generic [ref=e548]: •
+                - img [ref=e549]
+                - text: "6"
+          - article [ref=e551]:
+            - 'link "Hugging Face on JFrog Artifactory: An Enterprise Guide (and What Changes in June 2026) jeffboudier • 5 days ago • 4" [ref=e552] [cursor=pointer]':
+              - /url: /blog/jeffboudier/jfrog-artifactory-june-2026
+              - 'heading "Hugging Face on JFrog Artifactory: An Enterprise Guide (and What Changes in June 2026)" [level=4] [ref=e553]'
+              - generic [ref=e554]:
+                - list [ref=e556]:
+                  - listitem "jeffboudier" [ref=e557]
+                  - listitem
+                - generic [ref=e558]: jeffboudier
+                - generic [ref=e559]: •
+                - time [ref=e561]: 5 days ago
+                - generic [ref=e562]: •
+                - img [ref=e563]
+                - text: "4"
+          - article [ref=e565]:
+            - link "Mastering Tensor Dimensions in Transformers not-lain • Jan 12, 2025 • 172" [ref=e566] [cursor=pointer]:
+              - /url: /blog/not-lain/tensor-dims
+              - heading "Mastering Tensor Dimensions in Transformers" [level=4] [ref=e567]
+              - generic [ref=e568]:
+                - list [ref=e570]:
+                  - listitem "not-lain" [ref=e571]
+                  - listitem
+                - generic [ref=e572]: not-lain
+                - generic [ref=e573]: •
+                - time [ref=e575]: Jan 12, 2025
+                - generic [ref=e576]: •
+                - img [ref=e577]
+                - text: "172"
+          - article [ref=e579]:
+            - 'link "From GRPO to DAPO and GSPO: What, Why, and How NormalUhr • Aug 9, 2025 • 118" [ref=e580] [cursor=pointer]':
+              - /url: /blog/NormalUhr/grpo-to-dapo-and-gspo
+              - 'heading "From GRPO to DAPO and GSPO: What, Why, and How" [level=4] [ref=e581]'
+              - generic [ref=e582]:
+                - list [ref=e584]:
+                  - listitem "NormalUhr" [ref=e585]
+                  - listitem
+                - generic [ref=e586]: NormalUhr
+                - generic [ref=e587]: •
+                - time [ref=e589]: Aug 9, 2025
+                - generic [ref=e590]: •
+                - img [ref=e591]
+                - text: "118"
+          - article [ref=e593]:
+            - link "There is no such thing as a tokenizer-free lunch catherinearnett • Sep 25, 2025 • 98" [ref=e594] [cursor=pointer]:
+              - /url: /blog/catherinearnett/in-defense-of-tokenizers
+              - heading "There is no such thing as a tokenizer-free lunch" [level=4] [ref=e595]
+              - generic [ref=e596]:
+                - list [ref=e598]:
+                  - listitem "catherinearnett" [ref=e599]
+                  - listitem
+                - generic [ref=e600]: catherinearnett
+                - generic [ref=e601]: •
+                - time [ref=e603]: Sep 25, 2025
+                - generic [ref=e604]: •
+                - img [ref=e605]
+                - text: "98"
+          - article [ref=e607]:
+            - link "Pallas for people who know JAX but not kernels yet ariG23498 • 14 days ago • 21" [ref=e608] [cursor=pointer]:
+              - /url: /blog/ariG23498/pallas-for-beginners
+              - heading "Pallas for people who know JAX but not kernels yet" [level=4] [ref=e609]
+              - generic [ref=e610]:
+                - list [ref=e612]:
+                  - listitem "ariG23498" [ref=e613]
+                  - listitem
+                - generic [ref=e614]: ariG23498
+                - generic [ref=e615]: •
+                - time [ref=e617]: 14 days ago
+                - generic [ref=e618]: •
+                - img [ref=e619]
+                - text: "21"
+          - article [ref=e621]:
+            - link "Safety Evals Should Project Test-Time Compute Cerru02 • 2 days ago • 3" [ref=e622] [cursor=pointer]:
+              - /url: /blog/Cerru02/safety-evals-should-project-ttc
+              - heading "Safety Evals Should Project Test-Time Compute" [level=4] [ref=e623]
+              - generic [ref=e624]:
+                - list [ref=e626]:
+                  - listitem "Cerru02" [ref=e627]
+                  - listitem
+                - generic [ref=e628]: Cerru02
+                - generic [ref=e629]: •
+                - time [ref=e631]: 2 days ago
+                - generic [ref=e632]: •
+                - img [ref=e633]
+                - text: "3"
+          - article [ref=e635]:
+            - link "You do the work. Big Tech takes the model. urroxyz • 2 days ago • 3" [ref=e636] [cursor=pointer]:
+              - /url: /blog/urroxyz/you-do-the-work
+              - heading "You do the work. Big Tech takes the model." [level=4] [ref=e637]
+              - generic [ref=e638]:
+                - list [ref=e640]:
+                  - listitem "urroxyz" [ref=e641]
+                  - listitem
+                - generic [ref=e642]: urroxyz
+                - generic [ref=e643]: •
+                - time [ref=e645]: 2 days ago
+                - generic [ref=e646]: •
+                - img [ref=e647]
+                - text: "3"
+          - article [ref=e649]:
+            - link "Uncensor any LLM with abliteration mlabonne • Jun 13, 2024 • 850" [ref=e650] [cursor=pointer]:
+              - /url: /blog/mlabonne/abliteration
+              - heading "Uncensor any LLM with abliteration" [level=4] [ref=e651]
+              - generic [ref=e652]:
+                - list [ref=e654]:
+                  - listitem "mlabonne" [ref=e655]
+                  - listitem
+                - generic [ref=e656]: mlabonne
+                - generic [ref=e657]: •
+                - time [ref=e659]: Jun 13, 2024
+                - generic [ref=e660]: •
+                - img [ref=e661]
+                - text: "850"
+          - article [ref=e663]:
+            - 'link "makeMoE: Implement a Sparse Mixture of Experts Language Model from Scratch AviSoori1x • May 8, 2024 • 121" [ref=e664] [cursor=pointer]':
+              - /url: /blog/AviSoori1x/makemoe-from-scratch
+              - 'heading "makeMoE: Implement a Sparse Mixture of Experts Language Model from Scratch" [level=4] [ref=e665]'
+              - generic [ref=e666]:
+                - list [ref=e668]:
+                  - listitem "AviSoori1x" [ref=e669]
+                  - listitem
+                - generic [ref=e670]: AviSoori1x
+                - generic [ref=e671]: •
+                - time [ref=e673]: May 8, 2024
+                - generic [ref=e674]: •
+                - img [ref=e675]
+                - text: "121"
+          - article [ref=e677]:
+            - 'link "Simplifying Alignment: From RLHF to Direct Preference Optimization (DPO) ariG23498 • Jan 20, 2025 • 50" [ref=e678] [cursor=pointer]':
+              - /url: /blog/ariG23498/rlhf-to-dpo
+              - 'heading "Simplifying Alignment: From RLHF to Direct Preference Optimization (DPO)" [level=4] [ref=e679]'
+              - generic [ref=e680]:
+                - list [ref=e682]:
+                  - listitem "ariG23498" [ref=e683]
+                  - listitem
+                - generic [ref=e684]: ariG23498
+                - generic [ref=e685]: •
+                - time [ref=e687]: Jan 20, 2025
+                - generic [ref=e688]: •
+                - img [ref=e689]
+                - text: "50"
+        - link "View all articles" [ref=e692] [cursor=pointer]:
+          - /url: /blog/community?sort=trending
+          - text: View all articles
+          - img [ref=e693]
+  - contentinfo [ref=e695]:
+    - navigation [ref=e696]:
+      - button "System theme" [ref=e699] [cursor=pointer]:
+        - img [ref=e700]
+        - text: System theme
+      - link "TOS" [ref=e705] [cursor=pointer]:
+        - /url: /terms-of-service
+      - link "Privacy" [ref=e706] [cursor=pointer]:
+        - /url: /privacy
+      - link "About" [ref=e707] [cursor=pointer]:
+        - /url: /huggingface
+      - link "Careers" [ref=e708] [cursor=pointer]:
+        - /url: https://apply.workable.com/huggingface/
+      - link "Hugging Face" [ref=e709] [cursor=pointer]:
+        - /url: /
+        - img [ref=e710]
+      - link "Models" [ref=e724] [cursor=pointer]:
+        - /url: /models
+      - link "Datasets" [ref=e725] [cursor=pointer]:
+        - /url: /datasets
+      - link "Spaces" [ref=e726] [cursor=pointer]:
+        - /url: /spaces
+      - link "Pricing" [ref=e727] [cursor=pointer]:
+        - /url: /pricing
+      - link "Docs" [ref=e728] [cursor=pointer]:
+        - /url: /docs

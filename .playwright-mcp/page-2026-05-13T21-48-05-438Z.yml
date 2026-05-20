@@ -1,0 +1,250 @@
+- generic [ref=e2]:
+  - generic [ref=e9]:
+    - button "Main Menu" [ref=e12]:
+      - img [ref=e13]
+    - link "go to home page" [ref=e17] [cursor=pointer]:
+      - /url: //www.foodnetwork.com
+      - img [ref=e18]
+    - button "Recipes" [ref=e22]
+    - generic [ref=e24]:
+      - button "Shows" [ref=e25]
+      - text: →
+    - button "Chefs" [ref=e28]
+    - button "Food News" [ref=e31]
+    - button "Shop" [ref=e34]
+    - button "Sweepstakes" [ref=e37]
+    - button "What's on TV" [ref=e40]
+    - button "About" [ref=e43]
+    - generic [ref=e48]:
+      - textbox "site search input" [ref=e49]:
+        - /placeholder: What are you looking for?
+      - button "submit site search" [ref=e50] [cursor=pointer]:
+        - img [ref=e51]
+    - link "Saves" [ref=e55] [cursor=pointer]:
+      - /url: //www.foodnetwork.com/saves
+      - img [ref=e56]
+    - link "Shopping List" [ref=e60] [cursor=pointer]:
+      - /url: https://www.foodnetwork.com/kitchen/shopping-list
+      - img [ref=e61]
+    - button "User Profile Menu" [ref=e66] [cursor=pointer]
+  - generic [ref=e69]:
+    - list [ref=e72]:
+      - listitem [ref=e73]:
+        - link "Home |" [ref=e74] [cursor=pointer]:
+          - /url: //www.foodnetwork.com
+      - listitem [ref=e75]: "404"
+    - generic [ref=e78]:
+      - generic [ref=e79]:
+        - heading "Page Not Found" [level=1] [ref=e82]
+        - generic [ref=e85]:
+          - paragraph [ref=e86]: The page you're looking for seems to have disappeared! Maybe you typed in the URL incorrectly; why don't you check the web address again? If you bookmarked the page, try our search to find what you're looking for.
+          - paragraph
+          - paragraph [ref=e87]:
+            - generic [ref=e88]:
+              - text: If you feel you've reached this page in error, please
+              - link "contact us" [ref=e89] [cursor=pointer]:
+                - /url: https://help.foodnetwork.com
+              - text: . You can also visit the
+              - link "FoodNetwork.com homepage" [ref=e90] [cursor=pointer]:
+                - /url: //www.foodnetwork.com
+              - text: to browse the site.
+      - generic [ref=e91]:
+        - generic [ref=e95]:
+          - generic [ref=e96]:
+            - link [ref=e98] [cursor=pointer]:
+              - /url: //www.foodnetwork.com/recipes/photos/food-network-kitchen-s-best-recipes
+              - img [ref=e100]
+            - heading "More Than 100 Tried + True Recipes from Our Test Kitchen" [level=3] [ref=e102]:
+              - link "More Than 100 Tried + True Recipes from Our Test Kitchen" [ref=e103] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/recipes/photos/food-network-kitchen-s-best-recipes
+                - generic [ref=e104]: More Than 100 Tried + True Recipes from Our Test Kitchen
+          - generic [ref=e105]:
+            - link [ref=e107] [cursor=pointer]:
+              - /url: //www.foodnetwork.com/recipes/photos/cookie-recipes
+              - img [ref=e109]
+            - heading "Classic Cookie Recipes Everyone Should Know" [level=3] [ref=e111]:
+              - link "Classic Cookie Recipes Everyone Should Know" [ref=e112] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/recipes/photos/cookie-recipes
+                - generic [ref=e113]: Classic Cookie Recipes Everyone Should Know
+          - generic [ref=e114]:
+            - link [ref=e116] [cursor=pointer]:
+              - /url: //www.foodnetwork.com/recipes/photos/30-minute-dinner-recipes
+              - img [ref=e118]
+            - heading "30-Minute Dinner Recipes That’ll Save Your Weeknights" [level=3] [ref=e120]:
+              - link "30-Minute Dinner Recipes That’ll Save Your Weeknights" [ref=e121] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/recipes/photos/30-minute-dinner-recipes
+                - generic [ref=e122]: 30-Minute Dinner Recipes That’ll Save Your Weeknights
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - link [ref=e129] [cursor=pointer]:
+              - /url: //www.foodnetwork.com/recipes/photos/easy-dessert-recipes
+              - img [ref=e131]
+            - heading "Easy Desserts That Absolutely Anyone Can Make" [level=3] [ref=e133]:
+              - link "Easy Desserts That Absolutely Anyone Can Make" [ref=e134] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/recipes/photos/easy-dessert-recipes
+                - generic [ref=e135]: Easy Desserts That Absolutely Anyone Can Make
+          - generic [ref=e136]:
+            - link [ref=e138] [cursor=pointer]:
+              - /url: //www.foodnetwork.com/healthy/packages/healthy-every-week/quick-and-simple/healthy-dinners-in-40-minutes-or-less
+              - img [ref=e140]
+            - heading "Quick + Healthy Meals to Keep in Your Back Pocket" [level=3] [ref=e142]:
+              - link "Quick + Healthy Meals to Keep in Your Back Pocket" [ref=e143] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/healthy/packages/healthy-every-week/quick-and-simple/healthy-dinners-in-40-minutes-or-less
+                - generic [ref=e144]: Quick + Healthy Meals to Keep in Your Back Pocket
+          - generic [ref=e145]:
+            - link [ref=e147] [cursor=pointer]:
+              - /url: //www.foodnetwork.com/recipes/photos/our-best-chicken-thigh-recipes
+              - img [ref=e149]
+            - heading "Chicken Thigh Recipes You’ll Make All the Time" [level=3] [ref=e151]:
+              - link "Chicken Thigh Recipes You’ll Make All the Time" [ref=e152] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/recipes/photos/our-best-chicken-thigh-recipes
+                - generic [ref=e153]: Chicken Thigh Recipes You’ll Make All the Time
+        - generic [ref=e155]:
+          - heading "What's New on Food Network" [level=2] [ref=e158]
+          - generic [ref=e160]:
+            - generic [ref=e161]:
+              - link [ref=e163] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/how-to/packages/shopping/best-grill-baskets-on-amazon
+                - img [ref=e164]
+              - generic [ref=e165]:
+                - generic [ref=e166]: Just Now
+                - heading "The 10 Best Grill Baskets on Amazon to Buy for Grilling Season May 13, 2026" [level=3] [ref=e167]:
+                  - link "The 10 Best Grill Baskets on Amazon to Buy for Grilling Season May 13, 2026" [ref=e168] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/how-to/packages/shopping/best-grill-baskets-on-amazon
+                    - generic [ref=e169]: The 10 Best Grill Baskets on Amazon to Buy for Grilling Season
+                    - generic [ref=e170]: May 13, 2026
+                - generic [ref=e172]:
+                  - text: "By:"
+                  - link "Allison Russo-Tashjian" [ref=e173] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/profiles/editorial/allison-russo
+                - paragraph [ref=e175]: Level up your outdoor cooking game with a new grill basket.
+            - generic [ref=e176]:
+              - link [ref=e178] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/how-to/packages/shopping/articles/best-grills-expert-recommended
+                - img [ref=e179]
+              - generic [ref=e180]:
+                - generic [ref=e181]: Just Now
+                - heading "These Are the 10 Best Grills of 2026, According to Grilling Experts May 13, 2026" [level=3] [ref=e182]:
+                  - link "These Are the 10 Best Grills of 2026, According to Grilling Experts May 13, 2026" [ref=e183] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/how-to/packages/shopping/articles/best-grills-expert-recommended
+                    - generic [ref=e184]: These Are the 10 Best Grills of 2026, According to Grilling Experts
+                    - generic [ref=e185]: May 13, 2026
+                - generic [ref=e187]:
+                  - text: "By:"
+                  - link "Lambeth Hochwald" [ref=e188] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/profiles/editorial/lambeth-hochwald
+                - paragraph [ref=e190]: We asked grill masters and executive chefs to share their favorite models to fire up for summer.
+            - generic [ref=e191]:
+              - link [ref=e193] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/shows/ready-jet-cook-3/articles/jet-tilas-grandmas-wonton-soup
+                - img [ref=e194]
+              - generic [ref=e195]:
+                - generic [ref=e196]: Yesterday
+                - heading "Here’s the Secret Behind Jet Tila’s Wonton Soup — Like Grandma Used to Make May 12, 2026" [level=3] [ref=e197]:
+                  - link "Here’s the Secret Behind Jet Tila’s Wonton Soup — Like Grandma Used to Make May 12, 2026" [ref=e198] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/shows/ready-jet-cook-3/articles/jet-tilas-grandmas-wonton-soup
+                    - generic [ref=e199]: Here’s the Secret Behind Jet Tila’s Wonton Soup — Like Grandma Used to Make
+                    - generic [ref=e200]: May 12, 2026
+                - paragraph [ref=e202]: Chef Jet Tila of 'Ready Jet Cook' shares a nostalgic and comforting recipe close to his heart.
+            - generic [ref=e203]:
+              - link [ref=e205] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/profiles/talent/guy-fieri/guy-talks-his-audition-tape-food-network-obsessed
+                - img [ref=e206]
+              - generic [ref=e207]:
+                - generic [ref=e208]: Yesterday
+                - heading "Guy Fieri Talks His Audition Tape, Showing Up to Food Network in Flip-Flops While It Was Snowing May 12, 2026" [level=3] [ref=e209]:
+                  - link "Guy Fieri Talks His Audition Tape, Showing Up to Food Network in Flip-Flops While It Was Snowing May 12, 2026" [ref=e210] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/profiles/talent/guy-fieri/guy-talks-his-audition-tape-food-network-obsessed
+                    - generic [ref=e211]: Guy Fieri Talks His Audition Tape, Showing Up to Food Network in Flip-Flops While It Was Snowing
+                    - generic [ref=e212]: May 12, 2026
+                - generic [ref=e214]:
+                  - text: "By:"
+                  - link "Alyssa Kaufman Kopp" [ref=e215] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/profiles/editorial/alyssa-kaufman-kopp
+                - paragraph [ref=e217]: "The Mayor of Flavortown may not be a classically trained chef, but there’s one thing he’s always known: how to be himself."
+            - generic [ref=e218]:
+              - link [ref=e220] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/fn-dish/news/trader-joes-is-releasing-6-more-mini-totes
+                - img [ref=e221]
+              - generic [ref=e222]:
+                - generic [ref=e223]: Yesterday
+                - heading "Trader Joe’s Is Dropping Summer Fun Mini Insulated Totes May 12, 2026" [level=3] [ref=e224]:
+                  - link "Trader Joe’s Is Dropping Summer Fun Mini Insulated Totes May 12, 2026" [ref=e225] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/fn-dish/news/trader-joes-is-releasing-6-more-mini-totes
+                    - generic [ref=e226]: Trader Joe’s Is Dropping Summer Fun Mini Insulated Totes
+                    - generic [ref=e227]: May 12, 2026
+                - generic [ref=e229]:
+                  - text: "By:"
+                  - link "Amy Reiter" [ref=e230] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/profiles/editorial/amy-reiter
+                - paragraph [ref=e232]: Circle this date on your calendar.
+            - generic [ref=e233]:
+              - link [ref=e235] [cursor=pointer]:
+                - /url: //www.foodnetwork.com/fn-dish/news/pokemon-goldfish-are-back-with-more-packs
+                - img [ref=e236]
+              - generic [ref=e237]:
+                - generic [ref=e238]: Yesterday
+                - heading "Goldfish and Pokémon Drop Limited-Edition Collectible Packs May 12, 2026" [level=3] [ref=e239]:
+                  - link "Goldfish and Pokémon Drop Limited-Edition Collectible Packs May 12, 2026" [ref=e240] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/fn-dish/news/pokemon-goldfish-are-back-with-more-packs
+                    - generic [ref=e241]: Goldfish and Pokémon Drop Limited-Edition Collectible Packs
+                    - generic [ref=e242]: May 12, 2026
+                - generic [ref=e244]:
+                  - text: "By:"
+                  - link "Amy Reiter" [ref=e245] [cursor=pointer]:
+                    - /url: //www.foodnetwork.com/profiles/editorial/amy-reiter
+                - paragraph [ref=e247]: These Goldfish crackers look like Bulbasaur, Charmander, Squirtle and Pikachu.
+          - button "Load More" [ref=e250] [cursor=pointer]
+  - generic [ref=e258]:
+    - list [ref=e260]:
+      - listitem [ref=e261]:
+        - link "Site Map" [ref=e262] [cursor=pointer]:
+          - /url: //www.foodnetwork.com/site/site-map
+      - listitem [ref=e263]:
+        - link "Visitor Agreement" [ref=e264] [cursor=pointer]:
+          - /url: https://corporate.discovery.com/visitor-agreement/
+      - listitem [ref=e265]:
+        - link "AdChoices" [ref=e266] [cursor=pointer]:
+          - /url: https://www.wbdprivacy.com/policycenter/b2c/
+      - listitem [ref=e267]:
+        - link "Privacy Policy" [ref=e268] [cursor=pointer]:
+          - /url: https://www.wbdprivacy.com/policycenter/b2c/
+      - listitem [ref=e269]:
+        - link "About" [ref=e270] [cursor=pointer]:
+          - /url: //www.foodnetwork.com/site/about-foodnetwork-com
+      - listitem [ref=e271]:
+        - link "Newsroom" [ref=e272] [cursor=pointer]:
+          - /url: https://corporate.discovery.com/discovery-newsroom/
+      - listitem [ref=e273]:
+        - link "Advertise" [ref=e274] [cursor=pointer]:
+          - /url: https://corporate.discovery.com/contact/advertising/
+      - listitem [ref=e275]:
+        - link "Help" [ref=e276] [cursor=pointer]:
+          - /url: https://help.foodnetwork.com/
+      - listitem [ref=e277]:
+        - link "TV Ratings" [ref=e278] [cursor=pointer]:
+          - /url: http://www.tvguidelines.org/ratings.html
+      - listitem [ref=e279]:
+        - link "Online Closed Captioning" [ref=e280] [cursor=pointer]:
+          - /url: https://corporate.discovery.com/online-closed-captioning/
+      - listitem [ref=e281]:
+        - link "Accessibility" [ref=e282] [cursor=pointer]:
+          - /url: https://corporate.discovery.com/website-accessibility-statement/
+      - listitem [ref=e283]:
+        - link "Newsletters" [ref=e284] [cursor=pointer]:
+          - /url: //www.foodnetwork.com/site/newsletter-sign-up
+      - listitem [ref=e285]:
+        - link "Discovery, Inc." [ref=e286] [cursor=pointer]:
+          - /url: https://corporate.discovery.com/
+      - listitem [ref=e287]:
+        - button "Do Not Sell or Share My Personal Information" [ref=e288]
+    - list [ref=e289]:
+      - listitem [ref=e290]:
+        - link "International Editions" [ref=e291] [cursor=pointer]:
+          - /url: javascript:void(0);
+        - text: 
+      - listitem [ref=e292]:
+        - link "The Discovery Family of Networks" [ref=e293]:
+          - /url: javascript:void(0);
+        - text: 
+      - listitem [ref=e294]: © 2026 Warner Bros. Discovery, Inc. or its subsidiaries and affiliates. All rights reserved.

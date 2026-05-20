@@ -1,0 +1,1078 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Google News" [ref=e7] [cursor=pointer]:
+        - /url: ./?hl=en-US&gl=US&ceid=US%3Aen
+        - generic [ref=e9]: News
+      - generic [ref=e10]:
+        - search [ref=e12]:
+          - combobox "Search for topics, locations & sources" [ref=e19]
+          - button "Advanced search" [ref=e20] [cursor=pointer]:
+            - generic [ref=e21]:
+              - generic "Advanced search" [ref=e22]:
+                - img [ref=e23]
+              - tooltip [ref=e25]: Advanced search
+          - button "Search" [ref=e26] [cursor=pointer]:
+            - img [ref=e27]
+        - generic [ref=e30]:
+          - generic [ref=e35]:
+            - button "Help" [ref=e36] [cursor=pointer]:
+              - img [ref=e38]
+            - tooltip [ref=e40]: Help
+          - generic [ref=e45]:
+            - button "Settings" [ref=e46] [cursor=pointer]:
+              - img [ref=e48]
+            - tooltip [ref=e51]: Settings
+      - generic [ref=e53]:
+        - button "Google apps" [ref=e57] [cursor=pointer]:
+          - img [ref=e58]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&followup=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&hl=en-US&ec=GAZAqgM
+    - navigation [ref=e64]:
+      - tablist [ref=e65]:
+        - tab "Home" [selected] [ref=e66] [cursor=pointer]:
+          - tab "Home" [selected] [ref=e67]
+        - tab "For you" [ref=e68] [cursor=pointer]:
+          - tab "For you" [ref=e69]
+        - tab "Following" [ref=e70] [cursor=pointer]:
+          - tab "Following" [ref=e71]
+        - tab "U.S." [ref=e74] [cursor=pointer]:
+          - tab "U.S." [ref=e75]
+        - tab "World" [ref=e76] [cursor=pointer]:
+          - tab "World" [ref=e77]
+        - tab "Local" [ref=e78] [cursor=pointer]:
+          - tab "Local" [ref=e79]
+        - tab "Business" [ref=e80] [cursor=pointer]:
+          - tab "Business" [ref=e81]
+        - tab "Technology" [ref=e82] [cursor=pointer]:
+          - tab "Technology" [ref=e83]
+        - tab "Entertainment" [ref=e84] [cursor=pointer]:
+          - tab "Entertainment" [ref=e85]
+        - tab "Sports" [ref=e86] [cursor=pointer]:
+          - tab "Sports" [ref=e87]
+        - tab "Science" [ref=e88] [cursor=pointer]:
+          - tab "Science" [ref=e89]
+        - tab "Health" [ref=e90] [cursor=pointer]:
+          - tab "Health" [ref=e91]
+  - main [ref=e96]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - heading "Your briefing" [level=1] [ref=e102]
+          - paragraph [ref=e103]: Thursday, May 14
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: Today
+              - img [ref=e110]
+              - generic [ref=e111]:
+                - generic [ref=e112]: 36°
+                - generic [ref=e113]: 27°
+            - generic [ref=e114]:
+              - generic [ref=e115]: Fri
+              - img [ref=e116]
+              - generic [ref=e117]:
+                - generic [ref=e118]: 36°
+                - generic [ref=e119]: 27°
+            - generic [ref=e120]:
+              - generic [ref=e121]: Sat
+              - img [ref=e122]
+              - generic [ref=e123]:
+                - generic [ref=e124]: 34°
+                - generic [ref=e125]: 26°
+            - generic [ref=e126]:
+              - generic [ref=e127]: Sun
+              - img [ref=e128]
+              - generic [ref=e129]:
+                - generic [ref=e130]: 34°
+                - generic [ref=e131]: 26°
+          - generic [ref=e132]:
+            - button "Expand to view forecast" [ref=e133] [cursor=pointer]:
+              - img [ref=e134]
+            - generic "Ho Chi Minh City, 28°C, thunderstorms" [ref=e136]:
+              - img "thunderstorms" [ref=e137]:
+                - img [ref=e139]
+              - generic [ref=e144]:
+                - generic [ref=e145]:
+                  - generic [ref=e146]: Ho Chi Minh City
+                  - button "Use precise location" [ref=e147] [cursor=pointer]:
+                    - img [ref=e148]
+                - generic [ref=e150]: 28°C
+                - link "Google Weather" [ref=e151] [cursor=pointer]:
+                  - /url: https://support.google.com/websearch/answer/13687874
+      - generic [ref=e153]:
+        - heading "Top stories" [level=3] [ref=e156]:
+          - link "Top stories" [ref=e157] [cursor=pointer]:
+            - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+            - text: Top stories
+            - img [ref=e158]
+        - generic [ref=e163]:
+          - link "Kouri Richins' sentencing hearing" [ref=e165] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lhdmRLUEVSRmF5YnE1YVBmY1BTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - text: Kouri Richins' sentencing hearing chevron_right
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - link [ref=e169] [cursor=pointer]:
+                - /url: ./read/CBMiekFVX3lxTE9QUWk1TmhURHZUdGtDS080a3BVcU9valp5YTRqdlBUNG5FM3RPckJPOGxXS2R3MC1GRk12NlhxWmhoQTVUREp3OVRnVUZNYTdYVF9LcU1GOXljUlJzY1RlNmVDQ29BSlMtd01zXzlHUXNWSndKWlFhTFhR?hl=en-US&gl=US&ceid=US%3Aen
+              - figure [ref=e170]
+              - generic [ref=e171]:
+                - generic [ref=e174]: The Salt Lake Tribune
+                - generic [ref=e178]:
+                  - generic:
+                    - button "More - Judge sentences Kouri Richins to life in prison for husband’s murder" [ref=e179] [cursor=pointer]:
+                      - img [ref=e181]
+                    - tooltip [ref=e183]: More
+              - link "Judge sentences Kouri Richins to life in prison for husband’s murder - The Salt Lake Tribune - 1 hour ago - By Jordan Miller & Jessica Schreifels" [ref=e184] [cursor=pointer]:
+                - /url: ./read/CBMiekFVX3lxTE9QUWk1TmhURHZUdGtDS080a3BVcU9valp5YTRqdlBUNG5FM3RPckJPOGxXS2R3MC1GRk12NlhxWmhoQTVUREp3OVRnVUZNYTdYVF9LcU1GOXljUlJzY1RlNmVDQ29BSlMtd01zXzlHUXNWSndKWlFhTFhR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Judge sentences Kouri Richins to life in prison for husband’s murder
+              - generic [ref=e185]:
+                - time [ref=e186]: 1 hour ago
+                - separator [ref=e187]
+                - generic [ref=e188]: By Jordan Miller & Jessica Schreifels
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - link [ref=e192] [cursor=pointer]:
+                  - /url: ./read/CBMidkFVX3lxTFBLa1pGdVBDZG1leVgxMGRwQzVpaWp0UDBJM2FoeElKTjVDSzZrRks3b1BHZ0dvM3IxajBYQ2VWUDU3a3BlQVE4RG1nSldKU3UxeXMzdkJXSW9sbFFMQTFDTGlsd0tCVE5jY2t6TTlJbGNBMk00UkE?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e193]:
+                  - generic [ref=e196]: The New York Times
+                  - generic [ref=e200]:
+                    - generic:
+                      - button "More - Utah Children’s Book Author Who Poisoned Husband Will Spend Life in Prison" [ref=e201] [cursor=pointer]:
+                        - img [ref=e203]
+                      - tooltip [ref=e205]: More
+                - link "Utah Children’s Book Author Who Poisoned Husband Will Spend Life in Prison - The New York Times - 1 hour ago - By Remy Tumin" [ref=e206] [cursor=pointer]:
+                  - /url: ./read/CBMidkFVX3lxTFBLa1pGdVBDZG1leVgxMGRwQzVpaWp0UDBJM2FoeElKTjVDSzZrRks3b1BHZ0dvM3IxajBYQ2VWUDU3a3BlQVE4RG1nSldKU3UxeXMzdkJXSW9sbFFMQTFDTGlsd0tCVE5jY2t6TTlJbGNBMk00UkE?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Utah Children’s Book Author Who Poisoned Husband Will Spend Life in Prison
+                - generic [ref=e207]:
+                  - time [ref=e208]: 1 hour ago
+                  - separator [ref=e209]
+                  - generic [ref=e210]: By Remy Tumin
+              - generic [ref=e211]:
+                - link [ref=e213] [cursor=pointer]:
+                  - /url: ./read/CBMi3gFBVV95cUxOWVhId1NveUVwZDB5YUV0RmtKVC1SOU5ra2JOcGpBdmlTYVFlN2lSSmVScmV6ZGxfSWMwdUNEbTJuR3owSFVhOERGYnppOGtlM0d3TzFPUERsR1BwY2gtc19kVWNwY1FudTBhVlY5X1U2YTN1ZkJ6RUdFNEpZUlljLVA4anNDVWp2ZWxHSGdGT1FUdUhyRng2R1dWa1dOUnBFTXdEbWdGa1hYTTBzYTZfRWoyMmdaSTBGenlGaFJsU3JjRWI1UmhMNDZoZ0dQMDh4RWRReWd1Tm0yQzZYSkE?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e214]:
+                  - generic [ref=e217]: Los Angeles Times
+                  - generic [ref=e221]:
+                    - generic:
+                      - button "More - Kouri Richins, who wrote a children’s book on grief after her husband’s death, gets life sentence" [ref=e222] [cursor=pointer]:
+                        - img [ref=e224]
+                      - tooltip [ref=e226]: More
+                - link "Kouri Richins, who wrote a children’s book on grief after her husband’s death, gets life sentence - Los Angeles Times - 8 minutes ago - By Hannah Schoenbaum" [ref=e227] [cursor=pointer]:
+                  - /url: ./read/CBMi3gFBVV95cUxOWVhId1NveUVwZDB5YUV0RmtKVC1SOU5ra2JOcGpBdmlTYVFlN2lSSmVScmV6ZGxfSWMwdUNEbTJuR3owSFVhOERGYnppOGtlM0d3TzFPUERsR1BwY2gtc19kVWNwY1FudTBhVlY5X1U2YTN1ZkJ6RUdFNEpZUlljLVA4anNDVWp2ZWxHSGdGT1FUdUhyRng2R1dWa1dOUnBFTXdEbWdGa1hYTTBzYTZfRWoyMmdaSTBGenlGaFJsU3JjRWI1UmhMNDZoZ0dQMDh4RWRReWd1Tm0yQzZYSkE?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Kouri Richins, who wrote a children’s book on grief after her husband’s death, gets life sentence
+                - generic [ref=e228]:
+                  - time [ref=e229]: 8 minutes ago
+                  - separator [ref=e230]
+                  - generic [ref=e231]: By Hannah Schoenbaum
+              - generic [ref=e232]:
+                - link [ref=e234] [cursor=pointer]:
+                  - /url: ./read/CBMirwFBVV95cUxPaFpOcVNOOUI5Qm16TmV3X0VzOVd3SHU3em12V2YtQVhoU0laRWN0QWw2aXBBSWY0MVJJV3YtNkRWb3JZVmxmaXlXUXNiM0NRUEEzLXg4SGtlV0dWZnhKN0NkT20tQVVVNU9LRnBOM21HVkRWOUE2cy1wbVBLdzBsYlZLTHRIVnNROEVMZTRDTUFsNmViS2VEWDZjeW9lUXRYemZCVXBtWEg1emlacEk0?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e235]:
+                  - generic [ref=e238]: NBC News
+                  - generic [ref=e242]:
+                    - generic:
+                      - button "More - Utah grief author sentenced to life in prison in husband’s poisoning death" [ref=e243] [cursor=pointer]:
+                        - img [ref=e245]
+                      - tooltip [ref=e247]: More
+                - link "Utah grief author sentenced to life in prison in husband’s poisoning death - NBC News - 51 minutes ago - By minyvonne burke" [ref=e248] [cursor=pointer]:
+                  - /url: ./read/CBMirwFBVV95cUxPaFpOcVNOOUI5Qm16TmV3X0VzOVd3SHU3em12V2YtQVhoU0laRWN0QWw2aXBBSWY0MVJJV3YtNkRWb3JZVmxmaXlXUXNiM0NRUEEzLXg4SGtlV0dWZnhKN0NkT20tQVVVNU9LRnBOM21HVkRWOUE2cy1wbVBLdzBsYlZLTHRIVnNROEVMZTRDTUFsNmViS2VEWDZjeW9lUXRYemZCVXBtWEg1emlacEk0?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Utah grief author sentenced to life in prison in husband’s poisoning death
+                - generic [ref=e249]:
+                  - time [ref=e250]: 51 minutes ago
+                  - separator [ref=e251]
+                  - generic [ref=e252]: By minyvonne burke
+          - link "See more headlines & perspectives - Kouri Richins' sentencing hearing" [ref=e255] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lhdmRLUEVSRmF5YnE1YVBmY1BTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - img [ref=e256]
+            - generic [ref=e258]: See more headlines & perspectives
+        - generic [ref=e262]:
+          - link "Donald Trump arrives in Beijing for summit with Xi Jinping" [ref=e264] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lLLWFpRUVSRVlfUDg3cWpVSjRpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - text: Donald Trump arrives in Beijing for summit with Xi Jinping chevron_right
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - link [ref=e268] [cursor=pointer]:
+                - /url: ./read/CBMimgFBVV95cUxQNFZ6WmIxTlZVRmhiQW1MUmFZTkJCXzU4ZlJCcGc5eURLRXhlTHBPWmFDcEZYd3hsN3ZSZWhwMWw4dXotclVKOW9aM2dIVmhRVnBtUlA0eFFaN053cHFYYVRpVE5xV29jWkN6V1pLOGMwck5rdENrUTFLM0pFOGpMUzcwMDhwelFzV0dTZTJsNXJNcG5HWHEyVnJR?hl=en-US&gl=US&ceid=US%3Aen
+              - figure [ref=e269]
+              - generic [ref=e270]:
+                - generic [ref=e273]: The Guardian
+                - generic [ref=e277]:
+                  - generic:
+                    - 'button "More - Trump and Xi tête-à-tête: five key issues on the table in China" [ref=e278] [cursor=pointer]':
+                      - img [ref=e280]
+                    - tooltip [ref=e282]: More
+              - 'link "Trump and Xi tête-à-tête: five key issues on the table in China - The Guardian - 2 hours ago - By Mark Saunokonoko" [ref=e283] [cursor=pointer]':
+                - /url: ./read/CBMimgFBVV95cUxQNFZ6WmIxTlZVRmhiQW1MUmFZTkJCXzU4ZlJCcGc5eURLRXhlTHBPWmFDcEZYd3hsN3ZSZWhwMWw4dXotclVKOW9aM2dIVmhRVnBtUlA0eFFaN053cHFYYVRpVE5xV29jWkN6V1pLOGMwck5rdENrUTFLM0pFOGpMUzcwMDhwelFzV0dTZTJsNXJNcG5HWHEyVnJR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Trump and Xi tête-à-tête: five key issues on the table in China"
+              - generic [ref=e284]:
+                - time [ref=e285]: 2 hours ago
+                - separator [ref=e286]
+                - generic [ref=e287]: By Mark Saunokonoko
+            - generic [ref=e288]:
+              - generic [ref=e289]:
+                - link [ref=e291] [cursor=pointer]:
+                  - /url: ./read/CBMie0FVX3lxTFA0LXNSdGhVUUlfVzRRZkwySUdwV3E3Z19zR0Q0UkVESlRJYjd3QXFhdWNRdUhCbDZKU0tEU3RDYjI0b2ZBTl9sSDV1bkJtMk9yMjlHX0NQdG9ack8zODQ2M0hqV2lRUzE4N1NaSVVPaFAwUlJoMTNEam9RUQ?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e292]:
+                  - generic [ref=e295]: CNN
+                  - generic [ref=e299]:
+                    - generic:
+                      - button "More - Trump to meet with China’s Xi for high-stakes summit in Beijing" [ref=e300] [cursor=pointer]:
+                        - img [ref=e302]
+                      - tooltip [ref=e304]: More
+                - link "Trump to meet with China’s Xi for high-stakes summit in Beijing - CNN - 1 hour ago - By Betsy Klein" [ref=e305] [cursor=pointer]:
+                  - /url: ./read/CBMie0FVX3lxTFA0LXNSdGhVUUlfVzRRZkwySUdwV3E3Z19zR0Q0UkVESlRJYjd3QXFhdWNRdUhCbDZKU0tEU3RDYjI0b2ZBTl9sSDV1bkJtMk9yMjlHX0NQdG9ack8zODQ2M0hqV2lRUzE4N1NaSVVPaFAwUlJoMTNEam9RUQ?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Trump to meet with China’s Xi for high-stakes summit in Beijing
+                - generic [ref=e306]:
+                  - time [ref=e307]: 1 hour ago
+                  - separator [ref=e308]
+                  - generic [ref=e309]: By Betsy Klein
+              - generic [ref=e310]:
+                - link [ref=e312] [cursor=pointer]:
+                  - /url: ./read/CBMiggFBVV95cUxQZXFUNWhnR0ZZaHRXVUM3UGhLdFMzTDZBRERHbEd6c1ppQmlJZWxINmtYV3BfWlI0MWp6U2VxUUhNVDFaaVZCM243TjBzeTd2cnlKUGs5U3hCcWZzM0pMOUhLa1V4WEZubm1PUUF2UGVBa3hjbjJVUnd4cldhdmRTR1dR?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e313]:
+                  - generic [ref=e316]: The New York Times
+                  - generic [ref=e320]:
+                    - generic:
+                      - button "More - Trump in Beijing" [ref=e321] [cursor=pointer]:
+                        - img [ref=e323]
+                      - tooltip [ref=e325]: More
+                - link "Trump in Beijing - The New York Times - 53 minutes ago - By Katrin Bennhold" [ref=e326] [cursor=pointer]:
+                  - /url: ./read/CBMiggFBVV95cUxQZXFUNWhnR0ZZaHRXVUM3UGhLdFMzTDZBRERHbEd6c1ppQmlJZWxINmtYV3BfWlI0MWp6U2VxUUhNVDFaaVZCM243TjBzeTd2cnlKUGs5U3hCcWZzM0pMOUhLa1V4WEZubm1PUUF2UGVBa3hjbjJVUnd4cldhdmRTR1dR?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Trump in Beijing
+                - generic [ref=e327]:
+                  - time [ref=e328]: 53 minutes ago
+                  - separator [ref=e329]
+                  - generic [ref=e330]: By Katrin Bennhold
+              - generic [ref=e331]:
+                - link [ref=e333] [cursor=pointer]:
+                  - /url: ./read/CBMiekFVX3lxTFBmZndSckw4MWZhd25HUXhmRWVDTFVIaGlKUjFjX0U2ZnU4cmZ5NlZibjFVV24zajlVa196ZGRfN25NMHptZUpQaUJqMWNwSXlwajJxWHg2b3FncURoS00yTHZOVjBKM054SUtnWk9GUFYtS2poeDhtOUpn0gF_QVVfeXFMTXd0Z0VnMUl1cHpHaDYybTd6djE2dXlnQUllTG1udmYyWWNUVnpzWEJLYlBTaVNJM2x3N21Wc1UxLXdLN1hCZXY3MG0xN0VINHNmNXVwRkNHTVY1MW9iZkV3ajBjWll0NENpYVIyUEtSVk5tX3ZyMUdrM0tuWGZCNA?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e334]:
+                  - generic [ref=e337]: CBS News
+                  - generic [ref=e341]:
+                    - generic:
+                      - button "More - Trump arrives in Beijing to meet with China's President Xi Jinping" [ref=e342] [cursor=pointer]:
+                        - img [ref=e344]
+                      - tooltip [ref=e346]: More
+                - link "Trump arrives in Beijing to meet with China's President Xi Jinping - CBS News - 10 hours ago" [ref=e347] [cursor=pointer]:
+                  - /url: ./read/CBMiekFVX3lxTFBmZndSckw4MWZhd25HUXhmRWVDTFVIaGlKUjFjX0U2ZnU4cmZ5NlZibjFVV24zajlVa196ZGRfN25NMHptZUpQaUJqMWNwSXlwajJxWHg2b3FncURoS00yTHZOVjBKM054SUtnWk9GUFYtS2poeDhtOUpn0gF_QVVfeXFMTXd0Z0VnMUl1cHpHaDYybTd6djE2dXlnQUllTG1udmYyWWNUVnpzWEJLYlBTaVNJM2x3N21Wc1UxLXdLN1hCZXY3MG0xN0VINHNmNXVwRkNHTVY1MW9iZkV3ajBjWll0NENpYVIyUEtSVk5tX3ZyMUdrM0tuWGZCNA?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Trump arrives in Beijing to meet with China's President Xi Jinping
+                - time [ref=e349]: 10 hours ago
+          - link "See more headlines & perspectives - Donald Trump arrives in Beijing for summit with Xi Jinping" [ref=e352] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lLLWFpRUVSRVlfUDg3cWpVSjRpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - img [ref=e353]
+            - generic [ref=e355]: See more headlines & perspectives
+        - generic [ref=e359]:
+          - generic [ref=e360]:
+            - link [ref=e362] [cursor=pointer]:
+              - /url: ./read/CBMihwFBVV95cUxOeTFpSFlRNUhnZjFaMHU3cXdFbW5idUNqd2haM0lhQm9LSTJsUTBWdW5uLTZlMVNzN2QyX0RyallRSE0xWEVNSnBWM1VQQXJ2YzlsQWlQQTV2RXB4cHFmRm90dVVQTmR6YzNCNngtTC01RlM3SG5Zb2xQR1g4ZDVRTFF0Z1RmM1E?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e364]:
+              - generic [ref=e365]:
+                - generic [ref=e368]: The New York Times
+                - generic [ref=e372]:
+                  - generic:
+                    - button "More - Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court" [ref=e373] [cursor=pointer]:
+                      - img [ref=e375]
+                    - tooltip [ref=e377]: More
+              - link "Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court - The New York Times - 3 hours ago - By Nicholas Bogel-Burroughs" [ref=e378] [cursor=pointer]:
+                - /url: ./read/CBMihwFBVV95cUxOeTFpSFlRNUhnZjFaMHU3cXdFbW5idUNqd2haM0lhQm9LSTJsUTBWdW5uLTZlMVNzN2QyX0RyallRSE0xWEVNSnBWM1VQQXJ2YzlsQWlQQTV2RXB4cHFmRm90dVVQTmR6YzNCNngtTC01RlM3SG5Zb2xQR1g4ZDVRTFF0Z1RmM1E?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court
+            - figure [ref=e379]
+          - generic [ref=e380]:
+            - time [ref=e381]: 3 hours ago
+            - separator [ref=e382]
+            - generic [ref=e383]: By Nicholas Bogel-Burroughs
+            - link "See more headlines & perspectives - Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court" [ref=e384] [cursor=pointer]:
+              - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNeXVPRUVSR1hmS1pucU44QTZTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+              - img [ref=e385]
+              - generic [ref=e387]: See more
+        - generic [ref=e391]:
+          - generic [ref=e392]:
+            - link [ref=e394] [cursor=pointer]:
+              - /url: ./read/CBMizgFBVV95cUxPeGVGc2hBTS0tUzRFYU5XU0FxR19wZElaN095ZjNGRFlQVExYcGplM2pXUnBveFk0NmF4ZWxKNDZ1RjR3RU9DRi1BUTZYNUp4MXlsWGlodEd3WW8wc29HUG1lZXZZbGh5WGxNSmVXLUdaVEk1VlV2N0dOSG9wT3VROHhpZXVfY2RvVU5xOVpuSF9FWE91dWY1d2sxRlFOR2lLLUN6T1dfblN6bndVZldGQ2JaTUVDQmJBalRJRjRJOHlBRGtPZEk4RTRzMDl2Zw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e396]:
+              - generic [ref=e397]:
+                - generic [ref=e400]: Reuters
+                - generic [ref=e404]:
+                  - generic:
+                    - button "More - Gunshots fired in standoff at Philippine Senate over ICC suspect" [ref=e405] [cursor=pointer]:
+                      - img [ref=e407]
+                    - tooltip [ref=e409]: More
+              - link "Gunshots fired in standoff at Philippine Senate over ICC suspect - Reuters - 4 hours ago - By Eloisa Lopez & Nestor A. Corrales" [ref=e410] [cursor=pointer]:
+                - /url: ./read/CBMizgFBVV95cUxPeGVGc2hBTS0tUzRFYU5XU0FxR19wZElaN095ZjNGRFlQVExYcGplM2pXUnBveFk0NmF4ZWxKNDZ1RjR3RU9DRi1BUTZYNUp4MXlsWGlodEd3WW8wc29HUG1lZXZZbGh5WGxNSmVXLUdaVEk1VlV2N0dOSG9wT3VROHhpZXVfY2RvVU5xOVpuSF9FWE91dWY1d2sxRlFOR2lLLUN6T1dfblN6bndVZldGQ2JaTUVDQmJBalRJRjRJOHlBRGtPZEk4RTRzMDl2Zw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Gunshots fired in standoff at Philippine Senate over ICC suspect
+            - figure [ref=e411]
+          - generic [ref=e412]:
+            - time [ref=e413]: 4 hours ago
+            - separator [ref=e414]
+            - generic [ref=e415]: By Eloisa Lopez & Nestor A. Corrales
+            - link "See more headlines & perspectives - Gunshots fired in standoff at Philippine Senate over ICC suspect" [ref=e416] [cursor=pointer]:
+              - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kzcXBtTkVSR1FLZmlsekwzZFBTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+              - img [ref=e417]
+              - generic [ref=e419]: See more
+      - generic [ref=e482]:
+        - heading "Picks for you" [level=3] [ref=e485]
+        - generic [ref=e486]:
+          - text: Sign in for personalized stories in your briefing & news feed
+          - generic [ref=e488]:
+            - generic [ref=e490]: Sign in
+            - link "Sign in" [ref=e491] [cursor=pointer]:
+              - /url: https://accounts.google.com/ServiceLogin?hl=en-US&continue=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&hl=en-US&gl=US&ceid=US%3Aen
+    - generic [ref=e494]:
+      - generic [ref=e495]:
+        - generic [ref=e496]:
+          - heading "More news" [level=2] [ref=e498]
+          - paragraph [ref=e500]: Sign in to get stories based on your interests
+        - generic [ref=e503]:
+          - generic [ref=e505]: Sign in
+          - link "Sign in" [ref=e506] [cursor=pointer]:
+            - /url: https://accounts.google.com/ServiceLogin?hl=en-US&continue=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en
+      - generic [ref=e507]:
+        - generic [ref=e508]:
+          - generic [ref=e511]:
+            - generic [ref=e512]:
+              - link [ref=e514] [cursor=pointer]:
+                - /url: ./read/CBMiogFBVV95cUxPRG54UGx3NDB4TTJnQTBhRHRQTEVkOE1xbVZtN2VseElQTkM0ZWROakotWlp5MFdSYktCZkN3RUFmczZ3RTIwbEFvZXRfSG1BNjFlM0x1dG5haHM3ZmJ2Sy1ERlpwUjFqTnFuV1hjalBhbXhpZE11YTUtRFVrX0ZFSFpRbzhDT3Ffcm5lRjBlTEcyMl9TbnczUHdZY0tDR19qMVHSAacBQVVfeXFMTXJUTVRfZ05uZVkzaVdtc2tEZGE2UWJwNWVWekV0MkxaaTNMeGpHclhmMlRmbjRxOV8zUC1qNXFTT2dkOWlWRHFIQ0lTZTYtbmJBMGxvbm1kV3ZJV3FweFhoRGhpN0I1cTNjQ0ViQ3RuaEdRQmdfbWVsLWx4UmpiVVlTdS1IVmYzc0k3NllhVV9vMVNhSGxoZU1QbldJQzVUMGhfMDVmWms?hl=en-US&gl=US&ceid=US%3Aen
+              - generic [ref=e516]:
+                - generic [ref=e517]:
+                  - generic [ref=e520]: HuffPost
+                  - generic [ref=e524]:
+                    - generic:
+                      - button "More - I'm A 41-Year-Old Single Mom. I'm Over Dating Men My Own Age." [ref=e525] [cursor=pointer]:
+                        - img [ref=e527]
+                      - tooltip [ref=e529]: More
+                - link "I'm A 41-Year-Old Single Mom. I'm Over Dating Men My Own Age. - HuffPost - 11 hours ago - By Sarah Bregel" [ref=e530] [cursor=pointer]:
+                  - /url: ./read/CBMiogFBVV95cUxPRG54UGx3NDB4TTJnQTBhRHRQTEVkOE1xbVZtN2VseElQTkM0ZWROakotWlp5MFdSYktCZkN3RUFmczZ3RTIwbEFvZXRfSG1BNjFlM0x1dG5haHM3ZmJ2Sy1ERlpwUjFqTnFuV1hjalBhbXhpZE11YTUtRFVrX0ZFSFpRbzhDT3Ffcm5lRjBlTEcyMl9TbnczUHdZY0tDR19qMVHSAacBQVVfeXFMTXJUTVRfZ05uZVkzaVdtc2tEZGE2UWJwNWVWekV0MkxaaTNMeGpHclhmMlRmbjRxOV8zUC1qNXFTT2dkOWlWRHFIQ0lTZTYtbmJBMGxvbm1kV3ZJV3FweFhoRGhpN0I1cTNjQ0ViQ3RuaEdRQmdfbWVsLWx4UmpiVVlTdS1IVmYzc0k3NllhVV9vMVNhSGxoZU1QbldJQzVUMGhfMDVmWms?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: I'm A 41-Year-Old Single Mom. I'm Over Dating Men My Own Age.
+              - figure [ref=e531]
+            - generic [ref=e532]:
+              - time [ref=e533]: 11 hours ago
+              - separator [ref=e534]
+              - generic [ref=e535]: By Sarah Bregel
+          - separator [ref=e536]
+        - generic [ref=e537]:
+          - generic [ref=e540]:
+            - generic [ref=e541]:
+              - link [ref=e543] [cursor=pointer]:
+                - /url: ./read/CBMihgFBVV95cUxNNHJ3dHFtSGRlb2RUT1RGenJXbVBySWV4MFpsOVhOcXBvSXRjLTRwUnU4elB6WEJBcXpzWmVTbU9HRHZvb21SNVk1TVQxTWZuUjNkYXNlWXBQYzVldHYzOWFZN3QtV0Y2SGhOSGNWY3ZpblRncXpFLUNoaGJLczQtQnRxVXRiQQ?hl=en-US&gl=US&ceid=US%3Aen
+              - generic [ref=e545]:
+                - generic [ref=e546]:
+                  - generic [ref=e549]: The New York Times
+                  - generic [ref=e553]:
+                    - generic:
+                      - button "More - Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say" [ref=e554] [cursor=pointer]:
+                        - img [ref=e556]
+                      - tooltip [ref=e558]: More
+                - link "Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say - The New York Times - 3 hours ago - By Julian E. Barnes, Mark Mazzetti & Dustin Volz" [ref=e559] [cursor=pointer]:
+                  - /url: ./read/CBMihgFBVV95cUxNNHJ3dHFtSGRlb2RUT1RGenJXbVBySWV4MFpsOVhOcXBvSXRjLTRwUnU4elB6WEJBcXpzWmVTbU9HRHZvb21SNVk1TVQxTWZuUjNkYXNlWXBQYzVldHYzOWFZN3QtV0Y2SGhOSGNWY3ZpblRncXpFLUNoaGJLczQtQnRxVXRiQQ?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say
+              - figure [ref=e560]
+            - generic [ref=e561]:
+              - time [ref=e562]: 3 hours ago
+              - separator [ref=e563]
+              - generic [ref=e564]: By Julian E. Barnes, Mark Mazzetti & Dustin Volz
+              - generic [ref=e565]:
+                - link "See more headlines & perspectives - Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say" [ref=e567] [cursor=pointer]:
+                  - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2ljb29LUkVSRWFVUkpyalgxZ1NpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                  - img [ref=e568]
+                - tooltip [ref=e570]: See more headlines & perspectives
+          - separator [ref=e571]
+        - generic [ref=e572]:
+          - generic [ref=e575]:
+            - generic [ref=e576]:
+              - link [ref=e578] [cursor=pointer]:
+                - /url: ./read/CBMieEFVX3lxTE02SU40cU9vLURkVDVwRENYR0MwT1MxLWgyZXBGMzBvcGNBQlhrNFgtQUdULXpGY1NSRXR6T2ZHalNoNE5HYmFWeFlveUVMUzladlZpb0dBa3V5dWFId3EtcEtJNDdWX1JwanlhZXhMaXdBajVIOFdSaA?hl=en-US&gl=US&ceid=US%3Aen
+              - generic [ref=e580]:
+                - generic [ref=e581]:
+                  - generic [ref=e584]: CNN
+                  - generic [ref=e588]:
+                    - generic:
+                      - button "More - Livestreamer Chud the Builder known for posting controversial videos with racial slurs is in custody after shooting incident" [ref=e589] [cursor=pointer]:
+                        - img [ref=e591]
+                      - tooltip [ref=e593]: More
+                - link "Livestreamer Chud the Builder known for posting controversial videos with racial slurs is in custody after shooting incident - CNN - 1 hour ago - By Emma Tucker" [ref=e594] [cursor=pointer]:
+                  - /url: ./read/CBMieEFVX3lxTE02SU40cU9vLURkVDVwRENYR0MwT1MxLWgyZXBGMzBvcGNBQlhrNFgtQUdULXpGY1NSRXR6T2ZHalNoNE5HYmFWeFlveUVMUzladlZpb0dBa3V5dWFId3EtcEtJNDdWX1JwanlhZXhMaXdBajVIOFdSaA?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Livestreamer Chud the Builder known for posting controversial videos with racial slurs is in custody after shooting incident
+              - figure [ref=e595]
+            - generic [ref=e596]:
+              - time [ref=e597]: 1 hour ago
+              - separator [ref=e598]
+              - generic [ref=e599]: By Emma Tucker
+              - generic [ref=e600]:
+                - link "See more headlines & perspectives - Livestreamer Chud the Builder known for posting controversial videos with racial slurs is in custody after shooting incident" [ref=e602] [cursor=pointer]:
+                  - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2k1NnNTUkVSRmkwbjlneWZjaENpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                  - img [ref=e603]
+                - tooltip [ref=e605]: See more headlines & perspectives
+          - separator [ref=e606]
+        - generic [ref=e607]:
+          - generic [ref=e610]:
+            - generic [ref=e611]:
+              - link [ref=e613] [cursor=pointer]:
+                - /url: ./read/CBMiWkFVX3lxTE04S1hCcVhyZWRCZXpmR3d0Q3FDcnMwbDBOelpWNWRObmg0c3JrZmJscWQ5VmsyT25WeGNoODNiX0RvVWI4eFB4MDVsRDJyeGkxX3hGdnhHQUtadw?hl=en-US&gl=US&ceid=US%3Aen
+              - generic [ref=e615]:
+                - generic [ref=e616]:
+                  - generic [ref=e619]: BBC
+                  - generic [ref=e623]:
+                    - generic:
+                      - button "More - Passengers allowed to leave norovirus-hit cruise ship" [ref=e624] [cursor=pointer]:
+                        - img [ref=e626]
+                      - tooltip [ref=e628]: More
+                - link "Passengers allowed to leave norovirus-hit cruise ship - BBC - 1 hour ago - By Imogen James" [ref=e629] [cursor=pointer]:
+                  - /url: ./read/CBMiWkFVX3lxTE04S1hCcVhyZWRCZXpmR3d0Q3FDcnMwbDBOelpWNWRObmg0c3JrZmJscWQ5VmsyT25WeGNoODNiX0RvVWI4eFB4MDVsRDJyeGkxX3hGdnhHQUtadw?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Passengers allowed to leave norovirus-hit cruise ship
+              - figure [ref=e630]
+            - generic [ref=e631]:
+              - time [ref=e632]: 1 hour ago
+              - separator [ref=e633]
+              - generic [ref=e634]: By Imogen James
+              - generic [ref=e635]:
+                - link "See more headlines & perspectives - Passengers allowed to leave norovirus-hit cruise ship" [ref=e637] [cursor=pointer]:
+                  - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pzaHBLUkVSRmtRV3NkMHQ2d3pTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                  - img [ref=e638]
+                - tooltip [ref=e640]: See more headlines & perspectives
+          - separator [ref=e641]
+        - generic [ref=e645]:
+          - generic [ref=e646]:
+            - link [ref=e648] [cursor=pointer]:
+              - /url: ./read/CBMihAFBVV95cUxOY3p2TDJsMnIzVExnN1ZPNjNvdk5ibFB6aU9TX1pFc3ZhbktqTGNUWF81N1dJcDRhS3JVZUdKT1BGbVdEdDQ4cHg3MVhHbzJJSUNfNjRSdzVEYjNUNGtrbzRBa3NnaUhscDBZc2ZsWlMtaDd2NW43ZGszQXg0S0tqdEEwalE?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e650]:
+              - generic [ref=e651]:
+                - generic [ref=e654]: The New York Times
+                - generic [ref=e658]:
+                  - generic:
+                    - button "More - Top Kennedy Spokesman Resigns in Protest of Move to Allow Flavored Vapes" [ref=e659] [cursor=pointer]:
+                      - img [ref=e661]
+                    - tooltip [ref=e663]: More
+              - link "Top Kennedy Spokesman Resigns in Protest of Move to Allow Flavored Vapes - The New York Times - 5 hours ago - By Sheryl Gay Stolberg" [ref=e664] [cursor=pointer]:
+                - /url: ./read/CBMihAFBVV95cUxOY3p2TDJsMnIzVExnN1ZPNjNvdk5ibFB6aU9TX1pFc3ZhbktqTGNUWF81N1dJcDRhS3JVZUdKT1BGbVdEdDQ4cHg3MVhHbzJJSUNfNjRSdzVEYjNUNGtrbzRBa3NnaUhscDBZc2ZsWlMtaDd2NW43ZGszQXg0S0tqdEEwalE?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Top Kennedy Spokesman Resigns in Protest of Move to Allow Flavored Vapes
+            - figure [ref=e665]
+          - generic [ref=e666]:
+            - time [ref=e667]: 5 hours ago
+            - separator [ref=e668]
+            - generic [ref=e669]: By Sheryl Gay Stolberg
+            - generic [ref=e670]:
+              - link "See more headlines & perspectives - Top Kennedy Spokesman Resigns in Protest of Move to Allow Flavored Vapes" [ref=e672] [cursor=pointer]:
+                - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pPd0xpUkVSRkNMRDd4RWxSY1ppZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                - img [ref=e673]
+              - tooltip [ref=e675]: See more headlines & perspectives
+        - generic [ref=e679]:
+          - generic [ref=e680]:
+            - link [ref=e682] [cursor=pointer]:
+              - /url: ./read/CBMiWEFVX3lxTE11R1B4UEJJR1UwNnh0MnJVeHVkMmpQWnEycmhKQUdQdWhkaXZfem9NSERNNHlydXI5N0hDcGFZZ2ZZZkZHZVFmTkozUUlVSkRmWjN6OEZOWXY?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e684]:
+              - generic [ref=e685]:
+                - generic [ref=e688]: Cisco Blogs
+                - generic [ref=e692]:
+                  - generic:
+                    - button "More - Our Path Forward" [ref=e693] [cursor=pointer]:
+                      - img [ref=e695]
+                    - tooltip [ref=e697]: More
+              - link "Our Path Forward - Cisco Blogs - 1 hour ago - By Chuck Robbins" [ref=e698] [cursor=pointer]:
+                - /url: ./read/CBMiWEFVX3lxTE11R1B4UEJJR1UwNnh0MnJVeHVkMmpQWnEycmhKQUdQdWhkaXZfem9NSERNNHlydXI5N0hDcGFZZ2ZZZkZHZVFmTkozUUlVSkRmWjN6OEZOWXY?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Our Path Forward
+            - figure [ref=e699]
+          - generic [ref=e700]:
+            - time [ref=e701]: 1 hour ago
+            - separator [ref=e702]
+            - generic [ref=e703]: By Chuck Robbins
+            - generic [ref=e704]:
+              - link "See more headlines & perspectives - Our Path Forward" [ref=e706] [cursor=pointer]:
+                - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lBaGV1UUVSRnRhdmMxQ25jdFF5Z0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                - img [ref=e707]
+              - tooltip [ref=e709]: See more headlines & perspectives
+    - generic [ref=e713]:
+      - generic [ref=e714]:
+        - heading "Your topics" [level=2] [ref=e716]
+        - button "Customize" [ref=e719]:
+          - img [ref=e722]
+          - generic [ref=e724]: Customize
+      - generic [ref=e725]:
+        - generic [ref=e728]:
+          - heading "U.S." [level=3] [ref=e730]:
+            - link "U.S." [ref=e731] [cursor=pointer]:
+              - /url: ./topics/CAAqIggKIhxDQkFTRHdvSkwyMHZNRGxqTjNjd0VnSmxiaWdBUAE?hl=en-US&gl=US&ceid=US%3Aen
+              - text: U.S.
+              - img [ref=e732]
+          - separator [ref=e734]
+          - generic [ref=e735]:
+            - generic [ref=e738]:
+              - generic [ref=e739]:
+                - link [ref=e741] [cursor=pointer]:
+                  - /url: ./read/CBMitgFBVV95cUxNbVFiMnJJUHBiNlRrbnRJMGtmOGVfRWY2MEFxSVdHZThNUEtKMWxaM0ktZ0NlMUVVbzdCZlhLd3Q0c2ltcnpJeVNlSlNkYzlXd1BDR0JyZ2tUb29rQnh6N2dVOTIyZ3BSUTJHdEhQenN5TDUxV1hDYkZ4cEdXRGVSNFV2RjhXMERmSTU3S0RDa2tkUzFYSDZzblo2T0dscWx2ZXEycWw3X2tEZXJpOWN1OHJhVHFKZw?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e743]:
+                  - generic [ref=e744]:
+                    - generic [ref=e747]: The Washington Post
+                    - generic [ref=e751]:
+                      - generic:
+                        - button "More - Court overturns Alex Murdaugh’s murder convictions in deaths of wife, son" [ref=e752] [cursor=pointer]:
+                          - img [ref=e754]
+                        - tooltip [ref=e756]: More
+                  - link "Court overturns Alex Murdaugh’s murder convictions in deaths of wife, son - The Washington Post - 28 minutes ago - By Amy B Wang" [ref=e757] [cursor=pointer]:
+                    - /url: ./read/CBMitgFBVV95cUxNbVFiMnJJUHBiNlRrbnRJMGtmOGVfRWY2MEFxSVdHZThNUEtKMWxaM0ktZ0NlMUVVbzdCZlhLd3Q0c2ltcnpJeVNlSlNkYzlXd1BDR0JyZ2tUb29rQnh6N2dVOTIyZ3BSUTJHdEhQenN5TDUxV1hDYkZ4cEdXRGVSNFV2RjhXMERmSTU3S0RDa2tkUzFYSDZzblo2T0dscWx2ZXEycWw3X2tEZXJpOWN1OHJhVHFKZw?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Court overturns Alex Murdaugh’s murder convictions in deaths of wife, son
+                - figure [ref=e758]
+              - generic [ref=e759]:
+                - time [ref=e760]: 28 minutes ago
+                - separator [ref=e761]
+                - generic [ref=e762]: By Amy B Wang
+                - generic [ref=e763]:
+                  - link "See more headlines & perspectives - Court overturns Alex Murdaugh’s murder convictions in deaths of wife, son" [ref=e765] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNeXVPRUVSR1dNRXVuSjU5N0tDZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e766]
+                  - tooltip [ref=e768]: See more headlines & perspectives
+            - separator [ref=e769]
+            - generic [ref=e772]:
+              - generic [ref=e773]:
+                - link [ref=e775] [cursor=pointer]:
+                  - /url: ./read/CBMijwFBVV95cUxPQk4zaDBjNmNQSFJhcGtwY1ZjU2tSSEFRbTItVTN4ZHA0WHVwU24xVDdDWHhjTG0tNC1ITXU3ZkU4TDlyQ0MyRHdmZUFYMTBxOUFMdUQxNllOWFNneFo2YklYb05sUk5ON0dkd2p4a2ZLcFpZNmxBeHFxN3pnaExndGxrTnMwdWczV3lIQXg3RQ?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e777]:
+                  - generic [ref=e778]:
+                    - generic [ref=e781]: The New York Times
+                    - generic [ref=e785]:
+                      - generic:
+                        - button "More - What to Watch at the High-Stakes U.S.-China Summit" [ref=e786] [cursor=pointer]:
+                          - img [ref=e788]
+                        - tooltip [ref=e790]: More
+                  - link "What to Watch at the High-Stakes U.S.-China Summit - The New York Times - 3 hours ago - By Edward Wong, Ana Claire Swanson & Alan Rappeport" [ref=e791] [cursor=pointer]:
+                    - /url: ./read/CBMijwFBVV95cUxPQk4zaDBjNmNQSFJhcGtwY1ZjU2tSSEFRbTItVTN4ZHA0WHVwU24xVDdDWHhjTG0tNC1ITXU3ZkU4TDlyQ0MyRHdmZUFYMTBxOUFMdUQxNllOWFNneFo2YklYb05sUk5ON0dkd2p4a2ZLcFpZNmxBeHFxN3pnaExndGxrTnMwdWczV3lIQXg3RQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: What to Watch at the High-Stakes U.S.-China Summit
+                - figure [ref=e792]
+              - generic [ref=e793]:
+                - time [ref=e794]: 3 hours ago
+                - separator [ref=e795]
+                - generic [ref=e796]: By Edward Wong, Ana Claire Swanson & Alan Rappeport
+                - generic [ref=e797]:
+                  - link "See more headlines & perspectives - What to Watch at the High-Stakes U.S.-China Summit" [ref=e799] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lLLWFpRUVSSGRVckkyZkRmTlppZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e800]
+                  - tooltip [ref=e802]: See more headlines & perspectives
+            - separator [ref=e803]
+            - generic [ref=e806]:
+              - generic [ref=e807]:
+                - link [ref=e809] [cursor=pointer]:
+                  - /url: ./read/CBMivAFBVV95cUxOc0U3UEhXbFNUSnI4YWYxUFNqOTJXR0NvNlRkdWJpelY4YUlkc3NyUTdzcXF0a0dQSWhVaS1mQllLUGxFb09zanZxRHhBb2UtT1J3NnZTRjZTLVNabjNTbTREd2pBXzBVT1BGWVZLNjVsb3N4aW0wWWViRFA2U1NubklqZW1JU1A5Nkl4am5wcmdHZGFSQWJUMlpGTjEtZk1HZGNBbDVRRmxGMHhLS0VVdUp5THRScWxRVW44Zg?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e811]:
+                  - generic [ref=e812]:
+                    - generic [ref=e815]: KSL News
+                    - generic [ref=e819]:
+                      - generic:
+                        - button "More - Kouri Richins sentenced to life without parole after her sons say they fear her" [ref=e820] [cursor=pointer]:
+                          - img [ref=e822]
+                        - tooltip [ref=e824]: More
+                  - link "Kouri Richins sentenced to life without parole after her sons say they fear her - KSL News - 1 hour ago - By Emily Ashcraft" [ref=e825] [cursor=pointer]:
+                    - /url: ./read/CBMivAFBVV95cUxOc0U3UEhXbFNUSnI4YWYxUFNqOTJXR0NvNlRkdWJpelY4YUlkc3NyUTdzcXF0a0dQSWhVaS1mQllLUGxFb09zanZxRHhBb2UtT1J3NnZTRjZTLVNabjNTbTREd2pBXzBVT1BGWVZLNjVsb3N4aW0wWWViRFA2U1NubklqZW1JU1A5Nkl4am5wcmdHZGFSQWJUMlpGTjEtZk1HZGNBbDVRRmxGMHhLS0VVdUp5THRScWxRVW44Zg?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Kouri Richins sentenced to life without parole after her sons say they fear her
+                - figure [ref=e826]
+              - generic [ref=e827]:
+                - time [ref=e828]: 1 hour ago
+                - separator [ref=e829]
+                - generic [ref=e830]: By Emily Ashcraft
+                - generic [ref=e831]:
+                  - link "See more headlines & perspectives - Kouri Richins sentenced to life without parole after her sons say they fear her" [ref=e833] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lhdmRLUEVSRzdxMjI1VXNia3BDZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e834]
+                  - tooltip [ref=e836]: See more headlines & perspectives
+        - generic [ref=e839]:
+          - heading "World" [level=3] [ref=e841]:
+            - link "World" [ref=e842] [cursor=pointer]:
+              - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx1YlY4U0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+              - text: World
+              - img [ref=e843]
+          - separator [ref=e845]
+          - generic [ref=e846]:
+            - generic [ref=e849]:
+              - generic [ref=e850]:
+                - link [ref=e852] [cursor=pointer]:
+                  - /url: ./read/CBMitgFBVV95cUxQOWNySm5kQ2p3ZmdSSkZvQVpMZXExeTNoWVhEa3ZkN3lFWUtoVkItcU5ZU3dFTW8tNTR2dmNoOGVoVFpsZk94ekUySkJXYlVBd0RIWTRUR2lBS2JDM3RPd180RDd2b2diWEE1TUd5U0lseXRvb284SUx5Wm56elRjYUR3aXRhT0d1VG5oQi16UGpGTDEtUUMxcVJoVjZUNXlRTm9rcmV6V19zUmtLajJuMlZBemtTdw?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e854]:
+                  - generic [ref=e855]:
+                    - generic [ref=e858]: Bloomberg.com
+                    - generic [ref=e862]:
+                      - generic:
+                        - button "More - Starmer Rival Streeting Prepares to Resign and Challenge Prime Minister" [ref=e863] [cursor=pointer]:
+                          - img [ref=e865]
+                        - tooltip [ref=e867]: More
+                  - link "Starmer Rival Streeting Prepares to Resign and Challenge Prime Minister - Bloomberg.com - 11 hours ago - By Alex Wickham & Ellen Milligan" [ref=e868] [cursor=pointer]:
+                    - /url: ./read/CBMitgFBVV95cUxQOWNySm5kQ2p3ZmdSSkZvQVpMZXExeTNoWVhEa3ZkN3lFWUtoVkItcU5ZU3dFTW8tNTR2dmNoOGVoVFpsZk94ekUySkJXYlVBd0RIWTRUR2lBS2JDM3RPd180RDd2b2diWEE1TUd5U0lseXRvb284SUx5Wm56elRjYUR3aXRhT0d1VG5oQi16UGpGTDEtUUMxcVJoVjZUNXlRTm9rcmV6V19zUmtLajJuMlZBemtTdw?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Starmer Rival Streeting Prepares to Resign and Challenge Prime Minister
+                - figure [ref=e869]
+              - generic [ref=e870]:
+                - time [ref=e871]: 11 hours ago
+                - separator [ref=e872]
+                - generic [ref=e873]: By Alex Wickham & Ellen Milligan
+                - generic [ref=e874]:
+                  - link "See more headlines & perspectives - Starmer Rival Streeting Prepares to Resign and Challenge Prime Minister" [ref=e876] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lYeHVtRUVSRS1pbmtVc2RxX3V5Z0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e877]
+                  - tooltip [ref=e879]: See more headlines & perspectives
+            - separator [ref=e880]
+            - generic [ref=e883]:
+              - generic [ref=e884]:
+                - link [ref=e886] [cursor=pointer]:
+                  - /url: ./read/CBMiygFBVV95cUxPZHBka0lybnhwRXkzY1pwOWpFSnN5Njd0RnFpNlg0ZlRYN1lqY3FFZ1dFOXJQUTBKczZITllGdU1TU01iMGNIWnNfYXVBeFVNZnVlaE02Wkd6T2lFTUo2VXBzeDBZVVAxNVZKUC1OZG9LUFVaQmMyR1dhaTMxYi1KZ0owc3JpNkhXYkUyY2xQaUcyNmI5YlU4U3FCVU9aNFk5SzJueFAwd3VNU0xOTmtXWHlNNTdxUW0wMGFtRnBaMmRTc0haakpTd25B?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e888]:
+                  - generic [ref=e889]:
+                    - generic [ref=e892]: Reuters
+                    - generic [ref=e896]:
+                      - generic:
+                        - button "More - Trump, Xi to weigh tariff cuts on $30 billion of imports in managed trade push" [ref=e897] [cursor=pointer]:
+                          - img [ref=e899]
+                        - tooltip [ref=e901]: More
+                  - link "Trump, Xi to weigh tariff cuts on $30 billion of imports in managed trade push - Reuters - 8 hours ago - By David Lawder" [ref=e902] [cursor=pointer]:
+                    - /url: ./read/CBMiygFBVV95cUxPZHBka0lybnhwRXkzY1pwOWpFSnN5Njd0RnFpNlg0ZlRYN1lqY3FFZ1dFOXJQUTBKczZITllGdU1TU01iMGNIWnNfYXVBeFVNZnVlaE02Wkd6T2lFTUo2VXBzeDBZVVAxNVZKUC1OZG9LUFVaQmMyR1dhaTMxYi1KZ0owc3JpNkhXYkUyY2xQaUcyNmI5YlU4U3FCVU9aNFk5SzJueFAwd3VNU0xOTmtXWHlNNTdxUW0wMGFtRnBaMmRTc0haakpTd25B?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Trump, Xi to weigh tariff cuts on $30 billion of imports in managed trade push
+                - figure [ref=e903]
+              - generic [ref=e904]:
+                - time [ref=e905]: 8 hours ago
+                - separator [ref=e906]
+                - generic [ref=e907]: By David Lawder
+                - generic [ref=e908]:
+                  - link "See more headlines & perspectives - Trump, Xi to weigh tariff cuts on $30 billion of imports in managed trade push" [ref=e910] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lVNGNhTkVSRVJ1MjdSVG9NWFp5Z0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e911]
+                  - tooltip [ref=e913]: See more headlines & perspectives
+            - separator [ref=e914]
+            - generic [ref=e917]:
+              - generic [ref=e918]:
+                - link [ref=e920] [cursor=pointer]:
+                  - /url: ./read/CBMipwFBVV95cUxPY3ZhVDVOVjgzNjhBVDV2d1lSbjhzdFMzb0pwTnlmdi1iWlRaTTNHb3g4a21UekdEWkE1Z2E4UFgtYlBBOTNqazRNcjVkQW42cXcxYlA4aU5na3VTUGh5ZDI4UkJUZGZ3UzdfYTlOOEVTWFh1MXRYemJvd0xka2stRkppdjNKMmpXMWxIWW9yRGdsQjlLRW9uY1BwU2JKTVZIQWdiZ2hWQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e922]:
+                  - generic [ref=e923]:
+                    - generic [ref=e926]: The New York Times
+                    - generic [ref=e930]:
+                      - generic:
+                        - button "More - Chaos in Philippines Senate as Duterte Ally Faces Arrest" [ref=e931] [cursor=pointer]:
+                          - img [ref=e933]
+                        - tooltip [ref=e935]: More
+                  - link "Chaos in Philippines Senate as Duterte Ally Faces Arrest - The New York Times - 3 hours ago - By Jason Gutierrez" [ref=e936] [cursor=pointer]:
+                    - /url: ./read/CBMipwFBVV95cUxPY3ZhVDVOVjgzNjhBVDV2d1lSbjhzdFMzb0pwTnlmdi1iWlRaTTNHb3g4a21UekdEWkE1Z2E4UFgtYlBBOTNqazRNcjVkQW42cXcxYlA4aU5na3VTUGh5ZDI4UkJUZGZ3UzdfYTlOOEVTWFh1MXRYemJvd0xka2stRkppdjNKMmpXMWxIWW9yRGdsQjlLRW9uY1BwU2JKTVZIQWdiZ2hWQQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Chaos in Philippines Senate as Duterte Ally Faces Arrest
+                - figure [ref=e937]
+              - generic [ref=e938]:
+                - time [ref=e939]: 3 hours ago
+                - separator [ref=e940]
+                - generic [ref=e941]: By Jason Gutierrez
+                - generic [ref=e942]:
+                  - link "See more headlines & perspectives - Chaos in Philippines Senate as Duterte Ally Faces Arrest" [ref=e944] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kzcXBtTkVSR2tZOTdaMWVDY2NpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e945]
+                  - tooltip [ref=e947]: See more headlines & perspectives
+        - generic [ref=e950]:
+          - heading "Business" [level=3] [ref=e952]:
+            - link "Business" [ref=e953] [cursor=pointer]:
+              - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+              - text: Business
+              - img [ref=e954]
+          - separator [ref=e956]
+          - generic [ref=e957]:
+            - generic [ref=e960]:
+              - generic [ref=e961]:
+                - link [ref=e963] [cursor=pointer]:
+                  - /url: ./read/CBMirAFBVV95cUxPVUQySkhMaTZoVFo0Tm5mbWwzNjJLNWpaV09hMGZkSFVVOTlqQkt3bUkyZGRFM01zWlFmYXlpRGZkcjM2a1BsWEtmclNQbWZnVGtlOUE3RFpKeWxrTnZ0RDJYQTZ6Wm5aWEVsWGtaYnkxMGFqa0VvRjNNaGxLWHd3OGgwZ3ZuN2NyZlBYLWVvLVE2R3lMVDlvaGFRRWNOWUpLZTV5bGY1aDJJaDNL?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e965]:
+                  - generic [ref=e966]:
+                    - generic [ref=e969]: The Washington Post
+                    - generic [ref=e973]:
+                      - generic:
+                        - button "More - Senate confirms new Fed chair as Trump allies warn rate cuts may have to wait" [ref=e974] [cursor=pointer]:
+                          - img [ref=e976]
+                        - tooltip [ref=e978]: More
+                  - link "Senate confirms new Fed chair as Trump allies warn rate cuts may have to wait - The Washington Post - 30 minutes ago - By Andrew Ackerman" [ref=e979] [cursor=pointer]:
+                    - /url: ./read/CBMirAFBVV95cUxPVUQySkhMaTZoVFo0Tm5mbWwzNjJLNWpaV09hMGZkSFVVOTlqQkt3bUkyZGRFM01zWlFmYXlpRGZkcjM2a1BsWEtmclNQbWZnVGtlOUE3RFpKeWxrTnZ0RDJYQTZ6Wm5aWEVsWGtaYnkxMGFqa0VvRjNNaGxLWHd3OGgwZ3ZuN2NyZlBYLWVvLVE2R3lMVDlvaGFRRWNOWUpLZTV5bGY1aDJJaDNL?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Senate confirms new Fed chair as Trump allies warn rate cuts may have to wait
+                - figure [ref=e980]
+              - generic [ref=e981]:
+                - time [ref=e982]: 30 minutes ago
+                - separator [ref=e983]
+                - generic [ref=e984]: By Andrew Ackerman
+                - generic [ref=e985]:
+                  - link "See more headlines & perspectives - Senate confirms new Fed chair as Trump allies warn rate cuts may have to wait" [ref=e987] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lQaU15UEVSR0RGUS1kaXdDaFF5Z0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e988]
+                  - tooltip [ref=e990]: See more headlines & perspectives
+            - separator [ref=e991]
+            - generic [ref=e994]:
+              - generic [ref=e995]:
+                - link [ref=e997] [cursor=pointer]:
+                  - /url: ./read/CBMiwwFBVV95cUxOZGxWdnBrU2hJb0YwbnhyWHFScXZ3Q3FncVQ0S0Q0b2IxX2owZ05vSy1QOHpXRHB1UTl2dEZqX3VwSHd3Z3pTTXRWdTVnaDl5UmRPX0luRUd6VnNLT0hRd3plTWtmUzZkX3hOekVpT0ZweE51aEdhd0phN19VU1BXZTFncTZCa1NZSUhmNmgyTUFkMWhQRk5ITXlmMUdLamRxaXc1c2VJS1FkY0hEWnJnR2FxcnFpdTdEa2RUTXhaRE9ialk?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e999]:
+                  - generic [ref=e1000]:
+                    - generic [ref=e1003]: Seeking Alpha
+                    - generic [ref=e1007]:
+                      - generic:
+                        - button "More - Cisco soars after Q4 guidance tops estimate by nearly $1B as AI infrastructure takes off" [ref=e1008] [cursor=pointer]:
+                          - img [ref=e1010]
+                        - tooltip [ref=e1012]: More
+                  - link "Cisco soars after Q4 guidance tops estimate by nearly $1B as AI infrastructure takes off - Seeking Alpha - 1 hour ago - By Brandon Evans" [ref=e1013] [cursor=pointer]:
+                    - /url: ./read/CBMiwwFBVV95cUxOZGxWdnBrU2hJb0YwbnhyWHFScXZ3Q3FncVQ0S0Q0b2IxX2owZ05vSy1QOHpXRHB1UTl2dEZqX3VwSHd3Z3pTTXRWdTVnaDl5UmRPX0luRUd6VnNLT0hRd3plTWtmUzZkX3hOekVpT0ZweE51aEdhd0phN19VU1BXZTFncTZCa1NZSUhmNmgyTUFkMWhQRk5ITXlmMUdLamRxaXc1c2VJS1FkY0hEWnJnR2FxcnFpdTdEa2RUTXhaRE9ialk?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Cisco soars after Q4 guidance tops estimate by nearly $1B as AI infrastructure takes off
+                - figure [ref=e1014]
+              - generic [ref=e1015]:
+                - time [ref=e1016]: 1 hour ago
+                - separator [ref=e1017]
+                - generic [ref=e1018]: By Brandon Evans
+                - generic [ref=e1019]:
+                  - link "See more headlines & perspectives - Cisco soars after Q4 guidance tops estimate by nearly $1B as AI infrastructure takes off" [ref=e1021] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lBaGV1UUVSRmY4U3gyN0tMYXppZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1022]
+                  - tooltip [ref=e1024]: See more headlines & perspectives
+            - separator [ref=e1025]
+            - generic [ref=e1028]:
+              - generic [ref=e1029]:
+                - link "Dow Jones -0.14% 49,693.20" [ref=e1030] [cursor=pointer]:
+                  - /url: https://www.google.com/search?q=INDEXDJX+.DJI&hl=en&source=news
+                  - generic [ref=e1033]: Dow Jones
+                  - generic [ref=e1034]: "-0.14%"
+                  - generic [ref=e1036]: 49,693.20
+                - link "S&P 500 +0.58% 7,444.25" [ref=e1037] [cursor=pointer]:
+                  - /url: https://www.google.com/search?q=INDEXSP+.INX&hl=en&source=news
+                  - generic [ref=e1040]: S&P 500
+                  - generic [ref=e1041]: +0.58%
+                  - generic [ref=e1043]: 7,444.25
+                - link "Nasdaq +1.20% 26,402.34" [ref=e1044] [cursor=pointer]:
+                  - /url: https://www.google.com/search?q=INDEXNASDAQ+.IXIC&hl=en&source=news
+                  - generic [ref=e1047]: Nasdaq
+                  - generic [ref=e1048]: +1.20%
+                  - generic [ref=e1050]: 26,402.34
+              - generic [ref=e1051]:
+                - time [ref=e1052]: 2 hours ago
+                - generic [ref=e1053]:
+                  - link "Disclaimer" [ref=e1054] [cursor=pointer]:
+                    - /url: //www.google.com/intl/en_US/googlefinance/disclaimer/
+                  - separator [ref=e1055]
+                  - link "More from Google Finance" [ref=e1056] [cursor=pointer]:
+                    - /url: https://finance.google.com/?hl=en&gl=US&source=news
+        - generic [ref=e1059]:
+          - heading "Technology" [level=3] [ref=e1061]:
+            - link "Technology" [ref=e1062] [cursor=pointer]:
+              - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGRqTVhZU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+              - text: Technology
+              - img [ref=e1063]
+          - separator [ref=e1065]
+          - generic [ref=e1066]:
+            - generic [ref=e1069]:
+              - generic [ref=e1070]:
+                - link [ref=e1072] [cursor=pointer]:
+                  - /url: ./read/CBMiowFBVV95cUxQNG50V183LTdIRm9JRmpMRjNONG44WHB1aVN3ZWw0MnRfTzYweFNsNlZIM1FNMFNCc1NZQlJoaE5QZUVFN015UnhaLThEWFBxUTBtc3FVaDBhMlVEZ0pXdlR3OGtjOVJJbGVrUUJGWXhVVEh5cW5uVE5ycmZUNWJvbTVFdk02d3FLNy1lTGFndlZzMk9OSEQxUGg4N29TcjFlU2JN?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1074]:
+                  - generic [ref=e1075]:
+                    - generic [ref=e1078]: 9to5Google
+                    - generic [ref=e1082]:
+                      - generic:
+                        - button "More - Google on its ‘continued commitment to Chromebooks’ after Googlebooks" [ref=e1083] [cursor=pointer]:
+                          - img [ref=e1085]
+                        - tooltip [ref=e1087]: More
+                  - link "Google on its ‘continued commitment to Chromebooks’ after Googlebooks - 9to5Google - 5 hours ago - By Abner Li" [ref=e1088] [cursor=pointer]:
+                    - /url: ./read/CBMiowFBVV95cUxQNG50V183LTdIRm9JRmpMRjNONG44WHB1aVN3ZWw0MnRfTzYweFNsNlZIM1FNMFNCc1NZQlJoaE5QZUVFN015UnhaLThEWFBxUTBtc3FVaDBhMlVEZ0pXdlR3OGtjOVJJbGVrUUJGWXhVVEh5cW5uVE5ycmZUNWJvbTVFdk02d3FLNy1lTGFndlZzMk9OSEQxUGg4N29TcjFlU2JN?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Google on its ‘continued commitment to Chromebooks’ after Googlebooks
+                - figure [ref=e1089]
+              - generic [ref=e1090]:
+                - time [ref=e1091]: 5 hours ago
+                - separator [ref=e1092]
+                - generic [ref=e1093]: By Abner Li
+                - generic [ref=e1094]:
+                  - link "See more headlines & perspectives - Google on its ‘continued commitment to Chromebooks’ after Googlebooks" [ref=e1096] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lVeVpTT0VSRS1OU3BsNUF2d05TZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1097]
+                  - tooltip [ref=e1099]: See more headlines & perspectives
+            - separator [ref=e1100]
+            - generic [ref=e1103]:
+              - generic [ref=e1104]:
+                - link [ref=e1106] [cursor=pointer]:
+                  - /url: ./read/CBMi1gFBVV95cUxQdDE2UloxemRja0lpeWE0bHhxb0ZKMGJhTjJhdlpSaUtRcjRxSndMQkpxYklCallkekFXWlZyTjZ4aUNsN2haOTBvNjE5M0VGQTNtRHM2eUhRaHBBRmh2ejRYWEdhdDEwZ1lwOC1PQ3VHOFJHRGhnXy1JTGkzZHdsS3dNLXdPcnBqN2lhQlEydHV4VzJMQzVsejhieFdTdGxvSnpRWXNvYTRsNXFfNHo2aDhVQndaUUZkVG9CUko5cnpqTmhRQXVZZEhJYUlEdjVvUmJMZkpB?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1108]:
+                  - generic [ref=e1109]:
+                    - generic [ref=e1112]: Forbes
+                    - generic [ref=e1116]:
+                      - generic:
+                        - 'button "More - Apple Releases iOS 26.5: New Update Adds Long-Awaited Feature For iPhone" [ref=e1117] [cursor=pointer]':
+                          - img [ref=e1119]
+                        - tooltip [ref=e1121]: More
+                  - 'link "Apple Releases iOS 26.5: New Update Adds Long-Awaited Feature For iPhone - Forbes - 59 minutes ago - By David Phelan" [ref=e1122] [cursor=pointer]':
+                    - /url: ./read/CBMi1gFBVV95cUxQdDE2UloxemRja0lpeWE0bHhxb0ZKMGJhTjJhdlpSaUtRcjRxSndMQkpxYklCallkekFXWlZyTjZ4aUNsN2haOTBvNjE5M0VGQTNtRHM2eUhRaHBBRmh2ejRYWEdhdDEwZ1lwOC1PQ3VHOFJHRGhnXy1JTGkzZHdsS3dNLXdPcnBqN2lhQlEydHV4VzJMQzVsejhieFdTdGxvSnpRWXNvYTRsNXFfNHo2aDhVQndaUUZkVG9CUko5cnpqTmhRQXVZZEhJYUlEdjVvUmJMZkpB?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: "Apple Releases iOS 26.5: New Update Adds Long-Awaited Feature For iPhone"
+                - figure [ref=e1123]
+              - generic [ref=e1124]:
+                - time [ref=e1125]: 59 minutes ago
+                - separator [ref=e1126]
+                - generic [ref=e1127]: By David Phelan
+                - generic [ref=e1128]:
+                  - 'link "See more headlines & perspectives - Apple Releases iOS 26.5: New Update Adds Long-Awaited Feature For iPhone" [ref=e1130] [cursor=pointer]':
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lScU9lSEVSRnpMd0ctZ3Y1alF5Z0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1131]
+                  - tooltip [ref=e1133]: See more headlines & perspectives
+            - separator [ref=e1134]
+            - generic [ref=e1137]:
+              - generic [ref=e1138]:
+                - link [ref=e1140] [cursor=pointer]:
+                  - /url: ./read/CBMixAFBVV95cUxNVlBLcEF4SnNaTjdkVHlnYklJX2dqWldwd0hFdW5KVGpyWkN4eWRLMVhBdlIyVTYxaUdBT0tOcmNEcGhoTV9wbHhFRFFzdjk3Z3lBRVg4UG9nVE5XamN1U2RGWDdwVUZrMnVBM0NCSDRMMUVISjRoRHZpYVEwSDVWdjh5TWV4cm9lOU5RU3VSQlQ0Q1Azb01YTW9IUWdWT3VxaF9KaXdnS243NGs4MVRhRE5DNWRKX1dKR0hFMEIwcUVDTXZG?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1142]:
+                  - generic [ref=e1143]:
+                    - generic [ref=e1146]: PhoneArena
+                    - generic [ref=e1150]:
+                      - generic:
+                        - button "More - Apple pummels its Android rivals in the US smartphone market again, Motorola closes in on Samsung" [ref=e1151] [cursor=pointer]:
+                          - img [ref=e1153]
+                        - tooltip [ref=e1155]: More
+                  - link "Apple pummels its Android rivals in the US smartphone market again, Motorola closes in on Samsung - PhoneArena - 14 hours ago - By Adrian Diaconescu" [ref=e1156] [cursor=pointer]:
+                    - /url: ./read/CBMixAFBVV95cUxNVlBLcEF4SnNaTjdkVHlnYklJX2dqWldwd0hFdW5KVGpyWkN4eWRLMVhBdlIyVTYxaUdBT0tOcmNEcGhoTV9wbHhFRFFzdjk3Z3lBRVg4UG9nVE5XamN1U2RGWDdwVUZrMnVBM0NCSDRMMUVISjRoRHZpYVEwSDVWdjh5TWV4cm9lOU5RU3VSQlQ0Q1Azb01YTW9IUWdWT3VxaF9KaXdnS243NGs4MVRhRE5DNWRKX1dKR0hFMEIwcUVDTXZG?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Apple pummels its Android rivals in the US smartphone market again, Motorola closes in on Samsung
+                - figure [ref=e1157]
+              - generic [ref=e1158]:
+                - time [ref=e1159]: 14 hours ago
+                - separator [ref=e1160]
+                - generic [ref=e1161]: By Adrian Diaconescu
+                - generic [ref=e1162]:
+                  - link "See more headlines & perspectives - Apple pummels its Android rivals in the US smartphone market again, Motorola closes in on Samsung" [ref=e1164] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pjcXQtUUVSRUV4S2Rwb3RwZ3ZDZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1165]
+                  - tooltip [ref=e1167]: See more headlines & perspectives
+        - generic [ref=e1170]:
+          - heading "Entertainment" [level=3] [ref=e1172]:
+            - link "Entertainment" [ref=e1173] [cursor=pointer]:
+              - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNREpxYW5RU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+              - text: Entertainment
+              - img [ref=e1174]
+          - separator [ref=e1176]
+          - generic [ref=e1177]:
+            - generic [ref=e1180]:
+              - generic [ref=e1181]:
+                - link [ref=e1183] [cursor=pointer]:
+                  - /url: ./read/CBMipgFBVV95cUxQSFo3bEpMZ2E0cVUzNzJtNmtvbDczRWctam9NZGp5MWotSkRsRlIycXVTbWNob0VGZmxZQzhnalNBSVdLblhxQnlFOGhTTnFrM2Vvd0RHQWJwMlBraU4wRkJWVjNFWmx5UTdFcEcxb1VfNFdTZGVuNjlra29HcTdtQ0RUdlN5Z1F6OHB6R2t3OENQcEJtczFwTEM5SEdkWFY2Q0hJenlR?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1185]:
+                  - generic [ref=e1186]:
+                    - generic [ref=e1189]: NBC News
+                    - generic [ref=e1193]:
+                      - generic:
+                        - button "More - Drug counselor who distributed ketamine that killed Matthew Perry sentenced to 2 years" [ref=e1194] [cursor=pointer]:
+                          - img [ref=e1196]
+                        - tooltip [ref=e1198]: More
+                  - link "Drug counselor who distributed ketamine that killed Matthew Perry sentenced to 2 years - NBC News - 2 hours ago - By Kevin Nious & Dennis Romero" [ref=e1199] [cursor=pointer]:
+                    - /url: ./read/CBMipgFBVV95cUxQSFo3bEpMZ2E0cVUzNzJtNmtvbDczRWctam9NZGp5MWotSkRsRlIycXVTbWNob0VGZmxZQzhnalNBSVdLblhxQnlFOGhTTnFrM2Vvd0RHQWJwMlBraU4wRkJWVjNFWmx5UTdFcEcxb1VfNFdTZGVuNjlra29HcTdtQ0RUdlN5Z1F6OHB6R2t3OENQcEJtczFwTEM5SEdkWFY2Q0hJenlR?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Drug counselor who distributed ketamine that killed Matthew Perry sentenced to 2 years
+                - figure [ref=e1200]
+              - generic [ref=e1201]:
+                - time [ref=e1202]: 2 hours ago
+                - separator [ref=e1203]
+                - generic [ref=e1204]: By Kevin Nious & Dennis Romero
+                - generic [ref=e1205]:
+                  - link "See more headlines & perspectives - Drug counselor who distributed ketamine that killed Matthew Perry sentenced to 2 years" [ref=e1207] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2o1OWJtS0VSRmw5Unh5RGVxWEJDZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1208]
+                  - tooltip [ref=e1210]: See more headlines & perspectives
+            - separator [ref=e1211]
+            - generic [ref=e1214]:
+              - generic [ref=e1215]:
+                - link [ref=e1217] [cursor=pointer]:
+                  - /url: ./read/CBMinwFBVV95cUxPV1FGX3dmeWNsdXJuRVVRdlJ0U1h6WHZUcS1DTzNHS3VHT0N6dHhzRXJ1YV9GSTdsN0pVVDJTZmpEUmRwSWROenlPc0ljMUQyVGhUMUZnbzA1QlFxSjlRWDV0YlpuSklQT1dpZzBhVHdXbDR6S3p0RmNZczBKRHZWeHZ6ZmR1VVhfQlp4OUZRdDdjWWlSVHJfTVh5QkJxY1k?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1219]:
+                  - generic [ref=e1220]:
+                    - generic [ref=e1223]: The Hollywood Reporter
+                    - generic [ref=e1227]:
+                      - generic:
+                        - 'button "More - Marvel’s ‘Punisher: One Last Kill’ Mocked for “Unfinished” VFX Shot, Audio Issues" [ref=e1228] [cursor=pointer]':
+                          - img [ref=e1230]
+                        - tooltip [ref=e1232]: More
+                  - 'link "Marvel’s ‘Punisher: One Last Kill’ Mocked for “Unfinished” VFX Shot, Audio Issues - The Hollywood Reporter - 5 hours ago - By James Hibberd" [ref=e1233] [cursor=pointer]':
+                    - /url: ./read/CBMinwFBVV95cUxPV1FGX3dmeWNsdXJuRVVRdlJ0U1h6WHZUcS1DTzNHS3VHT0N6dHhzRXJ1YV9GSTdsN0pVVDJTZmpEUmRwSWROenlPc0ljMUQyVGhUMUZnbzA1QlFxSjlRWDV0YlpuSklQT1dpZzBhVHdXbDR6S3p0RmNZczBKRHZWeHZ6ZmR1VVhfQlp4OUZRdDdjWWlSVHJfTVh5QkJxY1k?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: "Marvel’s ‘Punisher: One Last Kill’ Mocked for “Unfinished” VFX Shot, Audio Issues"
+                - figure [ref=e1234]
+              - generic [ref=e1235]:
+                - time [ref=e1236]: 5 hours ago
+                - separator [ref=e1237]
+                - generic [ref=e1238]: By James Hibberd
+                - generic [ref=e1239]:
+                  - 'link "See more headlines & perspectives - Marvel’s ‘Punisher: One Last Kill’ Mocked for “Unfinished” VFX Shot, Audio Issues" [ref=e1241] [cursor=pointer]':
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lvd2JpSUVSSGJhU1VoS2NzaDlpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1242]
+                  - tooltip [ref=e1244]: See more headlines & perspectives
+            - separator [ref=e1245]
+            - generic [ref=e1248]:
+              - generic [ref=e1249]:
+                - link [ref=e1251] [cursor=pointer]:
+                  - /url: ./read/CBMimwFBVV95cUxPYTZxSjhJb0VRV3BIU2lxYWR4TkNKMVRvRm92YXE2ekdmUG1XNW5PQ1FPQWs1UkdYM2oweGVFOFFqMjBMYWFnT29HeGpmdFNsMTUxamcybVpocDF2VkxZblhJemRlZEJPWGJnVlRibW9maHItbXl2RDZBTXh2OFNmX01MLUtWa3lRM212Q3p3YUZwYzk5M0JqcEVsUQ?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1253]:
+                  - generic [ref=e1254]:
+                    - generic [ref=e1257]: Variety
+                    - generic [ref=e1261]:
+                      - generic:
+                        - button "More - ‘KPop Demon Hunters’ Global Concert Tour Set by Netflix and AEG Presents" [ref=e1262] [cursor=pointer]:
+                          - img [ref=e1264]
+                        - tooltip [ref=e1266]: More
+                  - link "‘KPop Demon Hunters’ Global Concert Tour Set by Netflix and AEG Presents - Variety - 2 hours ago - By Selome Hailu" [ref=e1267] [cursor=pointer]:
+                    - /url: ./read/CBMimwFBVV95cUxPYTZxSjhJb0VRV3BIU2lxYWR4TkNKMVRvRm92YXE2ekdmUG1XNW5PQ1FPQWs1UkdYM2oweGVFOFFqMjBMYWFnT29HeGpmdFNsMTUxamcybVpocDF2VkxZblhJemRlZEJPWGJnVlRibW9maHItbXl2RDZBTXh2OFNmX01MLUtWa3lRM212Q3p3YUZwYzk5M0JqcEVsUQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: ‘KPop Demon Hunters’ Global Concert Tour Set by Netflix and AEG Presents
+                - figure [ref=e1268]
+              - generic [ref=e1269]:
+                - time [ref=e1270]: 2 hours ago
+                - separator [ref=e1271]
+                - generic [ref=e1272]: By Selome Hailu
+                - generic [ref=e1273]:
+                  - link "See more headlines & perspectives - ‘KPop Demon Hunters’ Global Concert Tour Set by Netflix and AEG Presents" [ref=e1275] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2ljc3NpUkVSR0JnVXFlWUVlSGFDZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1276]
+                  - tooltip [ref=e1278]: See more headlines & perspectives
+        - generic [ref=e1281]:
+          - heading "Sports" [level=3] [ref=e1283]:
+            - link "Sports" [ref=e1284] [cursor=pointer]:
+              - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFp1ZEdvU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+              - text: Sports
+              - img [ref=e1285]
+          - separator [ref=e1287]
+          - generic [ref=e1288]:
+            - generic [ref=e1291]:
+              - generic [ref=e1292]:
+                - link [ref=e1294] [cursor=pointer]:
+                  - /url: ./read/CBMipAFBVV95cUxOSjZka1ZYT0YwVGY5eUFaUUVLVllmV3FuZXdNR2NMaUxSMGEzNlBTU2pNcWY3YzB3LTRDeWxHZE1vcWJiV3VCWEt6VnRsX2ZMeEN0RnpLR1h5LWMyTVpDZVZ0eXFlXy1DeEt4cUlTRnNlNGF4cHl0eHlQNWVoOEFsMVZDR1d3OEhmbG1Yd18xOHB1TGc4VWRpYU5KR1poV0ZSaC13Nw?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1296]:
+                  - generic [ref=e1297]:
+                    - generic [ref=e1300]: Green Bay Packers – packers.com
+                    - generic [ref=e1304]:
+                      - generic:
+                        - 'button "More - 2026 schedule update: Packers at Rams slated for night before Thanksgiving" [ref=e1305] [cursor=pointer]':
+                          - img [ref=e1307]
+                        - tooltip [ref=e1309]: More
+                  - 'link "2026 schedule update: Packers at Rams slated for night before Thanksgiving - Green Bay Packers – packers.com - 3 hours ago - By Wes Hodkiewicz" [ref=e1310] [cursor=pointer]':
+                    - /url: ./read/CBMipAFBVV95cUxOSjZka1ZYT0YwVGY5eUFaUUVLVllmV3FuZXdNR2NMaUxSMGEzNlBTU2pNcWY3YzB3LTRDeWxHZE1vcWJiV3VCWEt6VnRsX2ZMeEN0RnpLR1h5LWMyTVpDZVZ0eXFlXy1DeEt4cUlTRnNlNGF4cHl0eHlQNWVoOEFsMVZDR1d3OEhmbG1Yd18xOHB1TGc4VWRpYU5KR1poV0ZSaC13Nw?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: "2026 schedule update: Packers at Rams slated for night before Thanksgiving"
+                - figure [ref=e1311]
+              - generic [ref=e1312]:
+                - time [ref=e1313]: 3 hours ago
+                - separator [ref=e1314]
+                - generic [ref=e1315]: By Wes Hodkiewicz
+                - generic [ref=e1316]:
+                  - 'link "See more headlines & perspectives - 2026 schedule update: Packers at Rams slated for night before Thanksgiving" [ref=e1318] [cursor=pointer]':
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pOLWNXUkVSRzV6NFhTOWpNTDdTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1319]
+                  - tooltip [ref=e1321]: See more headlines & perspectives
+            - separator [ref=e1322]
+            - generic [ref=e1325]:
+              - generic [ref=e1326]:
+                - link [ref=e1328] [cursor=pointer]:
+                  - /url: ./read/CBMilAFBVV95cUxQTElKWkNUQTZVRDVxYzJ2NkVOYURsNHlhbnNIM1BhRFUxODEtQW4yLXJXWUo2c2ZhbmRuTXQ1eXVsZzRtTzdFMzk3R2ZNTHBJSGFBSXNpVE9HT1I4cFpvSEtsYUp2MU84RGpLLVpLdk1OeGNMemMzbnN3dFJqay1BNlpNRHh5a1pYdkR5THo5bExVQzZf?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1330]:
+                  - generic [ref=e1331]:
+                    - generic [ref=e1334]: Sports Illustrated
+                    - generic [ref=e1338]:
+                      - generic:
+                        - 'button "More - Albert Breer’s Mailbag: Offensive and Defensive Rookie of the Year Favorites" [ref=e1339] [cursor=pointer]':
+                          - img [ref=e1341]
+                        - tooltip [ref=e1343]: More
+                  - 'link "Albert Breer’s Mailbag: Offensive and Defensive Rookie of the Year Favorites - Sports Illustrated - 3 hours ago - By Albert Breer" [ref=e1344] [cursor=pointer]':
+                    - /url: ./read/CBMilAFBVV95cUxQTElKWkNUQTZVRDVxYzJ2NkVOYURsNHlhbnNIM1BhRFUxODEtQW4yLXJXWUo2c2ZhbmRuTXQ1eXVsZzRtTzdFMzk3R2ZNTHBJSGFBSXNpVE9HT1I4cFpvSEtsYUp2MU84RGpLLVpLdk1OeGNMemMzbnN3dFJqay1BNlpNRHh5a1pYdkR5THo5bExVQzZf?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: "Albert Breer’s Mailbag: Offensive and Defensive Rookie of the Year Favorites"
+                - figure [ref=e1345]
+              - generic [ref=e1346]:
+                - time [ref=e1347]: 3 hours ago
+                - separator [ref=e1348]
+                - generic [ref=e1349]: By Albert Breer
+            - separator [ref=e1350]
+            - generic [ref=e1353]:
+              - generic [ref=e1354]:
+                - link [ref=e1356] [cursor=pointer]:
+                  - /url: ./read/CBMibEFVX3lxTE03UVB5bzExLWc3WVRRbkRjckgyOU01N09xX2dON21HdDNzTWd3QnEzZDVTbUYwTVU4QXAxN2otOG0teE40aEpWdlUxR3hPMWFUa1F2YzlqT09YejA4T2hTRjJjSmFOY1dib0hyNw?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e1358]:
+                  - generic [ref=e1359]:
+                    - generic [ref=e1362]: Defector
+                    - generic [ref=e1366]:
+                      - generic:
+                        - button "More - Jason Collins Got To Tell His Own Story" [ref=e1367] [cursor=pointer]:
+                          - img [ref=e1369]
+                        - tooltip [ref=e1371]: More
+                  - link "Jason Collins Got To Tell His Own Story - Defector - 3 hours ago - By Samer Kalaf" [ref=e1372] [cursor=pointer]:
+                    - /url: ./read/CBMibEFVX3lxTE03UVB5bzExLWc3WVRRbkRjckgyOU01N09xX2dON21HdDNzTWd3QnEzZDVTbUYwTVU4QXAxN2otOG0teE40aEpWdlUxR3hPMWFUa1F2YzlqT09YejA4T2hTRjJjSmFOY1dib0hyNw?hl=en-US&gl=US&ceid=US%3Aen
+                    - text: Jason Collins Got To Tell His Own Story
+                - figure [ref=e1373]
+              - generic [ref=e1374]:
+                - time [ref=e1375]: 3 hours ago
+                - separator [ref=e1376]
+                - generic [ref=e1377]: By Samer Kalaf
+                - generic [ref=e1378]:
+                  - link "See more headlines & perspectives - Jason Collins Got To Tell His Own Story" [ref=e1380] [cursor=pointer]:
+                    - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pkaXQyS0VSRVVfWHk5YmtCOGR5Z0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+                    - img [ref=e1381]
+                  - tooltip [ref=e1383]: See more headlines & perspectives
+    - generic [ref=e1388]:
+      - heading "Beyond the front page" [level=2] [ref=e1389]
+      - paragraph [ref=e1390]: Notable stories and conversation starters
+      - generic [ref=e1391]:
+        - generic [ref=e1395]:
+          - generic [ref=e1396]:
+            - link [ref=e1398] [cursor=pointer]:
+              - /url: ./read/CBMiX0FVX3lxTE9FQjNGOGxJTURkY2NhTlJtTmFxTVdNUC1pb01rYnMtdGZhRllmTGVnS3NIeDlXSHNKRDR3eGpXU3FHRW1uWHBaNVBXNTFjZ0k3SjhRTHBqbnpteVdYeDhB?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1400]:
+              - generic [ref=e1401]:
+                - generic [ref=e1404]: The Cloudflare Blog
+                - generic [ref=e1408]:
+                  - generic:
+                    - 'button "More - When \"idle\" isn''t idle: how a Linux kernel optimization became a QUIC bug" [ref=e1409] [cursor=pointer]':
+                      - img [ref=e1411]
+                    - tooltip [ref=e1413]: More
+              - 'link "When \"idle\" isn''t idle: how a Linux kernel optimization became a QUIC bug - The Cloudflare Blog - 2 days ago" [ref=e1414] [cursor=pointer]':
+                - /url: ./read/CBMiX0FVX3lxTE9FQjNGOGxJTURkY2NhTlJtTmFxTVdNUC1pb01rYnMtdGZhRllmTGVnS3NIeDlXSHNKRDR3eGpXU3FHRW1uWHBaNVBXNTFjZ0k3SjhRTHBqbnpteVdYeDhB?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "When \"idle\" isn't idle: how a Linux kernel optimization became a QUIC bug"
+            - figure [ref=e1415]
+          - time [ref=e1417]: 2 days ago
+        - generic [ref=e1421]:
+          - generic [ref=e1422]:
+            - link [ref=e1424] [cursor=pointer]:
+              - /url: ./read/CBMib0FVX3lxTE9lN0xHcFloR0tEclhPaXJXQ3AxYjFyNlZzLTVNRmVVX0ctN3lESEVxRkRGd0otcTNoQUZxRjg0bHdEZFlweHJwVkxZYnY5V2pPdWN5TGZ1a3JkWlMwY1g3Nm9tWm9FSTI0UVRWbUFscw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1426]:
+              - generic [ref=e1427]:
+                - generic [ref=e1430]: ScienceDaily
+                - generic [ref=e1434]:
+                  - generic:
+                    - button "More - “Cannot be explained” – New ultra stainless steel stuns researchers" [ref=e1435] [cursor=pointer]:
+                      - img [ref=e1437]
+                    - tooltip [ref=e1439]: More
+              - link "“Cannot be explained” – New ultra stainless steel stuns researchers - ScienceDaily - 4 days ago" [ref=e1440] [cursor=pointer]:
+                - /url: ./read/CBMib0FVX3lxTE9lN0xHcFloR0tEclhPaXJXQ3AxYjFyNlZzLTVNRmVVX0ctN3lESEVxRkRGd0otcTNoQUZxRjg0bHdEZFlweHJwVkxZYnY5V2pPdWN5TGZ1a3JkWlMwY1g3Nm9tWm9FSTI0UVRWbUFscw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: “Cannot be explained” – New ultra stainless steel stuns researchers
+            - figure [ref=e1441]
+          - time [ref=e1443]: 4 days ago
+        - generic [ref=e1447]:
+          - generic [ref=e1448]:
+            - link [ref=e1450] [cursor=pointer]:
+              - /url: ./read/CBMieEFVX3lxTE9TTGo2OXAyTVBtNjd6QkVrZzBwRnJsN3c0dFZ5a2Q2Sk95TXlEOXZnaElTZFBUV2ZQRzlxTVhxQWFKUVpOQU1EbV9HcnIyU2xrZGRZS3JUbDZuNnJwVzZiVmg4Y1BVMzExUl9BWVQzOXNPeHhFN0xhTg?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1452]:
+              - generic [ref=e1453]:
+                - generic [ref=e1456]: WIRED
+                - generic [ref=e1460]:
+                  - generic:
+                    - button "More - CUDA Proves Nvidia Is a Software Company" [ref=e1461] [cursor=pointer]:
+                      - img [ref=e1463]
+                    - tooltip [ref=e1465]: More
+              - link "CUDA Proves Nvidia Is a Software Company - WIRED - 3 days ago - By Sheon Han" [ref=e1466] [cursor=pointer]:
+                - /url: ./read/CBMieEFVX3lxTE9TTGo2OXAyTVBtNjd6QkVrZzBwRnJsN3c0dFZ5a2Q2Sk95TXlEOXZnaElTZFBUV2ZQRzlxTVhxQWFKUVpOQU1EbV9HcnIyU2xrZGRZS3JUbDZuNnJwVzZiVmg4Y1BVMzExUl9BWVQzOXNPeHhFN0xhTg?hl=en-US&gl=US&ceid=US%3Aen
+                - text: CUDA Proves Nvidia Is a Software Company
+            - figure [ref=e1467]
+          - generic [ref=e1468]:
+            - time [ref=e1469]: 3 days ago
+            - separator [ref=e1470]
+            - generic [ref=e1471]: By Sheon Han
+        - generic [ref=e1475]:
+          - generic [ref=e1476]:
+            - link [ref=e1478] [cursor=pointer]:
+              - /url: ./read/CBMihAFBVV95cUxPck9Cakd0Qm9xQnlVN0dpWWJqYjZCY3U4bWV6SExFMzlkakdSM2djSmtodVk4c05ocXRmeEtCS2VsOUx3ODl5V2xTRzlURmh4bktIZURScnZuQXZFUkZVaXBMOVRvMFRpcFc3Y1lud1ZoVTNEWjY2a0I3LTBQaDNOd0thQTM?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1480]:
+              - generic [ref=e1481]:
+                - generic [ref=e1484]: The Hacker News
+                - generic [ref=e1488]:
+                  - generic:
+                    - button "More - Ollama Out-of-Bounds Read Vulnerability Allows Remote Process Memory Leak" [ref=e1489] [cursor=pointer]:
+                      - img [ref=e1491]
+                    - tooltip [ref=e1493]: More
+              - link "Ollama Out-of-Bounds Read Vulnerability Allows Remote Process Memory Leak - The Hacker News - 4 days ago - By Ravie Lakshmanan" [ref=e1494] [cursor=pointer]:
+                - /url: ./read/CBMihAFBVV95cUxPck9Cakd0Qm9xQnlVN0dpWWJqYjZCY3U4bWV6SExFMzlkakdSM2djSmtodVk4c05ocXRmeEtCS2VsOUx3ODl5V2xTRzlURmh4bktIZURScnZuQXZFUkZVaXBMOVRvMFRpcFc3Y1lud1ZoVTNEWjY2a0I3LTBQaDNOd0thQTM?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Ollama Out-of-Bounds Read Vulnerability Allows Remote Process Memory Leak
+            - figure [ref=e1495]
+          - generic [ref=e1496]:
+            - time [ref=e1497]: 4 days ago
+            - separator [ref=e1498]
+            - generic [ref=e1499]: By Ravie Lakshmanan
+    - generic [ref=e1501]:
+      - generic [ref=e1502]: Sign in to get news based on your interests
+      - generic [ref=e1504]:
+        - generic [ref=e1506]: Sign in
+        - link "Sign in" [ref=e1507] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?hl=en-US&continue=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&hl=en-US&gl=US&ceid=US%3Aen

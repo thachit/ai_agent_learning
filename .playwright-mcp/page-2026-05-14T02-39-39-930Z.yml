@@ -1,0 +1,503 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Hugging Face's logo Hugging Face" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Hugging Face's logo" [ref=e8]
+          - generic [ref=e9]: Hugging Face
+        - generic [ref=e10]:
+          - textbox "Search models, datasets, users..." [ref=e11]
+          - img [ref=e12]
+      - navigation "Main" [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Models" [ref=e17] [cursor=pointer]:
+              - /url: /models
+              - img [ref=e18]
+              - text: Models
+          - listitem [ref=e22]:
+            - link "Datasets" [ref=e23] [cursor=pointer]:
+              - /url: /datasets
+              - img [ref=e24]
+              - text: Datasets
+          - listitem [ref=e29]:
+            - link "Spaces" [ref=e30] [cursor=pointer]:
+              - /url: /spaces
+              - img [ref=e31]
+              - text: Spaces
+          - listitem [ref=e35]:
+            - link "Docs" [ref=e36] [cursor=pointer]:
+              - /url: /docs
+              - img [ref=e37]
+              - text: Docs
+          - listitem [ref=e41]:
+            - link "Pricing" [ref=e42] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e43]:
+            - button [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+          - listitem [ref=e51]:
+            - separator [ref=e52]
+          - listitem [ref=e53]:
+            - link "Log In" [ref=e54] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e55]:
+            - link "Sign Up" [ref=e56] [cursor=pointer]:
+              - /url: /join
+  - main [ref=e57]:
+    - generic [ref=e60]:
+      - heading "cuong4941 / flan-t5-finetuned-finance-vietnamese like 0" [level=1] [ref=e61]:
+        - generic [ref=e62]:
+          - link [ref=e66] [cursor=pointer]:
+            - /url: /cuong4941
+          - link "cuong4941" [ref=e70] [cursor=pointer]:
+            - /url: /cuong4941
+          - generic [ref=e71]: /
+        - generic [ref=e72]:
+          - link "flan-t5-finetuned-finance-vietnamese" [ref=e73] [cursor=pointer]:
+            - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese
+          - button "Copy model name to clipboard" [ref=e74] [cursor=pointer]:
+            - img [ref=e75]
+        - generic [ref=e79]:
+          - button "like" [ref=e80] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e83]: like
+          - button "0" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - link "Transformers" [ref=e86] [cursor=pointer]:
+          - /url: /models?library=transformers
+          - generic [ref=e87]:
+            - img [ref=e88]
+            - generic [ref=e99]: Transformers
+        - link "Safetensors" [ref=e100] [cursor=pointer]:
+          - /url: /models?library=safetensors
+          - generic [ref=e101]:
+            - img [ref=e102]
+            - generic [ref=e104]: Safetensors
+        - link "t5" [ref=e105] [cursor=pointer]:
+          - /url: /models?other=t5
+          - generic [ref=e107]: t5
+        - link "text2text-generation" [ref=e108] [cursor=pointer]:
+          - /url: /models?other=text2text-generation
+          - generic [ref=e110]: text2text-generation
+        - link "text-generation-inference" [ref=e111] [cursor=pointer]:
+          - /url: /models?other=text-generation-inference
+          - generic [ref=e112]:
+            - img [ref=e113]
+            - generic [ref=e118]: text-generation-inference
+        - 'button "arxiv: 1910.09700" [ref=e120] [cursor=pointer]':
+          - generic [ref=e122]:
+            - img [ref=e123]
+            - generic [ref=e126]: "arxiv:"
+            - generic [ref=e127]: "1910.09700"
+      - generic [ref=e129]:
+        - generic [ref=e130]:
+          - link "Model card" [ref=e131] [cursor=pointer]:
+            - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese
+            - img [ref=e132]
+            - text: Model card
+          - link "Files xet" [ref=e136] [cursor=pointer]:
+            - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese/tree/main
+            - img [ref=e137]
+            - generic [ref=e140]: Files
+            - generic [ref=e143]:
+              - img [ref=e144]
+              - generic [ref=e147]: xet
+          - link "Community" [ref=e148] [cursor=pointer]:
+            - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese/discussions
+            - img [ref=e149]
+            - text: Community
+        - generic [ref=e152]:
+          - button [ref=e155] [cursor=pointer]:
+            - img [ref=e156]
+          - generic [ref=e160]:
+            - button "Deploy" [ref=e162] [cursor=pointer]:
+              - img [ref=e163]
+              - text: Deploy
+              - img [ref=e166]
+            - dialog
+          - generic [ref=e168]:
+            - button "Use this model" [ref=e169] [cursor=pointer]:
+              - img [ref=e170]
+              - text: Use this model
+              - img [ref=e172]
+            - navigation [ref=e174]:
+              - heading "Instructions to use cuong4941/flan-t5-finetuned-finance-vietnamese with libraries, inference providers, notebooks, and local apps. Follow these links to get started." [level=3] [ref=e175]
+              - list [ref=e176]:
+                - listitem [ref=e177]: Libraries
+                - listitem [ref=e178]:
+                  - link "Transformers" [ref=e179] [cursor=pointer]:
+                    - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese?library=transformers
+                    - img [ref=e180]
+                    - generic: Transformers
+                  - paragraph [ref=e191]: "How to use cuong4941/flan-t5-finetuned-finance-vietnamese with Transformers:"
+                  - generic [ref=e192]: "# Load model directly from transformers import AutoTokenizer, AutoModelForSeq2SeqLM tokenizer = AutoTokenizer.from_pretrained(\"cuong4941/flan-t5-finetuned-finance-vietnamese\") model = AutoModelForSeq2SeqLM.from_pretrained(\"cuong4941/flan-t5-finetuned-finance-vietnamese\")"
+                - listitem [ref=e193]: Notebooks
+                - listitem [ref=e194]:
+                  - link "Google Colab" [ref=e195] [cursor=pointer]:
+                    - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese/colab
+                    - img [ref=e196]
+                    - generic: Google Colab
+                - listitem [ref=e202]:
+                  - link "Kaggle" [ref=e203] [cursor=pointer]:
+                    - /url: /cuong4941/flan-t5-finetuned-finance-vietnamese/kaggle
+                    - img [ref=e204]
+                    - generic: Kaggle
+    - generic [ref=e207]:
+      - generic [ref=e209]:
+        - button [ref=e215] [cursor=pointer]:
+          - img [ref=e216]
+        - generic [ref=e218]:
+          - heading "Model Card for Model ID" [level=1] [ref=e219]:
+            - link [ref=e220] [cursor=pointer]:
+              - /url: "#model-card-for-model-id"
+              - img [ref=e222]
+            - generic [ref=e224]: Model Card for Model ID
+          - heading "Model Details" [level=2] [ref=e225]:
+            - link [ref=e226] [cursor=pointer]:
+              - /url: "#model-details"
+              - img [ref=e228]
+            - generic [ref=e230]: Model Details
+          - heading "Model Description" [level=3] [ref=e231]:
+            - link [ref=e232] [cursor=pointer]:
+              - /url: "#model-description"
+              - img [ref=e234]
+            - generic [ref=e236]: Model Description
+          - paragraph [ref=e237]: This is the model card of a 🤗 transformers model that has been pushed on the Hub. This model card has been automatically generated.
+          - list [ref=e238]:
+            - listitem [ref=e239]:
+              - strong [ref=e240]: "Developed by:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e241]:
+              - strong [ref=e242]: "Funded by [optional]:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e243]:
+              - strong [ref=e244]: "Shared by [optional]:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e245]:
+              - strong [ref=e246]: "Model type:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e247]:
+              - strong [ref=e248]: "Language(s) (NLP):"
+              - text: "[More Information Needed]"
+            - listitem [ref=e249]:
+              - strong [ref=e250]: "License:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e251]:
+              - strong [ref=e252]: "Finetuned from model [optional]:"
+              - text: "[More Information Needed]"
+          - heading "Model Sources [optional]" [level=3] [ref=e253]:
+            - link [ref=e254] [cursor=pointer]:
+              - /url: "#model-sources-optional"
+              - img [ref=e256]
+            - generic [ref=e258]: Model Sources [optional]
+          - list [ref=e259]:
+            - listitem [ref=e260]:
+              - strong [ref=e261]: "Repository:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e262]:
+              - strong [ref=e263]: "Paper [optional]:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e264]:
+              - strong [ref=e265]: "Demo [optional]:"
+              - text: "[More Information Needed]"
+          - heading "Uses" [level=2] [ref=e266]:
+            - link [ref=e267] [cursor=pointer]:
+              - /url: "#uses"
+              - img [ref=e269]
+            - generic [ref=e271]: Uses
+          - heading "Direct Use" [level=3] [ref=e272]:
+            - link [ref=e273] [cursor=pointer]:
+              - /url: "#direct-use"
+              - img [ref=e275]
+            - generic [ref=e277]: Direct Use
+          - paragraph [ref=e278]: "[More Information Needed]"
+          - heading "Downstream Use [optional]" [level=3] [ref=e279]:
+            - link [ref=e280] [cursor=pointer]:
+              - /url: "#downstream-use-optional"
+              - img [ref=e282]
+            - generic [ref=e284]: Downstream Use [optional]
+          - paragraph [ref=e285]: "[More Information Needed]"
+          - heading "Out-of-Scope Use" [level=3] [ref=e286]:
+            - link [ref=e287] [cursor=pointer]:
+              - /url: "#out-of-scope-use"
+              - img [ref=e289]
+            - generic [ref=e291]: Out-of-Scope Use
+          - paragraph [ref=e292]: "[More Information Needed]"
+          - heading "Bias, Risks, and Limitations" [level=2] [ref=e293]:
+            - link [ref=e294] [cursor=pointer]:
+              - /url: "#bias-risks-and-limitations"
+              - img [ref=e296]
+            - generic [ref=e298]: Bias, Risks, and Limitations
+          - paragraph [ref=e299]: "[More Information Needed]"
+          - heading "Recommendations" [level=3] [ref=e300]:
+            - link [ref=e301] [cursor=pointer]:
+              - /url: "#recommendations"
+              - img [ref=e303]
+            - generic [ref=e305]: Recommendations
+          - paragraph [ref=e306]: Users (both direct and downstream) should be made aware of the risks, biases and limitations of the model. More information needed for further recommendations.
+          - heading "How to Get Started with the Model" [level=2] [ref=e307]:
+            - link [ref=e308] [cursor=pointer]:
+              - /url: "#how-to-get-started-with-the-model"
+              - img [ref=e310]
+            - generic [ref=e312]: How to Get Started with the Model
+          - paragraph [ref=e313]: Use the code below to get started with the model.
+          - paragraph [ref=e314]: "[More Information Needed]"
+          - heading "Training Details" [level=2] [ref=e315]:
+            - link [ref=e316] [cursor=pointer]:
+              - /url: "#training-details"
+              - img [ref=e318]
+            - generic [ref=e320]: Training Details
+          - heading "Training Data" [level=3] [ref=e321]:
+            - link [ref=e322] [cursor=pointer]:
+              - /url: "#training-data"
+              - img [ref=e324]
+            - generic [ref=e326]: Training Data
+          - paragraph [ref=e327]: "[More Information Needed]"
+          - heading "Training Procedure" [level=3] [ref=e328]:
+            - link [ref=e329] [cursor=pointer]:
+              - /url: "#training-procedure"
+              - img [ref=e331]
+            - generic [ref=e333]: Training Procedure
+          - heading "Preprocessing [optional]" [level=4] [ref=e334]:
+            - link [ref=e335] [cursor=pointer]:
+              - /url: "#preprocessing-optional"
+              - img [ref=e337]
+            - generic [ref=e339]: Preprocessing [optional]
+          - paragraph [ref=e340]: "[More Information Needed]"
+          - heading "Training Hyperparameters" [level=4] [ref=e341]:
+            - link [ref=e342] [cursor=pointer]:
+              - /url: "#training-hyperparameters"
+              - img [ref=e344]
+            - generic [ref=e346]: Training Hyperparameters
+          - list [ref=e347]:
+            - listitem [ref=e348]:
+              - strong [ref=e349]: "Training regime:"
+              - text: "[More Information Needed]"
+          - heading "Speeds, Sizes, Times [optional]" [level=4] [ref=e350]:
+            - link [ref=e351] [cursor=pointer]:
+              - /url: "#speeds-sizes-times-optional"
+              - img [ref=e353]
+            - generic [ref=e355]: Speeds, Sizes, Times [optional]
+          - paragraph [ref=e356]: "[More Information Needed]"
+          - heading "Evaluation" [level=2] [ref=e357]:
+            - link [ref=e358] [cursor=pointer]:
+              - /url: "#evaluation"
+              - img [ref=e360]
+            - generic [ref=e362]: Evaluation
+          - heading "Testing Data, Factors & Metrics" [level=3] [ref=e363]:
+            - link [ref=e364] [cursor=pointer]:
+              - /url: "#testing-data-factors--metrics"
+              - img [ref=e366]
+            - generic [ref=e368]: Testing Data, Factors & Metrics
+          - heading "Testing Data" [level=4] [ref=e369]:
+            - link [ref=e370] [cursor=pointer]:
+              - /url: "#testing-data"
+              - img [ref=e372]
+            - generic [ref=e374]: Testing Data
+          - paragraph [ref=e375]: "[More Information Needed]"
+          - heading "Factors" [level=4] [ref=e376]:
+            - link [ref=e377] [cursor=pointer]:
+              - /url: "#factors"
+              - img [ref=e379]
+            - generic [ref=e381]: Factors
+          - paragraph [ref=e382]: "[More Information Needed]"
+          - heading "Metrics" [level=4] [ref=e383]:
+            - link [ref=e384] [cursor=pointer]:
+              - /url: "#metrics"
+              - img [ref=e386]
+            - generic [ref=e388]: Metrics
+          - paragraph [ref=e389]: "[More Information Needed]"
+          - heading "Results" [level=3] [ref=e390]:
+            - link [ref=e391] [cursor=pointer]:
+              - /url: "#results"
+              - img [ref=e393]
+            - generic [ref=e395]: Results
+          - paragraph [ref=e396]: "[More Information Needed]"
+          - heading "Summary" [level=4] [ref=e397]:
+            - link [ref=e398] [cursor=pointer]:
+              - /url: "#summary"
+              - img [ref=e400]
+            - generic [ref=e402]: Summary
+          - heading "Model Examination [optional]" [level=2] [ref=e403]:
+            - link [ref=e404] [cursor=pointer]:
+              - /url: "#model-examination-optional"
+              - img [ref=e406]
+            - generic [ref=e408]: Model Examination [optional]
+          - paragraph [ref=e409]: "[More Information Needed]"
+          - heading "Environmental Impact" [level=2] [ref=e410]:
+            - link [ref=e411] [cursor=pointer]:
+              - /url: "#environmental-impact"
+              - img [ref=e413]
+            - generic [ref=e415]: Environmental Impact
+          - paragraph [ref=e416]:
+            - text: Carbon emissions can be estimated using the
+            - link "Machine Learning Impact calculator" [ref=e417] [cursor=pointer]:
+              - /url: https://mlco2.github.io/impact#compute
+            - text: presented in
+            - link "Lacoste et al. (2019)" [ref=e418] [cursor=pointer]:
+              - /url: https://arxiv.org/abs/1910.09700
+            - text: .
+          - list [ref=e419]:
+            - listitem [ref=e420]:
+              - strong [ref=e421]: "Hardware Type:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e422]:
+              - strong [ref=e423]: "Hours used:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e424]:
+              - strong [ref=e425]: "Cloud Provider:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e426]:
+              - strong [ref=e427]: "Compute Region:"
+              - text: "[More Information Needed]"
+            - listitem [ref=e428]:
+              - strong [ref=e429]: "Carbon Emitted:"
+              - text: "[More Information Needed]"
+          - heading "Technical Specifications [optional]" [level=2] [ref=e430]:
+            - link [ref=e431] [cursor=pointer]:
+              - /url: "#technical-specifications-optional"
+              - img [ref=e433]
+            - generic [ref=e435]: Technical Specifications [optional]
+          - heading "Model Architecture and Objective" [level=3] [ref=e436]:
+            - link [ref=e437] [cursor=pointer]:
+              - /url: "#model-architecture-and-objective"
+              - img [ref=e439]
+            - generic [ref=e441]: Model Architecture and Objective
+          - paragraph [ref=e442]: "[More Information Needed]"
+          - heading "Compute Infrastructure" [level=3] [ref=e443]:
+            - link [ref=e444] [cursor=pointer]:
+              - /url: "#compute-infrastructure"
+              - img [ref=e446]
+            - generic [ref=e448]: Compute Infrastructure
+          - paragraph [ref=e449]: "[More Information Needed]"
+          - heading "Hardware" [level=4] [ref=e450]:
+            - link [ref=e451] [cursor=pointer]:
+              - /url: "#hardware"
+              - img [ref=e453]
+            - generic [ref=e455]: Hardware
+          - paragraph [ref=e456]: "[More Information Needed]"
+          - heading "Software" [level=4] [ref=e457]:
+            - link [ref=e458] [cursor=pointer]:
+              - /url: "#software"
+              - img [ref=e460]
+            - generic [ref=e462]: Software
+          - paragraph [ref=e463]: "[More Information Needed]"
+          - heading "Citation [optional]" [level=2] [ref=e464]:
+            - link [ref=e465] [cursor=pointer]:
+              - /url: "#citation-optional"
+              - img [ref=e467]
+            - generic [ref=e469]: Citation [optional]
+          - paragraph [ref=e470]:
+            - strong [ref=e471]: "BibTeX:"
+          - paragraph [ref=e472]: "[More Information Needed]"
+          - paragraph [ref=e473]:
+            - strong [ref=e474]: "APA:"
+          - paragraph [ref=e475]: "[More Information Needed]"
+          - heading "Glossary [optional]" [level=2] [ref=e476]:
+            - link [ref=e477] [cursor=pointer]:
+              - /url: "#glossary-optional"
+              - img [ref=e479]
+            - generic [ref=e481]: Glossary [optional]
+          - paragraph [ref=e482]: "[More Information Needed]"
+          - heading "More Information [optional]" [level=2] [ref=e483]:
+            - link [ref=e484] [cursor=pointer]:
+              - /url: "#more-information-optional"
+              - img [ref=e486]
+            - generic [ref=e488]: More Information [optional]
+          - paragraph [ref=e489]: "[More Information Needed]"
+          - heading "Model Card Authors [optional]" [level=2] [ref=e490]:
+            - link [ref=e491] [cursor=pointer]:
+              - /url: "#model-card-authors-optional"
+              - img [ref=e493]
+            - generic [ref=e495]: Model Card Authors [optional]
+          - paragraph [ref=e496]: "[More Information Needed]"
+          - heading "Model Card Contact" [level=2] [ref=e497]:
+            - link [ref=e498] [cursor=pointer]:
+              - /url: "#model-card-contact"
+              - img [ref=e500]
+            - generic [ref=e502]: Model Card Contact
+          - paragraph [ref=e503]: "[More Information Needed]"
+      - generic [ref=e504]:
+        - generic [ref=e505]:
+          - generic [ref=e506]:
+            - term [ref=e507]: Downloads last month
+            - definition [ref=e508]: "-"
+          - img [ref=e510]
+        - generic [ref=e514]:
+          - generic [ref=e515]:
+            - img [ref=e516]
+            - text: Safetensors
+            - link [ref=e518] [cursor=pointer]:
+              - /url: https://huggingface.co/docs/safetensors
+              - img [ref=e519]
+          - generic [ref=e523]:
+            - generic [ref=e524]:
+              - generic [ref=e525]: Model size
+              - generic [ref=e526]: 0.2B params
+            - generic [ref=e527]:
+              - generic [ref=e528]: Tensor type
+              - generic [ref=e529]: F32
+            - button "Files info" [ref=e531] [cursor=pointer]:
+              - img [ref=e532]
+              - paragraph [ref=e534]: Files info
+        - generic [ref=e538]:
+          - generic [ref=e539]:
+            - img [ref=e540]
+            - generic [ref=e542]: Inference Providers
+            - link "NEW" [ref=e543] [cursor=pointer]:
+              - /url: https://huggingface.co/docs/inference-providers
+          - generic [ref=e544]:
+            - generic [ref=e545]: This model isn't deployed by any Inference Provider.
+            - link "🙋 Ask for provider support" [ref=e546] [cursor=pointer]:
+              - /url: /spaces/huggingface/InferenceSupport/discussions/new?title=cuong4941/flan-t5-finetuned-finance-vietnamese&description=React%20to%20this%20comment%20with%20an%20emoji%20to%20vote%20for%20%5Bcuong4941%2Fflan-t5-finetuned-finance-vietnamese%5D(%2Fcuong4941%2Fflan-t5-finetuned-finance-vietnamese)%20to%20be%20supported%20by%20Inference%20Providers.%0A%0A(optional)%20Which%20providers%20are%20you%20interested%20in%3F%20(Novita%2C%20Hyperbolic%2C%20Together%E2%80%A6)%0A
+              - generic [ref=e548]: 🙋
+              - generic [ref=e549]: Ask for provider support
+        - heading "Paper for cuong4941/flan-t5-finetuned-finance-vietnamese" [level=2] [ref=e551]:
+          - img [ref=e552]
+          - text: Paper for
+          - generic [ref=e555]: cuong4941/flan-t5-finetuned-finance-vietnamese
+        - article [ref=e557]:
+          - link "Quantifying the Carbon Emissions of Machine Learning Paper • 1910.09700 • Published Oct 21, 2019 • 45" [ref=e558] [cursor=pointer]:
+            - /url: /papers/1910.09700
+            - generic "arxiv:1910.09700" [ref=e559]:
+              - heading "Quantifying the Carbon Emissions of Machine Learning" [level=4] [ref=e560]
+            - generic [ref=e561]:
+              - img [ref=e562]
+              - text: Paper
+              - generic [ref=e565]: •
+              - text: "1910.09700"
+              - generic [ref=e566]: •
+              - generic [ref=e567]:
+                - text: Published
+                - time [ref=e568]: Oct 21, 2019
+              - generic [ref=e569]: •
+              - img [ref=e570]
+              - text: "45"
+  - contentinfo [ref=e572]:
+    - navigation [ref=e573]:
+      - button "System theme" [ref=e576] [cursor=pointer]:
+        - img [ref=e577]
+        - text: System theme
+      - link "TOS" [ref=e582] [cursor=pointer]:
+        - /url: /terms-of-service
+      - link "Privacy" [ref=e583] [cursor=pointer]:
+        - /url: /privacy
+      - link "About" [ref=e584] [cursor=pointer]:
+        - /url: /huggingface
+      - link "Careers" [ref=e585] [cursor=pointer]:
+        - /url: https://apply.workable.com/huggingface/
+      - link "Hugging Face" [ref=e586] [cursor=pointer]:
+        - /url: /
+        - img [ref=e587]
+      - link "Models" [ref=e601] [cursor=pointer]:
+        - /url: /models
+      - link "Datasets" [ref=e602] [cursor=pointer]:
+        - /url: /datasets
+      - link "Spaces" [ref=e603] [cursor=pointer]:
+        - /url: /spaces
+      - link "Pricing" [ref=e604] [cursor=pointer]:
+        - /url: /pricing
+      - link "Docs" [ref=e605] [cursor=pointer]:
+        - /url: /docs

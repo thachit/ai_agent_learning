@@ -1,0 +1,800 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Hugging Face's logo Hugging Face" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Hugging Face's logo" [ref=e8]
+          - generic [ref=e9]: Hugging Face
+        - generic [ref=e10]:
+          - textbox "Search models, datasets, users..." [ref=e11]
+          - img [ref=e12]
+      - navigation "Main" [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Models" [ref=e17] [cursor=pointer]:
+              - /url: /models
+              - img [ref=e18]
+              - text: Models
+          - listitem [ref=e22]:
+            - link "Datasets" [ref=e23] [cursor=pointer]:
+              - /url: /datasets
+              - img [ref=e24]
+              - text: Datasets
+          - listitem [ref=e29]:
+            - link "Spaces" [ref=e30] [cursor=pointer]:
+              - /url: /spaces
+              - img [ref=e31]
+              - text: Spaces
+          - listitem [ref=e35]:
+            - link "Docs" [ref=e36] [cursor=pointer]:
+              - /url: /docs
+              - img [ref=e37]
+              - text: Docs
+          - listitem [ref=e41]:
+            - link "Pricing" [ref=e42] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e43]:
+            - button [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+          - listitem [ref=e51]:
+            - separator [ref=e52]
+          - listitem [ref=e53]:
+            - link "Log In" [ref=e54] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e55]:
+            - link "Sign Up" [ref=e56] [cursor=pointer]:
+              - /url: /join
+  - main [ref=e57]:
+    - generic [ref=e60]:
+      - heading "Adilbai / stock-trading-rl-agent like 144" [level=1] [ref=e61]:
+        - generic [ref=e62]:
+          - link [ref=e66] [cursor=pointer]:
+            - /url: /Adilbai
+          - link "Adilbai" [ref=e70] [cursor=pointer]:
+            - /url: /Adilbai
+          - generic [ref=e71]: /
+        - generic [ref=e72]:
+          - link "stock-trading-rl-agent" [ref=e73] [cursor=pointer]:
+            - /url: /Adilbai/stock-trading-rl-agent
+          - button "Copy model name to clipboard" [ref=e74] [cursor=pointer]:
+            - img [ref=e75]
+        - generic [ref=e79]:
+          - button "like" [ref=e80] [cursor=pointer]:
+            - img [ref=e81]
+            - generic [ref=e83]: like
+          - button "144" [ref=e84] [cursor=pointer]
+      - generic [ref=e85]:
+        - link "Reinforcement Learning" [ref=e86] [cursor=pointer]:
+          - /url: /models?pipeline_tag=reinforcement-learning
+          - generic [ref=e87]:
+            - img [ref=e89]
+            - generic [ref=e92]: Reinforcement Learning
+        - link "stable-baselines3" [ref=e93] [cursor=pointer]:
+          - /url: /models?library=stable-baselines3
+          - generic [ref=e95]: stable-baselines3
+        - link "TensorBoard" [ref=e96] [cursor=pointer]:
+          - /url: /models?library=tensorboard
+          - generic [ref=e98]: TensorBoard
+        - button "yahoo-finance" [ref=e100] [cursor=pointer]:
+          - generic [ref=e102]:
+            - img [ref=e103]
+            - generic [ref=e108]: yahoo-finance
+        - link "trading" [ref=e109] [cursor=pointer]:
+          - /url: /models?other=trading
+          - generic [ref=e111]: trading
+        - link "finance" [ref=e112] [cursor=pointer]:
+          - /url: /models?other=finance
+          - generic [ref=e114]: finance
+        - link "stock-market" [ref=e115] [cursor=pointer]:
+          - /url: /models?other=stock-market
+          - generic [ref=e117]: stock-market
+        - link "ppo" [ref=e118] [cursor=pointer]:
+          - /url: /models?other=ppo
+          - generic [ref=e120]: ppo
+        - link "quantitative-finance" [ref=e121] [cursor=pointer]:
+          - /url: /models?other=quantitative-finance
+          - generic [ref=e123]: quantitative-finance
+        - link "algorithmic-trading" [ref=e124] [cursor=pointer]:
+          - /url: /models?other=algorithmic-trading
+          - generic [ref=e126]: algorithmic-trading
+        - link "deep-reinforcement-learning" [ref=e127] [cursor=pointer]:
+          - /url: /models?other=deep-reinforcement-learning
+          - generic [ref=e129]: deep-reinforcement-learning
+        - link "portfolio-management" [ref=e130] [cursor=pointer]:
+          - /url: /models?other=portfolio-management
+          - generic [ref=e132]: portfolio-management
+        - link "financial-ai" [ref=e133] [cursor=pointer]:
+          - /url: /models?other=financial-ai
+          - generic [ref=e135]: financial-ai
+        - link "Eval Results (legacy)" [ref=e136] [cursor=pointer]:
+          - /url: /models?other=model-index
+          - generic [ref=e137]:
+            - img [ref=e138]
+            - generic [ref=e142]: Eval Results (legacy)
+        - 'button "arxiv: 1707.06347" [ref=e144] [cursor=pointer]':
+          - generic [ref=e146]:
+            - img [ref=e147]
+            - generic [ref=e150]: "arxiv:"
+            - generic [ref=e151]: "1707.06347"
+        - 'button "License: mit" [ref=e154] [cursor=pointer]':
+          - generic [ref=e156]:
+            - img [ref=e157]
+            - generic [ref=e159]: "License:"
+            - generic [ref=e160]: mit
+      - generic [ref=e162]:
+        - generic [ref=e163]:
+          - link "Model card" [ref=e164] [cursor=pointer]:
+            - /url: /Adilbai/stock-trading-rl-agent
+            - img [ref=e165]
+            - text: Model card
+          - link "Files xet" [ref=e169] [cursor=pointer]:
+            - /url: /Adilbai/stock-trading-rl-agent/tree/main
+            - img [ref=e170]
+            - generic [ref=e173]: Files
+            - generic [ref=e176]:
+              - img [ref=e177]
+              - generic [ref=e180]: xet
+          - link "Metrics" [ref=e181] [cursor=pointer]:
+            - /url: /Adilbai/stock-trading-rl-agent/tensorboard
+            - img [ref=e182]
+            - generic [ref=e184]: Metrics
+          - link "Community 5" [ref=e185] [cursor=pointer]:
+            - /url: /Adilbai/stock-trading-rl-agent/discussions
+            - img [ref=e186]
+            - text: Community
+            - generic [ref=e189]: "5"
+        - generic [ref=e190]:
+          - button [ref=e193] [cursor=pointer]:
+            - img [ref=e194]
+          - generic [ref=e198]:
+            - button "Use this model" [ref=e199] [cursor=pointer]:
+              - img [ref=e200]
+              - text: Use this model
+              - img [ref=e202]
+            - navigation [ref=e204]:
+              - heading "Instructions to use Adilbai/stock-trading-rl-agent with libraries, inference providers, notebooks, and local apps. Follow these links to get started." [level=3] [ref=e205]
+              - list [ref=e206]:
+                - listitem [ref=e207]: Libraries
+                - listitem [ref=e208]:
+                  - link "stable-baselines3" [ref=e209] [cursor=pointer]:
+                    - /url: /Adilbai/stock-trading-rl-agent?library=stable-baselines3
+                    - generic: stable-baselines3
+                  - paragraph [ref=e210]: "How to use Adilbai/stock-trading-rl-agent with stable-baselines3:"
+                  - generic [ref=e211]: "from huggingface_sb3 import load_from_hub checkpoint = load_from_hub( repo_id=\"Adilbai/stock-trading-rl-agent\", filename=\"{MODEL FILENAME}.zip\", )"
+                - listitem [ref=e212]: Notebooks
+                - listitem [ref=e213]:
+                  - link "Google Colab" [ref=e214] [cursor=pointer]:
+                    - /url: /Adilbai/stock-trading-rl-agent/colab
+                    - img [ref=e215]
+                    - generic: Google Colab
+                - listitem [ref=e221]:
+                  - link "Kaggle" [ref=e222] [cursor=pointer]:
+                    - /url: /Adilbai/stock-trading-rl-agent/kaggle
+                    - img [ref=e223]
+                    - generic: Kaggle
+    - generic [ref=e226]:
+      - generic [ref=e228]:
+        - button [ref=e234] [cursor=pointer]:
+          - img [ref=e235]
+        - generic [ref=e237]:
+          - heading "🚀 Stock Trading RL Agent - Advanced PPO Implementation" [level=1] [ref=e238]:
+            - link [ref=e239] [cursor=pointer]:
+              - /url: "#🚀-stock-trading-rl-agent---advanced-ppo-implementation"
+              - img [ref=e241]
+            - generic [ref=e243]: 🚀 Stock Trading RL Agent - Advanced PPO Implementation
+          - generic [ref=e244]:
+            - paragraph [ref=e245]:
+              - link "Python" [ref=e246] [cursor=pointer]:
+                - /url: https://img.shields.io/badge/python-3.8+-blue.svg
+                - img "Python" [ref=e247]
+              - link "Stable-Baselines3" [ref=e248] [cursor=pointer]:
+                - /url: https://img.shields.io/badge/stable--baselines3-2.0+-green.svg
+                - img "Stable-Baselines3" [ref=e249]
+              - link "License" [ref=e250] [cursor=pointer]:
+                - /url: https://img.shields.io/badge/license-MIT-blue.svg
+                - img "License" [ref=e251]
+              - link "Status" [ref=e252] [cursor=pointer]:
+                - /url: https://img.shields.io/badge/status-production--ready-brightgreen.svg
+                - img "Status" [ref=e253]
+            - paragraph [ref=e254]:
+              - strong [ref=e255]: A state-of-the-art reinforcement learning agent for algorithmic stock trading using Proximal Policy Optimization (PPO)
+            - paragraph [ref=e256]:
+              - link "🔥 Quick Start" [ref=e257] [cursor=pointer]:
+                - /url: "#quick-start"
+                - text: 🔥
+                - strong [ref=e258]: Quick Start
+              - text: •
+              - link "📊 Performance" [ref=e259] [cursor=pointer]:
+                - /url: "#performance-metrics"
+                - text: 📊
+                - strong [ref=e260]: Performance
+              - text: •
+              - link "💡 Usage" [ref=e261] [cursor=pointer]:
+                - /url: "#usage"
+                - text: 💡
+                - strong [ref=e262]: Usage
+              - text: •
+              - link "🛠️ Technical Details" [ref=e263] [cursor=pointer]:
+                - /url: "#technical-details"
+                - text: 🛠️
+                - strong [ref=e264]: Technical Details
+          - heading "📈 Model Overview" [level=2] [ref=e265]:
+            - link [ref=e266] [cursor=pointer]:
+              - /url: "#📈-model-overview"
+              - img [ref=e268]
+            - generic [ref=e270]: 📈 Model Overview
+          - paragraph [ref=e271]:
+            - text: This model represents a sophisticated
+            - strong [ref=e272]: reinforcement learning trading agent
+            - text: trained using the
+            - strong [ref=e273]: Proximal Policy Optimization (PPO)
+            - text: algorithm. The agent learns to make optimal trading decisions across multiple stocks by analyzing technical indicators, market patterns, and portfolio states.
+          - heading "🎯 Key Highlights" [level=3] [ref=e274]:
+            - link [ref=e275] [cursor=pointer]:
+              - /url: "#🎯-key-highlights"
+              - img [ref=e277]
+            - generic [ref=e279]: 🎯 Key Highlights
+          - list [ref=e280]:
+            - listitem [ref=e281]:
+              - strong [ref=e282]: 🧠 Algorithm
+              - text: ": PPO with Multi-Layer Perceptron policy"
+            - listitem [ref=e283]:
+              - strong [ref=e284]: 💰 Action Space
+              - text: ": Hybrid continuous/discrete (Action Type + Position Sizing)"
+            - listitem [ref=e285]:
+              - strong [ref=e286]: 📊 Observation Space
+              - text: ": 60-day lookback window with technical indicators"
+            - listitem [ref=e287]:
+              - strong [ref=e288]: 🏆 Training
+              - text: ": 500,000 timesteps across 5 major stocks"
+            - listitem [ref=e289]:
+              - strong [ref=e290]: ⚡ Performance
+              - text: ": Up to 7,243% returns with risk management"
+          - heading "🚀 Quick Start" [level=2] [ref=e291]:
+            - link [ref=e292] [cursor=pointer]:
+              - /url: "#🚀-quick-start"
+              - img [ref=e294]
+            - generic [ref=e296]: 🚀 Quick Start
+          - heading "Installation" [level=3] [ref=e297]:
+            - link [ref=e298] [cursor=pointer]:
+              - /url: "#installation"
+              - img [ref=e300]
+            - generic [ref=e302]: Installation
+          - generic [ref=e303]:
+            - code [ref=e305]: pip install stable-baselines3 yfinance pandas numpy scikit-learn
+            - button [ref=e306] [cursor=pointer]:
+              - img [ref=e307]
+          - heading "For data preparation, you can use Enhanced Enviroment and Stock data processor automated classes for data and enviroment preparation in python files provided in directory" [level=3] [ref=e311]:
+            - link [ref=e312] [cursor=pointer]:
+              - /url: "#for-data-preparation-you-can-use-enhanced-enviroment-and-stock-data-processor-automated-classes-for-data-and-enviroment-preparation-in-python-files-provided-in-directory"
+              - img [ref=e314]
+            - generic [ref=e316]: For data preparation, you can use Enhanced Enviroment and Stock data processor automated classes for data and enviroment preparation in python files provided in directory
+          - heading "Load and Use the Model" [level=3] [ref=e317]:
+            - link [ref=e318] [cursor=pointer]:
+              - /url: "#load-and-use-the-model"
+              - img [ref=e320]
+            - generic [ref=e322]: Load and Use the Model
+          - generic [ref=e323]:
+            - code [ref=e325]: "from stable_baselines3 import PPO import pickle import numpy as np # Load the trained model model = PPO.load(\"best_model.zip\") # Load the data scaler with open(\"scaler.pkl\", \"rb\") as f: scaler = pickle.load(f) # Example prediction obs = your_observation_data # Shape: (n_features,) action, _states = model.predict(obs, deterministic=True) # Interpret action action_type = int(action[0]) # 0: Hold, 1: Buy, 2: Sell position_size = action[1] # 0-1: Fraction of available capital"
+            - button [ref=e326] [cursor=pointer]:
+              - img [ref=e327]
+          - heading "📊 Performance Metrics" [level=2] [ref=e331]:
+            - link [ref=e332] [cursor=pointer]:
+              - /url: "#📊-performance-metrics"
+              - img [ref=e334]
+            - generic [ref=e336]: 📊 Performance Metrics
+          - heading "📈 Evaluation Results" [level=3] [ref=e337]:
+            - link [ref=e338] [cursor=pointer]:
+              - /url: "#📈-evaluation-results"
+              - img [ref=e340]
+            - generic [ref=e342]: 📈 Evaluation Results
+          - table [ref=e344]:
+            - rowgroup [ref=e345]:
+              - row "Stock Total Return Sharpe Ratio Max Drawdown Win Rate Status" [ref=e346]:
+                - columnheader "Stock" [ref=e347]
+                - columnheader "Total Return" [ref=e348]
+                - columnheader "Sharpe Ratio" [ref=e349]
+                - columnheader "Max Drawdown" [ref=e350]
+                - columnheader "Win Rate" [ref=e351]
+                - columnheader "Status" [ref=e352]
+            - rowgroup [ref=e353]:
+              - row "MSFT 7,243.44% 0.56 164.60% 52.11% 🏆 Best Overall" [ref=e354]:
+                - cell "MSFT" [ref=e355]:
+                  - strong [ref=e356]: MSFT
+                - cell "7,243.44%" [ref=e357]:
+                  - strong [ref=e358]: 7,243.44%
+                - cell "0.56" [ref=e359]
+                - cell "164.60%" [ref=e360]
+                - cell "52.11%" [ref=e361]:
+                  - strong [ref=e362]: 52.11%
+                - cell "🏆 Best Overall" [ref=e363]
+              - row "AMZN 162.87% 0.74 187.11% 6.72% 🏆 Best Risk-Adj." [ref=e364]:
+                - cell "AMZN" [ref=e365]:
+                  - strong [ref=e366]: AMZN
+                - cell "162.87%" [ref=e367]:
+                  - strong [ref=e368]: 162.87%
+                - cell "0.74" [ref=e369]:
+                  - strong [ref=e370]: "0.74"
+                - cell "187.11%" [ref=e371]
+                - cell "6.72%" [ref=e372]
+                - cell "🏆 Best Risk-Adj." [ref=e373]
+              - row "TSLA 109.91% -0.22 145.29% 44.76% ⚡ Volatile" [ref=e374]:
+                - cell "TSLA" [ref=e375]:
+                  - strong [ref=e376]: TSLA
+                - cell "109.91%" [ref=e377]
+                - cell "-0.22" [ref=e378]
+                - cell "145.29%" [ref=e379]:
+                  - strong [ref=e380]: 145.29%
+                - cell "44.76%" [ref=e381]
+                - cell "⚡ Volatile" [ref=e382]
+              - row "AAPL -74.02% 0.65 157.07% 7.01% ⚠️ Underperform" [ref=e383]:
+                - cell "AAPL" [ref=e384]:
+                  - strong [ref=e385]: AAPL
+                - cell "-74.02%" [ref=e386]
+                - cell "0.65" [ref=e387]
+                - cell "157.07%" [ref=e388]
+                - cell "7.01%" [ref=e389]
+                - cell "⚠️ Underperform" [ref=e390]
+              - row "GOOGL 0.00% 0.00 0.00% 0.00% 🔄 No Activity" [ref=e391]:
+                - cell "GOOGL" [ref=e392]:
+                  - strong [ref=e393]: GOOGL
+                - cell "0.00%" [ref=e394]
+                - cell "0.00" [ref=e395]
+                - cell "0.00%" [ref=e396]
+                - cell "0.00%" [ref=e397]
+                - cell "🔄 No Activity" [ref=e398]
+          - heading "🎯 Key Performance Indicators" [level=3] [ref=e399]:
+            - link [ref=e400] [cursor=pointer]:
+              - /url: "#🎯-key-performance-indicators"
+              - img [ref=e402]
+            - generic [ref=e404]: 🎯 Key Performance Indicators
+          - list [ref=e405]:
+            - listitem [ref=e406]:
+              - strong [ref=e407]: 📊 Maximum Return
+              - text: ": 7,243.44% (MSFT)"
+            - listitem [ref=e408]:
+              - strong [ref=e409]: ⚖️ Best Risk-Adjusted Return
+              - text: ": 0.74 Sharpe Ratio (AMZN)"
+            - listitem [ref=e410]:
+              - strong [ref=e411]: 🎯 Highest Win Rate
+              - text: ": 52.11% (MSFT)"
+            - listitem [ref=e412]:
+              - strong [ref=e413]: 📉 Lowest Drawdown
+              - text: ": 145.29% (TSLA)"
+            - listitem [ref=e414]:
+              - strong [ref=e415]: 💼 Portfolio Coverage
+              - text: ": 5 major stocks"
+          - heading "🛠️ Technical Details" [level=2] [ref=e416]:
+            - link [ref=e417] [cursor=pointer]:
+              - /url: "#🛠️-technical-details"
+              - img [ref=e419]
+            - generic [ref=e421]: 🛠️ Technical Details
+          - heading "🔧 Model Architecture" [level=3] [ref=e422]:
+            - link [ref=e423] [cursor=pointer]:
+              - /url: "#🔧-model-architecture"
+              - img [ref=e425]
+            - generic [ref=e427]: 🔧 Model Architecture
+          - generic [ref=e428]:
+            - code [ref=e430]: "Algorithm: PPO (Proximal Policy Optimization) Policy Network: Multi-Layer Perceptron Action Space: - Action Type: Discrete(3) [Hold, Buy, Sell] - Position Size: Continuous[0,1] Observation Space: Technical indicators + Portfolio state Training Steps: 500,000 Batch Size: 64 Learning Rate: 0.0003"
+            - button [ref=e431] [cursor=pointer]:
+              - img [ref=e432]
+          - heading "📊 Data Configuration" [level=3] [ref=e436]:
+            - link [ref=e437] [cursor=pointer]:
+              - /url: "#📊-data-configuration"
+              - img [ref=e439]
+            - generic [ref=e441]: 📊 Data Configuration
+          - generic [ref=e442]:
+            - code [ref=e444]:
+              - text: "{ \"tickers\": [\"AAPL\", \"MSFT\", \"GOOGL\", \"AMZN\", \"TSLA\"], \"period\": \"5y\", \"interval\": \"1d\", \"use_sp500\":"
+              - generic [ref=e445]: "false"
+              - text: ", \"lookback_window\": 60 }"
+            - button [ref=e446] [cursor=pointer]:
+              - img [ref=e447]
+          - heading "🌊 Environment Setup" [level=3] [ref=e451]:
+            - link [ref=e452] [cursor=pointer]:
+              - /url: "#🌊-environment-setup"
+              - img [ref=e454]
+            - generic [ref=e456]: 🌊 Environment Setup
+          - generic [ref=e457]:
+            - code [ref=e459]:
+              - text: "{ \"initial_balance\": 10000, \"transaction_cost\": 0.001, \"max_position_size\": 1.0, \"reward_type\": \"return\", \"risk_adjustment\":"
+              - generic [ref=e460]: "true"
+              - text: "}"
+            - button [ref=e461] [cursor=pointer]:
+              - img [ref=e462]
+          - heading "🎓 Training Configuration" [level=3] [ref=e466]:
+            - link [ref=e467] [cursor=pointer]:
+              - /url: "#🎓-training-configuration"
+              - img [ref=e469]
+            - generic [ref=e471]: 🎓 Training Configuration
+          - generic [ref=e472]:
+            - code [ref=e474]: "{ \"algorithm\": \"PPO\", \"total_timesteps\": 500000, \"learning_rate\": 0.0003, \"batch_size\": 64, \"n_epochs\": 10, \"gamma\": 0.99, \"eval_freq\": 1000, \"n_eval_episodes\": 5, \"save_freq\": 10000, \"seed\": 42 }"
+            - button [ref=e475] [cursor=pointer]:
+              - img [ref=e476]
+          - heading "📋 State Space & Features" [level=2] [ref=e480]:
+            - link [ref=e481] [cursor=pointer]:
+              - /url: "#📋-state-space--features"
+              - img [ref=e483]
+            - generic [ref=e485]: 📋 State Space & Features
+          - heading "📊 Technical Indicators" [level=3] [ref=e486]:
+            - link [ref=e487] [cursor=pointer]:
+              - /url: "#📊-technical-indicators"
+              - img [ref=e489]
+            - generic [ref=e491]: 📊 Technical Indicators
+          - paragraph [ref=e492]: "The agent observes the following features for each stock:"
+          - list [ref=e493]:
+            - listitem [ref=e494]:
+              - strong [ref=e495]: 📈 Trend Indicators
+              - text: ": SMA (20, 50), EMA (12, 26)"
+            - listitem [ref=e496]:
+              - strong [ref=e497]: 📊 Momentum
+              - text: ": RSI, MACD, MACD Signal, MACD Histogram"
+            - listitem [ref=e498]:
+              - strong [ref=e499]: 🎯 Volatility
+              - text: ": Bollinger Bands (Upper, Lower, %B)"
+            - listitem [ref=e500]:
+              - strong [ref=e501]: 💹 Price/Volume
+              - text: ": Open, High, Low, Close, Volume"
+            - listitem [ref=e502]:
+              - strong [ref=e503]: 💰 Portfolio State
+              - text: ": Balance, Position, Net Worth, Returns"
+          - heading "🔄 Action Space" [level=3] [ref=e504]:
+            - link [ref=e505] [cursor=pointer]:
+              - /url: "#🔄-action-space"
+              - img [ref=e507]
+            - generic [ref=e509]: 🔄 Action Space
+          - paragraph [ref=e510]: "The agent outputs a 2-dimensional action:"
+          - list [ref=e511]:
+            - listitem [ref=e512]:
+              - paragraph [ref=e513]:
+                - strong [ref=e514]: Action Type
+                - text: "(Discrete):"
+              - list [ref=e515]:
+                - listitem [ref=e516]:
+                  - code [ref=e517]: "0"
+                  - text: ": Hold position"
+                - listitem [ref=e518]:
+                  - code [ref=e519]: "1"
+                  - text: ": Buy signal"
+                - listitem [ref=e520]:
+                  - code [ref=e521]: "2"
+                  - text: ": Sell signal"
+            - listitem [ref=e522]:
+              - paragraph [ref=e523]:
+                - strong [ref=e524]: Position Size
+                - text: "(Continuous):"
+              - list [ref=e525]:
+                - listitem [ref=e526]:
+                  - text: "Range:"
+                  - code [ref=e527]: "[0, 1]"
+                - listitem [ref=e528]: Represents fraction of available capital to use
+          - heading "🎯 Usage Examples" [level=2] [ref=e529]:
+            - link [ref=e530] [cursor=pointer]:
+              - /url: "#🎯-usage-examples"
+              - img [ref=e532]
+            - generic [ref=e534]: 🎯 Usage Examples
+          - heading "📈 Basic Trading Loop" [level=3] [ref=e535]:
+            - link [ref=e536] [cursor=pointer]:
+              - /url: "#📈-basic-trading-loop"
+              - img [ref=e538]
+            - generic [ref=e540]: 📈 Basic Trading Loop
+          - generic [ref=e541]:
+            - code [ref=e543]:
+              - text: "import yfinance as yf import pandas as pd from stable_baselines3 import PPO # Load model and scaler model = PPO.load(\"best_model.zip\") with open(\"scaler.pkl\", \"rb\") as f: scaler = pickle.load(f) # Get live data ticker = \"AAPL\" data = yf.download(ticker, period=\"3mo\", interval=\"1d\") # Prepare observation (implement your feature engineering) obs = prepare_observation(data, scaler) # Your preprocessing function # Get trading decision action, _states = model.predict(obs, deterministic=True) action_type = [\"HOLD\", \"BUY\", \"SELL\"][int(action[0])] position_size = action[1] print("
+              - generic [ref=e544]:
+                - text: "f\"Action: {action_type}, Size:"
+                - generic [ref=e545]: "{position_size:.2%}"
+                - text: "\""
+              - text: )
+            - button [ref=e546] [cursor=pointer]:
+              - img [ref=e547]
+          - heading "🔄 Backtesting Framework" [level=3] [ref=e551]:
+            - link [ref=e552] [cursor=pointer]:
+              - /url: "#🔄-backtesting-framework"
+              - img [ref=e554]
+            - generic [ref=e556]: 🔄 Backtesting Framework
+          - generic [ref=e557]:
+            - code [ref=e559]:
+              - text: def backtest_strategy(
+              - generic [ref=e560]: model, data, initial_balance=10000
+              - text: "): \"\"\" Backtest the trained model on historical data \"\"\" balance = initial_balance position = 0 for i in range(len(data)): obs = prepare_observation(data[:i+1]) action, _ = model.predict(obs, deterministic=True) # Execute trading logic action_type = int(action[0]) position_size = action[1] if action_type == 1: # Buy shares_to_buy = (balance * position_size) // data.iloc[i]['Close'] position += shares_to_buy balance -= shares_to_buy * data.iloc[i]['Close'] elif action_type == 2: # Sell shares_to_sell = position * position_size position -= shares_to_sell balance += shares_to_sell * data.iloc[i]['Close'] return balance + position * data.iloc[-1]['Close']"
+            - button [ref=e561] [cursor=pointer]:
+              - img [ref=e562]
+          - heading "📁 Model Files" [level=2] [ref=e566]:
+            - link [ref=e567] [cursor=pointer]:
+              - /url: "#📁-model-files"
+              - img [ref=e569]
+            - generic [ref=e571]: 📁 Model Files
+          - table [ref=e573]:
+            - rowgroup [ref=e574]:
+              - row "File Description Size" [ref=e575]:
+                - columnheader "File" [ref=e576]
+                - columnheader "Description" [ref=e577]
+                - columnheader "Size" [ref=e578]
+            - rowgroup [ref=e579]:
+              - row "best_model.zip 🏆 Best performing model checkpoint ~2.5MB" [ref=e580]:
+                - cell "best_model.zip" [ref=e581]:
+                  - code [ref=e582]: best_model.zip
+                - cell "🏆 Best performing model checkpoint" [ref=e583]
+                - cell "~2.5MB" [ref=e584]
+              - row "final_model.zip 🎯 Final trained model ~2.5MB" [ref=e585]:
+                - cell "final_model.zip" [ref=e586]:
+                  - code [ref=e587]: final_model.zip
+                - cell "🎯 Final trained model" [ref=e588]
+                - cell "~2.5MB" [ref=e589]
+              - row "scaler.pkl 🔧 Data preprocessing scaler ~50KB" [ref=e590]:
+                - cell "scaler.pkl" [ref=e591]:
+                  - code [ref=e592]: scaler.pkl
+                - cell "🔧 Data preprocessing scaler" [ref=e593]
+                - cell "~50KB" [ref=e594]
+              - row "config.json ⚙️ Complete training configuration ~5KB" [ref=e595]:
+                - cell "config.json" [ref=e596]:
+                  - code [ref=e597]: config.json
+                - cell "⚙️ Complete training configuration" [ref=e598]
+                - cell "~5KB" [ref=e599]
+              - row "evaluation_results.json 📊 Detailed evaluation metrics ~10KB" [ref=e600]:
+                - cell "evaluation_results.json" [ref=e601]:
+                  - code [ref=e602]: evaluation_results.json
+                - cell "📊 Detailed evaluation metrics" [ref=e603]
+                - cell "~10KB" [ref=e604]
+              - row "training_summary.json 📈 Training statistics ~8KB" [ref=e605]:
+                - cell "training_summary.json" [ref=e606]:
+                  - code [ref=e607]: training_summary.json
+                - cell "📈 Training statistics" [ref=e608]
+                - cell "~8KB" [ref=e609]
+          - heading "🎓 Training Details" [level=2] [ref=e610]:
+            - link [ref=e611] [cursor=pointer]:
+              - /url: "#🎓-training-details"
+              - img [ref=e613]
+            - generic [ref=e615]: 🎓 Training Details
+          - heading "🔄 Training Process" [level=3] [ref=e616]:
+            - link [ref=e617] [cursor=pointer]:
+              - /url: "#🔄-training-process"
+              - img [ref=e619]
+            - generic [ref=e621]: 🔄 Training Process
+          - list [ref=e622]:
+            - listitem [ref=e623]:
+              - strong [ref=e624]: 🎯 Evaluation Frequency
+              - text: ": Every 1,000 steps"
+            - listitem [ref=e625]:
+              - strong [ref=e626]: 💾 Checkpoint Saving
+              - text: ": Every 10,000 steps"
+            - listitem [ref=e627]:
+              - strong [ref=e628]: 🎲 Random Seed
+              - text: ": 42 (reproducible results)"
+            - listitem [ref=e629]:
+              - strong [ref=e630]: ⏱️ Training Time
+              - text: ": ~6 hours on modern GPU"
+            - listitem [ref=e631]:
+              - strong [ref=e632]: 📊 Convergence
+              - text: ": Achieved after ~400,000 steps"
+          - heading "📈 Performance During Training" [level=3] [ref=e633]:
+            - link [ref=e634] [cursor=pointer]:
+              - /url: "#📈-performance-during-training"
+              - img [ref=e636]
+            - generic [ref=e638]: 📈 Performance During Training
+          - paragraph [ref=e639]: "The model showed consistent improvement during training:"
+          - list [ref=e640]:
+            - listitem [ref=e641]:
+              - strong [ref=e642]: Early Stage
+              - text: "(0-100k steps): Learning basic market patterns"
+            - listitem [ref=e643]:
+              - strong [ref=e644]: Mid Stage
+              - text: "(100k-300k steps): Developing risk management"
+            - listitem [ref=e645]:
+              - strong [ref=e646]: Late Stage
+              - text: "(300k-500k steps): Fine-tuning position sizing"
+          - heading "⚠️ Important Disclaimers" [level=2] [ref=e647]:
+            - link [ref=e648] [cursor=pointer]:
+              - /url: "#⚠️-important-disclaimers"
+              - img [ref=e650]
+            - generic [ref=e652]: ⚠️ Important Disclaimers
+          - blockquote [ref=e653]:
+            - paragraph [ref=e654]:
+              - strong [ref=e655]: 🚨 Risk Warning
+              - text: ": This model is for educational and research purposes only. Past performance does not guarantee future results. Cryptocurrency and stock trading involves substantial risk of loss."
+          - blockquote [ref=e656]:
+            - paragraph [ref=e657]:
+              - strong [ref=e658]: 📊 Data Limitations
+              - text: ": The model was trained on historical data from 2019-2024. Market conditions may change, affecting model performance."
+          - blockquote [ref=e659]:
+            - paragraph [ref=e660]:
+              - strong [ref=e661]: 🔧 Technical Limitations
+              - text: ": The model requires proper preprocessing and feature engineering to work effectively in live trading environments."
+          - heading "🚀 Advanced Usage" [level=2] [ref=e662]:
+            - link [ref=e663] [cursor=pointer]:
+              - /url: "#🚀-advanced-usage"
+              - img [ref=e665]
+            - generic [ref=e667]: 🚀 Advanced Usage
+          - heading "🎯 Custom Environment Integration" [level=3] [ref=e668]:
+            - link [ref=e669] [cursor=pointer]:
+              - /url: "#🎯-custom-environment-integration"
+              - img [ref=e671]
+            - generic [ref=e673]: 🎯 Custom Environment Integration
+          - generic [ref=e674]:
+            - code [ref=e676]: "# Create custom trading environment from stable_baselines3.common.env_checker import check_env from your_trading_env import StockTradingEnv env = StockTradingEnv( tickers=[\"AAPL\", \"MSFT\", \"GOOGL\"], initial_balance=10000, transaction_cost=0.001 ) # Verify environment check_env(env) # Load and test model model = PPO.load(\"best_model.zip\") obs = env.reset() action, _states = model.predict(obs)"
+            - button [ref=e677] [cursor=pointer]:
+              - img [ref=e678]
+          - heading "📊 Real-time Trading Integration" [level=3] [ref=e682]:
+            - link [ref=e683] [cursor=pointer]:
+              - /url: "#📊-real-time-trading-integration"
+              - img [ref=e685]
+            - generic [ref=e687]: 📊 Real-time Trading Integration
+          - generic [ref=e688]:
+            - code [ref=e690]: "import asyncio import websocket async def live_trading_loop(): \"\"\" Example live trading implementation \"\"\" while True: # Get real-time market data market_data = await get_market_data() # Prepare observation obs = prepare_observation(market_data) # Get model prediction action, _ = model.predict(obs) # Execute trade (implement your broker API) if int(action[0]) != 0: # Not hold await execute_trade(action) await asyncio.sleep(60) # Wait 1 minute"
+            - button [ref=e691] [cursor=pointer]:
+              - img [ref=e692]
+          - heading "🤝 Contributing" [level=2] [ref=e696]:
+            - link [ref=e697] [cursor=pointer]:
+              - /url: "#🤝-contributing"
+              - img [ref=e699]
+            - generic [ref=e701]: 🤝 Contributing
+          - paragraph [ref=e702]: "We welcome contributions! Please feel free to:"
+          - list [ref=e703]:
+            - listitem [ref=e704]: 🐛 Report bugs and issues
+            - listitem [ref=e705]: 💡 Suggest new features
+            - listitem [ref=e706]: 📝 Improve documentation
+            - listitem [ref=e707]: 🔧 Submit pull requests
+          - heading "📄 License" [level=2] [ref=e708]:
+            - link [ref=e709] [cursor=pointer]:
+              - /url: "#📄-license"
+              - img [ref=e711]
+            - generic [ref=e713]: 📄 License
+          - paragraph [ref=e714]:
+            - text: This project is licensed under the
+            - strong [ref=e715]: MIT License
+            - text: "- see the"
+            - link "LICENSE" [ref=e716] [cursor=pointer]:
+              - /url: /Adilbai/stock-trading-rl-agent/blob/main/LICENSE
+            - text: file for details.
+          - heading "🔗 Links & Resources" [level=2] [ref=e717]:
+            - link [ref=e718] [cursor=pointer]:
+              - /url: "#🔗-links--resources"
+              - img [ref=e720]
+            - generic [ref=e722]: 🔗 Links & Resources
+          - list [ref=e723]:
+            - listitem [ref=e724]:
+              - strong [ref=e725]: 📊 Hugging Face Model
+              - text: ":"
+              - link "Adilbai/stock-trading-rl-20250704-171446" [ref=e726] [cursor=pointer]:
+                - /url: https://huggingface.co/Adilbai/stock-trading-rl-20250704-171446
+            - listitem [ref=e727]:
+              - strong [ref=e728]: 📚 Stable-Baselines3
+              - text: ":"
+              - link "Documentation" [ref=e729] [cursor=pointer]:
+                - /url: https://stable-baselines3.readthedocs.io/
+            - listitem [ref=e730]:
+              - strong [ref=e731]: 💹 Yahoo Finance
+              - text: ":"
+              - link "API Documentation" [ref=e732] [cursor=pointer]:
+                - /url: https://github.com/ranaroussi/yfinance
+            - listitem [ref=e733]:
+              - strong [ref=e734]: 🎓 PPO Paper
+              - text: ":"
+              - link "Proximal Policy Optimization" [ref=e735] [cursor=pointer]:
+                - /url: https://arxiv.org/abs/1707.06347
+          - heading "📊 Citation" [level=2] [ref=e736]:
+            - link [ref=e737] [cursor=pointer]:
+              - /url: "#📊-citation"
+              - img [ref=e739]
+            - generic [ref=e741]: 📊 Citation
+          - paragraph [ref=e742]: "If you use this model in your research, please cite:"
+          - generic [ref=e743]:
+            - code [ref=e745]: "@misc{stock-trading-rl-2025, title={Stock Trading RL Agent using PPO}, author={Adilbai}, year={2025}, url={https://huggingface.co/Adilbai/stock-trading-rl-20250704-171446} }"
+            - button [ref=e746] [cursor=pointer]:
+              - img [ref=e747]
+          - separator [ref=e751]
+          - generic [ref=e752]:
+            - paragraph [ref=e753]:
+              - strong [ref=e754]: 🚀 Ready to revolutionize your trading strategy?
+            - paragraph [ref=e755]:
+              - link "Get Started" [ref=e756] [cursor=pointer]:
+                - /url: "#quick-start"
+              - text: •
+              - link "View Performance" [ref=e757] [cursor=pointer]:
+                - /url: "#performance-metrics"
+              - text: •
+              - link "Technical Details" [ref=e758] [cursor=pointer]:
+                - /url: "#technical-details"
+      - generic [ref=e759]:
+        - generic [ref=e760]:
+          - generic [ref=e761]:
+            - term [ref=e762]: Downloads last month
+            - definition [ref=e763]: "396"
+          - img [ref=e765]
+        - generic [ref=e771]:
+          - generic [ref=e772]: Video Preview
+          - link "Reinforcement Learning" [ref=e775] [cursor=pointer]:
+            - /url: /tasks/reinforcement-learning
+            - generic [ref=e776]:
+              - img [ref=e777]
+              - generic [ref=e780]: Reinforcement Learning
+          - generic [ref=e782]:
+            - img [ref=e783]
+            - generic [ref=e786]: loading
+        - heading "Space using Adilbai/stock-trading-rl-agent 1" [level=2] [ref=e788]:
+          - img [ref=e789]
+          - text: Space using
+          - generic [ref=e795]: Adilbai/stock-trading-rl-agent
+          - generic [ref=e796]: "1"
+        - navigation [ref=e798]:
+          - link "📈 RayMelius/StockEx" [ref=e799] [cursor=pointer]:
+            - /url: /spaces/RayMelius/StockEx
+            - generic [ref=e800]: 📈
+            - generic [ref=e801]: RayMelius/StockEx
+        - heading "Paper for Adilbai/stock-trading-rl-agent" [level=2] [ref=e803]:
+          - img [ref=e804]
+          - text: Paper for
+          - generic [ref=e807]: Adilbai/stock-trading-rl-agent
+        - article [ref=e809]:
+          - link "Proximal Policy Optimization Algorithms Paper • 1707.06347 • Published Jul 20, 2017 • 11" [ref=e810] [cursor=pointer]:
+            - /url: /papers/1707.06347
+            - generic "arxiv:1707.06347" [ref=e811]:
+              - heading "Proximal Policy Optimization Algorithms" [level=4] [ref=e812]
+            - generic [ref=e813]:
+              - img [ref=e814]
+              - text: Paper
+              - generic [ref=e817]: •
+              - text: "1707.06347"
+              - generic [ref=e818]: •
+              - generic [ref=e819]:
+                - text: Published
+                - time [ref=e820]: Jul 20, 2017
+              - generic [ref=e821]: •
+              - img [ref=e822]
+              - text: "11"
+        - generic [ref=e824]:
+          - heading "Evaluation results" [level=2] [ref=e826]:
+            - img [ref=e827]
+            - text: Evaluation results
+            - link [ref=e831] [cursor=pointer]:
+              - /url: https://huggingface.co/docs/hub/eval-results
+              - img [ref=e832]
+          - list [ref=e836]:
+            - listitem [ref=e837]:
+              - 'generic "Stock Trading: Best Total Return (AMZN) on FAANG Stocks (5Y Historical Data)" [ref=e838]': Best Total Return (AMZN) on FAANG Stocks (5Y Historical Data)
+              - link "self-reported" [ref=e839] [cursor=pointer]:
+                - /url: /Adilbai/stock-trading-rl-agent/blob/main/README.md
+              - generic [ref=e840]: "162.870"
+            - listitem [ref=e841]:
+              - 'generic "Stock Trading: Best Sharpe Ratio (AMZN) on FAANG Stocks (5Y Historical Data)" [ref=e842]': Best Sharpe Ratio (AMZN) on FAANG Stocks (5Y Historical Data)
+              - link "self-reported" [ref=e843] [cursor=pointer]:
+                - /url: /Adilbai/stock-trading-rl-agent/blob/main/README.md
+              - generic [ref=e844]: "0.740"
+            - listitem [ref=e845]:
+              - 'generic "Stock Trading: Best Max Drawdown (TSLA) on FAANG Stocks (5Y Historical Data)" [ref=e846]': Best Max Drawdown (TSLA) on FAANG Stocks (5Y Historical Data)
+              - link "self-reported" [ref=e847] [cursor=pointer]:
+                - /url: /Adilbai/stock-trading-rl-agent/blob/main/README.md
+              - generic [ref=e848]: "145.290"
+            - listitem [ref=e849]:
+              - 'generic "Stock Trading: Best Win Rate (MSFT) on FAANG Stocks (5Y Historical Data)" [ref=e850]': Best Win Rate (MSFT) on FAANG Stocks (5Y Historical Data)
+              - link "self-reported" [ref=e851] [cursor=pointer]:
+                - /url: /Adilbai/stock-trading-rl-agent/blob/main/README.md
+              - generic [ref=e852]: "52.110"
+  - contentinfo [ref=e853]:
+    - navigation [ref=e854]:
+      - button "System theme" [ref=e857] [cursor=pointer]:
+        - img [ref=e858]
+        - text: System theme
+      - link "TOS" [ref=e863] [cursor=pointer]:
+        - /url: /terms-of-service
+      - link "Privacy" [ref=e864] [cursor=pointer]:
+        - /url: /privacy
+      - link "About" [ref=e865] [cursor=pointer]:
+        - /url: /huggingface
+      - link "Careers" [ref=e866] [cursor=pointer]:
+        - /url: https://apply.workable.com/huggingface/
+      - link "Hugging Face" [ref=e867] [cursor=pointer]:
+        - /url: /
+        - img [ref=e868]
+      - link "Models" [ref=e882] [cursor=pointer]:
+        - /url: /models
+      - link "Datasets" [ref=e883] [cursor=pointer]:
+        - /url: /datasets
+      - link "Spaces" [ref=e884] [cursor=pointer]:
+        - /url: /spaces
+      - link "Pricing" [ref=e885] [cursor=pointer]:
+        - /url: /pricing
+      - link "Docs" [ref=e886] [cursor=pointer]:
+        - /url: /docs

@@ -1,0 +1,23 @@
+# Top 10 Latest Model Updates on Hugging Face
+
+_Source: Hugging Face Models sorted by `lastModified` via `https://huggingface.co/api/models?sort=lastModified&direction=-1&limit=10`._  
+_Captured: 2026-05-13 23:16 UTC. Hugging Face changes continuously, so this list is a point-in-time snapshot._
+
+| # | Repository | Last modified (UTC) | Activity | Quick summary |
+|---:|---|---:|---|---|
+| 1 | [`maxqualia/pi05-simdata22-887b3a25-loop-pi05-simdata22-cycle2-6e8467c2-loop-d3932509`](https://huggingface.co/maxqualia/pi05-simdata22-887b3a25-loop-pi05-simdata22-cycle2-6e8467c2-loop-d3932509) | 2026-05-13 23:16:44 | New repo; 0 downloads; 0 likes | Newly created model repository with minimal public metadata. The name suggests an iterative `pi05`/simulation-data checkpoint or loop run, but no task/library tags were published yet. |
+| 2 | [`LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-2Epoch`](https://huggingface.co/LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-2Epoch) | 2026-05-13 23:16:36 | Updated; 2,298 downloads; 1 like | Transformers text-generation model: a Gemma 4 E4B fine-tune for terminal/conversational use, tagged `sft`, `vllm`, `en`, and `ko`; this is the 2-epoch variant. |
+| 3 | [`sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed324`](https://huggingface.co/sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed324) | 2026-05-13 23:16:35 | New/updated; 0 downloads; 0 likes | Safetensors checkpoint repository for a Pythia-160M experiment. The name indicates a random-numbers training/evaluation run with 100 steps and seed 324. |
+| 4 | [`LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-1Epoch`](https://huggingface.co/LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-1Epoch) | 2026-05-13 23:16:34 | Updated; 2,292 downloads; 1 like | Related Gemma 4 E4B terminal-focused SFT model, using the same Transformers/text-generation stack as #2, but representing the 1-epoch training variant. |
+| 5 | [`tntprojects/medrive`](https://huggingface.co/tntprojects/medrive) | 2026-05-13 23:16:31 | Updated; 0 downloads; 0 likes | Existing repository updated recently, but it exposes only generic metadata (`region:us`) and no model task/library tags, so its model purpose is not clearly documented from the listing. |
+| 6 | [`LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-2Epoch`](https://huggingface.co/LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-2Epoch) | 2026-05-13 23:16:31 | Updated; 2,333 downloads; 1 like | Transformers text-generation fine-tune based on `google/gemma-4-E4B-it`; terminal/conversational SFT model with `vllm` and endpoint-compatible tags; 2-epoch variant. |
+| 7 | [`sundaycoil/support-ticket-system`](https://huggingface.co/sundaycoil/support-ticket-system) | 2026-05-13 23:16:30 | Updated; 0 downloads; 0 likes | Existing repository updated within the snapshot window. Public metadata is sparse; the name suggests a support-ticket-system project, but no task/library tags were listed. |
+| 8 | [`LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-1Epoch`](https://huggingface.co/LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-1Epoch) | 2026-05-13 23:16:29 | Updated; 2,322 downloads; 3 likes | 1-epoch sibling of the Gemma 4 E4B instruction-tuned terminal SFT line; tagged for text generation, conversational use, `vllm`, English, and Korean. |
+| 9 | [`LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-2Epoch`](https://huggingface.co/LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-2Epoch) | 2026-05-13 23:16:27 | Updated; 2,281 downloads; 1 like | Smaller Gemma 4 E2B text-generation fine-tune from the same Terminal SFT Native Liquid family; tagged as conversational and endpoint-compatible, with the 2-epoch checkpoint. |
+| 10 | [`Betswish/seed0_sample5000_mmmlu_CohereLabs-aya-expanse-8b_en-ar_MAPO_5e-06`](https://huggingface.co/Betswish/seed0_sample5000_mmmlu_CohereLabs-aya-expanse-8b_en-ar_MAPO_5e-06) | 2026-05-13 23:16:27 | New repo; 0 downloads; 0 likes | Newly created experimental repository. The name indicates a seed-0, 5,000-sample MMMLU run using CohereLabs Aya Expanse 8B for English-Arabic (`en-ar`) with MAPO learning rate `5e-06`; no task tags were published yet. |
+
+## Overall takeaways
+
+- The most recent updates were dominated by experimental or automated checkpoint uploads.
+- Several entries came from the same `LLM-OS-Models` Gemma 4 Terminal SFT family, covering E2B/E4B, base/instruction-tuned bases, and 1-epoch/2-epoch variants.
+- Some repositories had very limited metadata, so their purposes can only be inferred from repository names until model cards or tags are added.

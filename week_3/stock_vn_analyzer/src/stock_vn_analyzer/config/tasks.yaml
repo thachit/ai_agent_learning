@@ -1,0 +1,55 @@
+research_task:
+  description: >
+    Analysis of {symbol} stock code using Stock Trading Bot.
+    My cost basis: {cost_basis}
+    Current allocation: {quantity}
+    I want to trade {time_term}
+  expected_output: >
+    Stock Code:
+    Analysis Framework:
+    Current Status:
+    1. Trend Assessment
+    2. Cash Flow Assessment
+    3. Momentum Assessment
+    4. Support - Resistance
+    5. Price Pattern (if any)
+    6. Technical Score /100
+    7. Suggested Action: Buy / Buy Opportunity / Hold / Reduce Position / Sell
+    8. Buy Zone:
+    9. Stop Loss:
+    10. Take Profit:
+    11. Position:
+    12. Positive - Neutral - Negative Scenarios
+  agent: researcher
+  output_file: output/{symbol}/{time_term}/research_task.md
+
+reporting_task:
+  description: >
+    Read the following technical analysis report in English and rephrase it.
+    Detailed requirements:
+    1. Simplify: Avoid listing all the data. Explain the current trend and momentum of the stock in simple terms.
+    2. Specific action: Clearly state the recommended action (e.g., Continue holding and monitoring, do not buy more).
+    3. Risk management: Extract and emphasize strict stop-loss levels (e.g., stop loss if closing below 19.3) and potential profit-taking zones.
+    4. Writing style: Professional yet reassuring, clear, and geared towards non-full-time traders.
+  expected_output: >
+    A summary in Vietnamese, clearly formatted in Markdown for easy reading. The summary must include three main sections: "Current Status", "Action Plan", and "Risk Management".
+  agent: reporting_analyst
+  context:
+    - research_task
+  output_file: output/{symbol}/{time_term}/reporting_task.md
+
+translate_task:
+  description: >
+    Please carefully translate the following stock analysis report from English to Vietnamese.
+    Detailed requirements:
+    1. Translate with absolute accuracy, retaining all numbers, financial indicators, dates, and stock tickers.
+    2. Use accurate Vietnamese stock market terminology (e.g., "Revenue" -> "Doanh thu", "Net Income" -> "Lợi lợi ruột", "Overweight" -> "Khả tương"). For highly specialized terms or those commonly used in their original English form in the Vietnamese market, retain them or place them in parentheses next to the translated term.
+    3. Maintain the structure, headings, and formatting of the original report (use Markdown for lists, bold text, and tables).
+    4. Ensure a natural, objective, and persuasive writing style befitting a professional consultant.
+  expected_output: >
+    A complete, professional Vietnamese translation, formatted using Markdown. 
+    The translation must accurately reflect 100% of the data, figures, and insights from the original English report, and be ready for publication or direct submission to Vietnamese investors.
+  agent: translator
+  context:
+    - research_task
+  output_file: output/{symbol}/{time_term}/research_task_vi.md

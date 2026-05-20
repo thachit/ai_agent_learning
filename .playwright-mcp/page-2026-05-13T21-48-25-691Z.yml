@@ -1,0 +1,559 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#content"
+  - banner [ref=e3]:
+    - generic [ref=e6]:
+      - generic "Open the menu" [ref=e7]:
+        - img "Menu" [ref=e8]:
+          - img [ref=e9]
+        - generic [ref=e11]: MENU
+      - link [ref=e13] [cursor=pointer]:
+        - /url: /
+        - figure [ref=e14]:
+          - img "Taste of Home Logo" [ref=e15]
+      - generic [ref=e16]:
+        - search [ref=e20]:
+          - generic [ref=e21]:
+            - textbox "Search" [ref=e22]
+            - button "Search" [ref=e23] [cursor=pointer]
+        - generic [ref=e25]:
+          - link "Login LOGIN" [ref=e26] [cursor=pointer]:
+            - /url: https://auth.tasteofhome.com/oauth2/authorize?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&response_type=code&scope=openid%20profile%20email&redirect_uri=https%3A%2F%2Fwww.tasteofhome.com%2Frecipes%2Fbanoffee-pie%2F
+            - img "Login" [ref=e27]:
+              - img [ref=e28]
+            - generic [ref=e30]: LOGIN
+          - link "Account JOIN" [ref=e31] [cursor=pointer]:
+            - /url: https://auth.tasteofhome.com/oauth2/register?client_id=2dfc66ec-2722-46dd-af5d-047eb8101264&response_type=code&scope=openid%20profile%20email&redirect_uri=https%3A%2F%2Fwww.tasteofhome.com%2Frecipes%2Fbanoffee-pie%2F
+            - img "Account" [ref=e32]:
+              - img [ref=e33]
+            - generic [ref=e35]: JOIN
+        - button "Open notifications feed" [ref=e36] [cursor=pointer]:
+          - generic [ref=e37]: FEED
+    - navigation "Secondary Menu" [ref=e38]:
+      - list [ref=e40]:
+        - listitem [ref=e41]:
+          - link "Recipes" [ref=e42] [cursor=pointer]:
+            - /url: /recipes/
+        - listitem [ref=e43]:
+          - link "Dinner" [ref=e44] [cursor=pointer]:
+            - /url: /recipes/meal-types/dinner/
+        - listitem [ref=e45]:
+          - link "Easy Recipes" [ref=e46] [cursor=pointer]:
+            - /url: /recipes/cooking-style/easy-recipes/
+        - listitem [ref=e47]:
+          - link "Shop" [ref=e48] [cursor=pointer]:
+            - /url: https://www.amazon.com/stores/page/CE13E12E-2DF7-4286-BC87-597BD75BBF62?channel=TOH%20Website
+        - listitem [ref=e49]:
+          - link "Videos" [ref=e50] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/article/taste-of-home-video-library/
+        - listitem [ref=e51]:
+          - link "Subscribe" [ref=e52] [cursor=pointer]:
+            - /url: https://order.tasteofhome.com/servlet/OrdersGateway?cds_mag_code=TOH&cds_page_id=275350&int_campaign=toh_20221014_mainnav&cds_response_key=IB7ADU108&int_source=direct&int_medium=toh.com&int_placement=mainnav&int_keycode=IB7ADU108
+  - main [ref=e53]:
+    - article [ref=e54]:
+      - generic [ref=e55]:
+        - navigation "Breadcrumbs" [ref=e57]:
+          - link "Home" [ref=e58] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com
+          - img [ref=e60]
+          - link "Pies" [ref=e62] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/recipes/dishes-beverages/pies/
+          - img [ref=e64]
+          - link "Pie Crust Recipes" [ref=e66] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/recipes/dishes-beverages/pies/pie-crust-recipes/
+          - img [ref=e68]
+          - link "Graham Cracker Crust Pies" [ref=e70] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/recipes/dishes-beverages/pies/pie-crust-recipes/graham-cracker-crust-pies/
+        - generic [ref=e71]:
+          - generic [ref=e73]:
+            - figure "Banoffee Pie Recipe photo by Taste of Home" [ref=e74]:
+              - generic [ref=e75]:
+                - button "play video" [ref=e76] [cursor=pointer]:
+                  - img "play video" [ref=e77]:
+                    - img [ref=e78]
+                - img "Banoffee Pie" [ref=e82]
+              - generic [ref=e83]: Banoffee Pie Recipe photo by Taste of Home
+            - link "Test Kitchen Approved" [ref=e84] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/article/test-kitchen-approved/
+              - text: TEST KITCHEN APPROVED
+          - generic [ref=e85]:
+            - heading "Banoffee Pie" [level=1] [ref=e86]
+            - generic [ref=e87]:
+              - generic [ref=e88]:
+                - link "Star Rating" [ref=e89] [cursor=pointer]:
+                  - /url: "#Reviews"
+                  - img "full star" [ref=e90]:
+                    - img [ref=e91]
+                  - img "full star" [ref=e93]:
+                    - img [ref=e94]
+                  - img "full star" [ref=e96]:
+                    - img [ref=e97]
+                  - img "full star" [ref=e99]:
+                    - img [ref=e100]
+                  - img "empty star" [ref=e102]:
+                    - img [ref=e103]
+                - link "Review Count" [ref=e105] [cursor=pointer]:
+                  - /url: "#Reviews"
+                  - text: 1 Reviews
+              - generic [ref=e108]:
+                - img "Total Time" [ref=e109]:
+                  - img [ref=e110]
+                - generic [ref=e112]:
+                  - generic [ref=e113]: "Total Time:"
+                  - generic [ref=e114]: "Prep: 25 min. + chilling Bake: 15 min."
+            - generic [ref=e115]:
+              - generic [ref=e116]:
+                - img "Risa Lichtman" [ref=e117]
+                - img "Val Goodrich" [ref=e118]
+              - generic [ref=e119]:
+                - paragraph [ref=e120]:
+                  - text: By
+                  - link "Risa Lichtman" [ref=e121] [cursor=pointer]:
+                    - /url: https://www.tasteofhome.com/author/risa-lichtman/
+                  - text: and
+                  - link "Val Goodrich" [ref=e122] [cursor=pointer]:
+                    - /url: https://www.tasteofhome.com/author/valerie-goodrich/
+                - paragraph [ref=e123]: Recipe by Risa Lichtman, Portland, Oregon
+                - paragraph [ref=e124]:
+                  - text: Tested by
+                  - link "Taste of Home Test Kitchen" [ref=e125] [cursor=pointer]:
+                    - /url: https://www.tasteofhome.com/article/test-kitchen-approved
+                - paragraph [ref=e126]:
+                  - img [ref=e128]
+                  - link "Taste of Home's Editorial Process" [ref=e130] [cursor=pointer]:
+                    - /url: https://www.tasteofhome.com/about-taste-of-home/
+                - paragraph [ref=e131]: Published on Jul. 14, 2025
+            - generic [ref=e132]:
+              - button "Jump to Recipe" [ref=e133] [cursor=pointer]:
+                - img [ref=e135]:
+                  - img [ref=e136]
+                - generic [ref=e138]: Jump to Recipe
+              - button "Save" [ref=e139] [cursor=pointer]:
+                - img [ref=e141]
+                - generic [ref=e143]: Save
+              - list [ref=e144]:
+                - listitem [ref=e145]:
+                  - button "Facebook Share" [ref=e146] [cursor=pointer]:
+                    - img "Facebook Share" [ref=e147]:
+                      - img [ref=e148]
+                - listitem [ref=e150]:
+                  - button "Pinterest Share" [ref=e151] [cursor=pointer]:
+                    - img "Pinterest Share" [ref=e152]:
+                      - img [ref=e153]
+                - listitem [ref=e155]:
+                  - button "Twitter Share" [ref=e156] [cursor=pointer]:
+                    - img "Twitter Share" [ref=e157]:
+                      - img [ref=e158]
+                - listitem [ref=e161]:
+                  - button "Email" [ref=e162] [cursor=pointer]:
+                    - img "Email" [ref=e163]:
+                      - img [ref=e164]
+        - paragraph [ref=e171]: Need a showstopper dessert that doesn't require baking the day away? This banoffee pie recipe is the answer.
+      - generic [ref=e172]:
+        - paragraph [ref=e173]:
+          - text: If you’re looking for a dessert that’s tasty enough to make you Star Baker on the
+          - emphasis [ref=e174]: The
+          - emphasis [ref=e175]: Great British Bake Off
+          - text: ", look no further. This fuss-free banoffee pie recipe is pretty enough for a celebration, but easy enough to serve as a weeknight dessert. I adore banoffee pie for its quick prep time and perfect marriage of flavors. And you’ll never have to worry about a soggy bottom with this foolproof pie!"
+        - heading "What is banoffee pie?" [level=2] [ref=e176]
+        - paragraph [ref=e177]:
+          - text: Banoffee pie is a classic
+          - link "British dessert" [ref=e178] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/collection/traditional-british-desserts/
+          - text: made of a sweet-salty graham cracker crust filled with dulce de leche and fresh banana slices, and finished with pillows of whipped cream and chocolate shavings. Purportedly invented in the 1970s by a restaurant in East Sussex, England, it was named “banoffee” for the flavor combination of bananas and toffee (and like most
+          - link "British food names" [ref=e179] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/collection/classic-british-food-names/
+          - text: ", is best said aloud in your most impressive English accent). The flavor combo is so beloved that it’s inspired many other banoffee desserts, like banoffee cheesecake, trifles and cakes."
+        - heading "Ingredients for Banoffee Pie" [level=2] [ref=e180]
+        - list [ref=e181]:
+          - listitem [ref=e182]:
+            - strong [ref=e183]: "Graham cracker crust:"
+            - text: While you can certainly buy a premade graham cracker crust, the magic happens when you use homemade ones—and they’re not hard to make. All you’ll need are graham cracker crumbs, melted butter, granulated sugar and a bit of salt.
+          - listitem [ref=e184]:
+            - strong [ref=e185]: "Bananas:"
+            - text: Slice the bananas so they’re 1/4 inch thick. Any bigger will feel like overkill, but any smaller and you’ll hardly taste them.
+          - listitem [ref=e186]:
+            - strong [ref=e187]: "Dulce de leche:"
+            - text: Find dulce de leche in the baking aisle or international aisle.
+          - listitem [ref=e188]:
+            - strong [ref=e189]: "Heavy whipping cream:"
+            - text: We’re making our own whipped cream topping because most things taste better from scratch. Heavy whipping cream is the base of all whipped creams.
+          - listitem [ref=e190]:
+            - strong [ref=e191]: "Instant espresso powder:"
+            - text: We add espresso powder to the whipped cream for a little bit of coffee flavor.
+          - listitem [ref=e192]:
+            - strong [ref=e193]: "Confectioners’ sugar:"
+            - text: We sweeten the whipped cream just a bit with confectioners’ sugar.
+          - listitem [ref=e194]:
+            - strong [ref=e195]: "Vanilla extract:"
+            - text: Feel free to use good-quality vanilla extract or vanilla paste. I love using vanilla paste in creamy desserts because the tiny black flecks are so pretty and flavorful.
+          - listitem [ref=e196]:
+            - strong [ref=e197]: "Chocolate bar:"
+            - text: To finish the pie, shave chocolate curls off a dark or semisweet chocolate bar. I like to do this right on top of the finished pie.
+        - heading "Directions" [level=2] [ref=e198]
+        - 'heading "Step 1: Make the graham cracker crust" [level=3] [ref=e199]'
+        - figure "TASTE OF HOME" [ref=e200]:
+          - img "Banoffee Pie Tohvs25 279994 Mr 06 04 1" [ref=e201]
+          - generic [ref=e202]: TASTE OF HOME
+        - paragraph [ref=e205]: Preheat the oven to 350°F. In a large bowl, stir together the graham cracker crumbs, butter, sugar and salt.
+        - paragraph [ref=e206]:
+          - emphasis [ref=e207]: "Editor’s Tip:"
+          - text: You can make graham cracker crumbs from whole graham crackers by pulsing the graham crackers in a food processor.
+        - 'heading "Step 2: Form and bake the crust" [level=3] [ref=e208]'
+        - figure "TASTE OF HOME" [ref=e209]:
+          - img "Overhead shot of Press mixture into the bottom and up the sides sides of a 9 inch deep-dish pie plate; Bake until crust is set about 15 minutes; Cool completely; all set on a marble textured surface" [ref=e210]
+          - generic [ref=e211]: TASTE OF HOME
+        - paragraph [ref=e212]: Press the mixture into the bottom and up the sides of a 9-inch deep-dish pie plate. Bake the crust until it’s set, about 15 minutes. Cool the crust completely to room temperature.
+        - 'heading "Step 3: Whip up the topping" [level=3] [ref=e213]'
+        - figure "TASTE OF HOME" [ref=e214]:
+          - img "Overheda shot of Place heavy whipping cream; espresso powder; confectioners’ sugar and vanilla extract in a large bowl; Whisk until soft peaks form; set aside; whisk tool; all set on a marble textured surface" [ref=e215]
+          - generic [ref=e216]: TASTE OF HOME
+        - paragraph [ref=e219]: Place the heavy whipping cream, espresso powder, confectioners’ sugar and vanilla extract in a large bowl. Whisk them together by hand or with beaters until soft peaks form. Set the whipped cream aside.
+        - 'heading "Step 4: Add the filling" [level=3] [ref=e220]'
+        - figure "TASTE OF HOME" [ref=e221]:
+          - img "3/4 angle view shot of spread dulce de leche into cooled crust; on a marble textured surface" [ref=e222]
+          - generic [ref=e223]: TASTE OF HOME
+        - paragraph [ref=e224]: Using a mini offset spatula, rubber spatula or the back of a spoon, spread the dulce de leche into the cooled crust.
+        - figure "TASTE OF HOME" [ref=e225]:
+          - img "Overhead shot of Top with two layers of sliced bananas; on a marble textured surface" [ref=e226]
+          - generic [ref=e227]: TASTE OF HOME
+        - paragraph [ref=e230]: Top the dulce de leche with two layers of the sliced bananas.
+        - paragraph [ref=e231]:
+          - emphasis [ref=e232]: "Editor’s Tip:"
+          - text: If the dulce de leche is too stiff, run your spatula or spoon under very hot water, then wipe it clean and spread out the dulce.
+        - 'heading "Step 5: Spread on the whipped cream" [level=3] [ref=e233]'
+        - figure "TASTE OF HOME" [ref=e234]:
+          - img "3/4 angle view shot of spoon whipped cream over the bananas; Refrigerate at least three hours or overnight; all set on a marble textured surface" [ref=e235]
+          - generic [ref=e236]: TASTE OF HOME
+        - paragraph [ref=e237]: Spoon the whipped cream over the bananas.
+        - paragraph [ref=e238]:
+          - emphasis [ref=e239]: "Editor’s Tip:"
+          - text: Feel free to add pretty swoops or other designs! I sometimes like to pipe the whipped cream on top in rows using a figure eight pattern.
+        - 'heading "Step 6: Decorate the pie" [level=3] [ref=e240]'
+        - figure "TASTE OF HOME" [ref=e241]:
+          - img "Close shot of the same pie plate; garnish with chocolate shavings before serving; alls et on a marble textured surface" [ref=e242]
+          - generic [ref=e243]: TASTE OF HOME
+        - paragraph [ref=e246]: Refrigerate the banoffee pie for at least three hours or overnight. If desired, garnish the pie with chocolate shavings before serving.
+        - figure "TASTE OF HOME" [ref=e247]:
+          - img "3/4 angle view shot of Banoffee Pie in a large pie plate; sliced and served on two plates; with a fork resting on a light green napkin; all set on a marble-textured surface" [ref=e248]
+          - generic [ref=e249]: TASTE OF HOME
+        - heading "Recipe Variations" [level=2] [ref=e250]
+        - list [ref=e251]:
+          - listitem [ref=e252]:
+            - strong [ref=e253]: "Try a different crumb crust:"
+            - text: Bored of graham cracker crusts? There are so many other
+            - link "crumb crust ingredients" [ref=e254] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/collection/crumb-crust-ingredients/
+            - text: to try out instead. Biscoff, Nilla wafers or even pretzels would all taste great in this banoffee pie recipe.
+          - listitem [ref=e255]:
+            - strong [ref=e256]: "Make the dulce de leche from scratch:"
+            - text: It’s easier to make this pie with store-bought dulce de leche, but we’ll never turn down the desire to make as many ingredients from scratch as possible. Homemade
+            - link "dulce de leche" [ref=e257] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/recipes/dulce-de-leche-recipe/
+            - text: is easy; just make sure you take the proper safety precautions.
+        - heading "How to Store Banoffee Pie" [level=2] [ref=e258]
+        - paragraph [ref=e259]: Banoffee pie absolutely must be stored in the fridge due to the dairy, but the bananas and whipped cream taste best when very cold.
+        - heading "Can you make banoffee pie ahead of time?" [level=3] [ref=e262]
+        - paragraph [ref=e263]: Yes! Banoffee pie can be made a day ahead. Cover it and store it in the fridge. You can also make the graham cracker crust several days in advance.
+        - heading "Banoffee Pie Tips" [level=2] [ref=e264]
+        - heading "What’s the best way to work with dulce de leche?" [level=3] [ref=e265]
+        - paragraph [ref=e266]: If you have a very thick dulce de leche, it can be hard to get it into and out of a measuring cup or to spread it onto the graham cracker crust. I like to very lightly oil the entire inside of the measuring cup before adding the dulce de leche. This makes it easy to pour out. As for spreading it, run your spatula under hot water to make the dulce de leche much easier to spread. The same goes when you’re working with honey or any other sticky ingredient.
+        - heading "How ripe should the bananas be for banoffee pie?" [level=3] [ref=e267]
+        - paragraph [ref=e268]: You want the bananas to be fairly firm so they hold their shape when sliced, but ripe enough to taste sweet. Choose very yellow bananas with only a small smattering of brown spots.
+        - heading "How do you prevent the bananas from browning?" [level=3] [ref=e269]
+        - paragraph [ref=e270]: Bananas, like many other foods we love, can quickly oxidize and will turn an unappealing brown color when exposed to air. The best way to avoid oxidation is to cut the bananas just before filling the pie. Once they’re in the pie and sandwiched between the dulce de leche and whipped cream, they will no longer be exposed to air, and you won’t have to worry about them browning. If you must cut them ahead of time, squeeze fresh lemon juice on them to prevent oxidation.
+        - heading "Watch How to Make Banoffee Pie" [level=2] [ref=e272]
+      - generic [ref=e279]:
+        - generic [ref=e280]:
+          - link "Test Kitchen Approved" [ref=e281] [cursor=pointer]:
+            - /url: https://www.tasteofhome.com/article/test-kitchen-approved/
+            - text: TEST KITCHEN APPROVED
+          - generic [ref=e282]:
+            - heading "Banoffee Pie" [level=2] [ref=e283]
+            - generic [ref=e284]:
+              - generic [ref=e285]:
+                - link "Star Rating" [ref=e286] [cursor=pointer]:
+                  - /url: "#Reviews"
+                  - img "full star" [ref=e287]:
+                    - img [ref=e288]
+                  - img "full star" [ref=e290]:
+                    - img [ref=e291]
+                  - img "full star" [ref=e293]:
+                    - img [ref=e294]
+                  - img "full star" [ref=e296]:
+                    - img [ref=e297]
+                  - img "empty star" [ref=e299]:
+                    - img [ref=e300]
+                - link "Review Count" [ref=e302] [cursor=pointer]:
+                  - /url: "#Reviews"
+                  - text: 1 Reviews
+                - link "Add your review" [ref=e303] [cursor=pointer]:
+                  - /url: "#Reviews"
+              - generic [ref=e304]:
+                - generic [ref=e305]:
+                  - img "Yield" [ref=e306]:
+                    - img [ref=e307]
+                  - generic [ref=e309]:
+                    - generic [ref=e310]: "Yield:"
+                    - generic [ref=e311]: 8 servings
+                - generic [ref=e312]:
+                  - img "Prep" [ref=e313]:
+                    - img [ref=e314]
+                  - generic [ref=e316]:
+                    - generic [ref=e317]: "Prep:"
+                    - generic [ref=e318]: 25 min
+                - generic [ref=e319]:
+                  - img "Cook" [ref=e320]:
+                    - img [ref=e321]
+                  - generic [ref=e323]:
+                    - generic [ref=e324]: "Cook:"
+                    - generic [ref=e325]: 15 min
+            - generic [ref=e326]:
+              - button "Save" [ref=e327] [cursor=pointer]:
+                - img [ref=e329]
+                - generic [ref=e331]: Save
+              - button "email" [ref=e332] [cursor=pointer]:
+                - img [ref=e334]:
+                  - img [ref=e335]
+                - generic [ref=e337]: email
+              - button "print" [ref=e338] [cursor=pointer]:
+                - img [ref=e340]:
+                  - img [ref=e341]
+                - generic [ref=e343]: print
+          - generic [ref=e344]:
+            - generic [ref=e345]:
+              - heading "Ingredients" [level=3] [ref=e346]
+              - list [ref=e347]:
+                - listitem [ref=e348]: 1-1/4 cups graham cracker crumbs
+                - listitem [ref=e349]: 1/2 cup butter, melted
+                - listitem [ref=e350]: 1/3 cup sugar
+                - listitem [ref=e351]: 1/4 teaspoon salt
+                - listitem [ref=e352]: "filling:"
+                - list [ref=e353]:
+                  - listitem [ref=e354]: 3 bananas, sliced 1/4 inch thick
+                  - listitem [ref=e355]: 1 cup dulce de leche
+                  - listitem [ref=e356]: 1-1/2 cups heavy whipping cream
+                  - listitem [ref=e357]: 1-1/2 teaspoons instant espresso powder
+                  - listitem [ref=e358]: 3 tablespoons confectioners' sugar
+                  - listitem [ref=e359]: 1 teaspoon vanilla extract
+                  - listitem [ref=e360]: Chocolate shavings, optional
+            - generic [ref=e363]:
+              - heading "Directions" [level=3] [ref=e364]
+              - list [ref=e365]:
+                - listitem [ref=e366]:
+                  - generic [ref=e367]:
+                    - generic [ref=e368]: "1"
+                    - generic [ref=e369]: Preheat oven to 350°. In a large bowl, mix together graham cracker crumbs, butter, sugar and salt. Press mixture into the bottom and up the sides sides of a 9-inch deep-dish pie plate. Bake until crust is set, about 15 minutes. Cool completely.
+                - listitem [ref=e372]:
+                  - generic [ref=e373]:
+                    - generic [ref=e374]: "2"
+                    - generic [ref=e375]: Place heavy whipping cream, espresso powder, confectioners’ sugar and vanilla extract in a large bowl. Whisk until soft peaks form; set aside.
+                - listitem [ref=e376]:
+                  - generic [ref=e377]:
+                    - generic [ref=e378]: "3"
+                    - generic [ref=e379]: Spread dulce de leche into cooled crust. Top with two layers of sliced bananas. Spoon whipped cream over the bananas. Refrigerate at least three hours or overnight. Garnish with chocolate shavings before serving, if desired.
+          - generic [ref=e381]:
+            - heading "Nutrition Facts" [level=3] [ref=e382]
+            - generic [ref=e383]: "1 slice: 527 calories, 32g fat (19g saturated fat), 91mg cholesterol, 320mg sodium, 56g carbohydrate (43g sugars, 2g fiber), 5g protein."
+        - generic [ref=e386]:
+          - generic [ref=e387]:
+            - generic [ref=e388]:
+              - generic [ref=e390]: Author
+              - generic [ref=e391]: Risa Lichtman
+              - generic [ref=e392]: Risa is a recipe developer, food writer, trained chef and activist. When she’s not writing about cooking techniques and creating recipes for Taste of Home, she’s running her food and drink business, spending time with her wife and pets, and running a soup group.
+              - link "Read more about this author" [ref=e394] [cursor=pointer]:
+                - /url: https://www.tasteofhome.com/author/risa-lichtman/
+                - text: Read More
+            - img "Risa Lichtman" [ref=e396]
+          - generic [ref=e397]:
+            - generic [ref=e398]:
+              - generic [ref=e400]: Author
+              - generic [ref=e401]: Val Goodrich
+              - generic [ref=e402]: Val channels her experience from the Culinary Institute of America and a number of bakeries into her daily work at Taste of Home. She’s usually typing away at her desk in Philly, but otherwise, you can find her planning her next trip abroad, using her ice cream maker or filling her basket at the farmers market.
+              - link "Read more about this author" [ref=e404] [cursor=pointer]:
+                - /url: https://www.tasteofhome.com/author/valerie-goodrich/
+                - text: Read More
+            - img "Val Goodrich" [ref=e406]
+        - generic [ref=e408]:
+          - generic [ref=e409]: SPRING HAS SPRUNG
+          - generic [ref=e410]:
+            - link "Easy and Vibrant Spring Soups From Scratch Easy and Vibrant Spring Soups" [ref=e412] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/collection/spring-soup-recipes/
+              - generic [ref=e413]:
+                - img "Easy and Vibrant Spring Soups"
+              - generic [ref=e414]:
+                - generic [ref=e415]: From Scratch
+                - heading "Easy and Vibrant Spring Soups" [level=5] [ref=e416]
+            - link "Make-Ahead Desserts So Pretty Make-Ahead Desserts" [ref=e418] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/collection/make-ahead-spring-desserts/
+              - generic [ref=e419]:
+                - img "Make-Ahead Desserts"
+              - generic [ref=e420]:
+                - generic [ref=e421]: So Pretty
+                - heading "Make-Ahead Desserts" [level=5] [ref=e422]
+            - link "Delicious Spring Grilling Recipes Summer Prep Delicious Spring Grilling Recipes" [ref=e424] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/collection/recipes-to-grill-in-spring/
+              - generic [ref=e425]:
+                - img "Delicious Spring Grilling Recipes"
+              - generic [ref=e426]:
+                - generic [ref=e427]: Summer Prep
+                - heading "Delicious Spring Grilling Recipes" [level=5] [ref=e428]
+            - link "Best Strawberry Bundt Cake In Season Best Strawberry Bundt Cake" [ref=e430] [cursor=pointer]:
+              - /url: https://www.tasteofhome.com/recipes/layered-strawberry-bundt-cake/
+              - generic [ref=e431]:
+                - img "Best Strawberry Bundt Cake"
+              - generic [ref=e432]:
+                - generic [ref=e433]: In Season
+                - heading "Best Strawberry Bundt Cake" [level=5] [ref=e434]
+        - generic [ref=e436]:
+          - img [ref=e438]
+          - generic [ref=e440]:
+            - text: Banoffee pie layers bananas, dulce de leche and freshly whipped cream in a graham cracker crust. This British dessert will be a smashing hit at your gatherings—no matter where you live! —Risa Lichtman, Portland, Oregon
+            - generic [ref=e442]: Recipe Creator
+          - img [ref=e444]
+        - generic [ref=e448]:
+          - text: This reviews section is powered by Viafoura, whose
+          - link "privacy policy" [ref=e449] [cursor=pointer]:
+            - /url: https://viafoura.com/privacy-policy/
+          - text: governs its data practices.
+    - complementary [ref=e450]
+  - contentinfo [ref=e487]:
+    - generic [ref=e488]:
+      - generic [ref=e489]:
+        - generic [ref=e490]:
+          - generic [ref=e491]:
+            - link "Footer Logo" [ref=e492] [cursor=pointer]:
+              - /url: " https://www.tasteofhome.com/ "
+              - img "Taste of Home Logo" [ref=e493]
+            - navigation "social icon menu" [ref=e494]:
+              - list [ref=e495]:
+                - listitem [ref=e496]:
+                  - link "facebook icon" [ref=e497] [cursor=pointer]:
+                    - /url: https://www.facebook.com/tasteofhome/
+                - listitem [ref=e498]:
+                  - link "pinterest icon" [ref=e499] [cursor=pointer]:
+                    - /url: https://pinterest.com/taste_of_home
+                - listitem [ref=e500]:
+                  - link "twitter icon" [ref=e501] [cursor=pointer]:
+                    - /url: https://twitter.com/tasteofhome
+                - listitem [ref=e502]:
+                  - link "youtube icon" [ref=e503] [cursor=pointer]:
+                    - /url: https://www.youtube.com/user/tasteofhome/
+                - listitem [ref=e504]:
+                  - link "instagram icon" [ref=e505] [cursor=pointer]:
+                    - /url: https://www.instagram.com/tasteofhome/
+                - listitem [ref=e506]:
+                  - link "newsletter signup icon" [ref=e507] [cursor=pointer]:
+                    - /url: https://www.tasteofhome.com/newsletter/?int_source=direct&int_medium=toh.com&int_campaign=nltoh_20220701_websiteiconnlsignup&int_placement=footer
+          - generic [ref=e508]:
+            - list [ref=e509]:
+              - listitem [ref=e510]:
+                - link "Recipes" [ref=e511] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/recipes/
+              - listitem [ref=e512]:
+                - link "Contests" [ref=e513] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/contests/
+              - listitem [ref=e514]:
+                - link "News" [ref=e515] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/news/
+              - listitem [ref=e516]:
+                - link "Health & Wellness" [ref=e517] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/health-wellness/
+              - listitem [ref=e518]:
+                - link "Holidays & Events" [ref=e519] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/holidays-events/
+            - list [ref=e520]:
+              - listitem [ref=e521]:
+                - link "Home & Living" [ref=e522] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/home-living/
+              - listitem [ref=e523]:
+                - link "Stuff We Love" [ref=e524] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/stuff-we-love/
+              - listitem [ref=e525]:
+                - link "Test Kitchen" [ref=e526] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/test-kitchen/
+              - listitem [ref=e527]:
+                - link "Magazine" [ref=e528] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/article/subscribe-to-our-magazines/
+        - generic [ref=e529]:
+          - generic [ref=e530]:
+            - paragraph [ref=e531]: Our Brands
+            - navigation "links to other brands" [ref=e532]:
+              - list [ref=e533]:
+                - listitem [ref=e534]:
+                  - link "Reader’s Digest" [ref=e535] [cursor=pointer]:
+                    - /url: https://www.rd.com/
+                - listitem [ref=e536]:
+                  - link "Family Handyman" [ref=e537] [cursor=pointer]:
+                    - /url: https://www.familyhandyman.com/
+                - listitem [ref=e538]:
+                  - link "Birds & Blooms" [ref=e539] [cursor=pointer]:
+                    - /url: https://www.birdsandblooms.com/
+                - listitem [ref=e540]:
+                  - link "The Healthy" [ref=e541] [cursor=pointer]:
+                    - /url: https://www.thehealthy.com/
+          - navigation "global links" [ref=e543]:
+            - list [ref=e544]:
+              - listitem [ref=e545]:
+                - link "About Us" [ref=e546] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/about-taste-of-home/
+              - listitem [ref=e547]:
+                - link "Contests" [ref=e548] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/contests/
+              - listitem [ref=e549]:
+                - link "RSS" [ref=e550] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/feed/
+              - listitem [ref=e551]:
+                - link "Customer Care" [ref=e552] [cursor=pointer]:
+                  - /url: https://w1.buysub.com/pubs/RM/TOH/index_toh.jsp?cds_mag_code=TOH&cds_page_id=83141
+              - listitem [ref=e553]:
+                - link "Contact Us" [ref=e554] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/help/contact-us/
+              - listitem [ref=e555]:
+                - link "Log In" [ref=e556] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/my-account/
+              - listitem [ref=e557]:
+                - link "Help" [ref=e558] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/help/
+              - listitem [ref=e559]:
+                - link "Press Room" [ref=e560] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/our-brands/taste-of-home/
+              - listitem [ref=e561]:
+                - link "Advertise with Us" [ref=e562] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/brands/taste-of-home/
+              - listitem [ref=e563]:
+                - link "Privacy Policy" [ref=e564] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/privacy-policy/
+              - listitem [ref=e565]:
+                - link "Your CA Privacy Rights" [ref=e566] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/ca-privacy-notice/
+              - listitem [ref=e567]:
+                - link "Terms of Use" [ref=e568] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/terms-of-use/
+              - listitem [ref=e569]:
+                - link "Accessibility Statement" [ref=e570] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/our-commitment-to-accessibility/
+              - listitem [ref=e571]:
+                - link "About Ads" [ref=e572] [cursor=pointer]:
+                  - /url: https://www.trustedmediabrands.com/privacy-policy/#advertising
+              - listitem [ref=e573]:
+                - link "Affiliate Program" [ref=e574] [cursor=pointer]:
+                  - /url: https://www.tasteofhome.com/taste-of-home-affiliate-program/
+              - listitem [ref=e575] [cursor=pointer]:
+                - generic [ref=e576]: Cookie Settings
+              - listitem [ref=e577]:
+                - link "License our Content" [ref=e578] [cursor=pointer]:
+                  - /url: https://info.wrightsmedia.com/tatse-of-home-licensing?hs_preview=ArxnVAZx-114681971101
+          - generic [ref=e579]: © 2026 RDA Enthusiast Brands, LLC
+      - generic [ref=e580]:
+        - generic [ref=e581]:
+          - heading "Sign-up for recipes to your inbox" [level=3] [ref=e582]
+          - generic [ref=e583]:
+            - textbox "Add email address" [ref=e584]:
+              - /placeholder: Email Address
+            - button "Sign Up" [ref=e585] [cursor=pointer]
+        - generic [ref=e586]:
+          - generic [ref=e587]: "Taste of Home is America's #1 cooking magazine."
+          - link "Subscribe to Taste of home" [ref=e589] [cursor=pointer]:
+            - /url: https://order.tasteofhome.com/servlet/OrdersGateway?cds_mag_code=TOH&cds_page_id=275350&int_campaign=toh_20221014_footer&cds_response_key=IB7BDU101&int_source=direct&int_medium=toh.com&int_placement=footer&int_keycode=IB7BDU101
+            - img "Subscribe to Taste of home" [ref=e590]

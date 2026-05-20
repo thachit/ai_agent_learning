@@ -1,0 +1,7 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]
+  - main [ref=e57]:
+    - generic [ref=e59]
+  - contentinfo [ref=e522]:
+    - navigation [ref=e523]

@@ -1,0 +1,323 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Google News" [ref=e7] [cursor=pointer]:
+        - /url: ./?hl=en-US&gl=US&ceid=US%3Aen
+        - generic [ref=e9]: News
+      - generic [ref=e10]:
+        - search [ref=e12]:
+          - combobox "Search for topics, locations & sources" [ref=e19]
+          - button "Advanced search" [ref=e20] [cursor=pointer]:
+            - generic [ref=e21]:
+              - generic "Advanced search" [ref=e22]:
+                - img [ref=e23]
+              - tooltip [ref=e25]: Advanced search
+          - button "Search" [ref=e26] [cursor=pointer]:
+            - img [ref=e27]
+        - generic [ref=e30]:
+          - generic [ref=e35]:
+            - button "Help" [ref=e36] [cursor=pointer]:
+              - img [ref=e38]
+            - tooltip [ref=e40]: Help
+          - generic [ref=e45]:
+            - button "Settings" [ref=e46] [cursor=pointer]:
+              - img [ref=e48]
+            - tooltip [ref=e51]: Settings
+      - generic [ref=e53]:
+        - button "Google apps" [ref=e57] [cursor=pointer]:
+          - img [ref=e58]
+        - link "Sign in" [ref=e61] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&followup=https://news.google.com/home?hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&hl=en-US&ec=GAZAqgM
+    - navigation [ref=e64]:
+      - tablist [ref=e65]:
+        - tab "Home" [selected] [ref=e66] [cursor=pointer]:
+          - tab "Home" [selected] [ref=e67]
+        - tab "For you" [ref=e68] [cursor=pointer]:
+          - tab "For you" [ref=e69]
+        - tab "Following" [ref=e70] [cursor=pointer]:
+          - tab "Following" [ref=e71]
+        - tab "U.S." [ref=e74] [cursor=pointer]:
+          - tab "U.S." [ref=e75]
+        - tab "World" [ref=e76] [cursor=pointer]:
+          - tab "World" [ref=e77]
+        - tab "Local" [ref=e78] [cursor=pointer]:
+          - tab "Local" [ref=e79]
+        - tab "Business" [ref=e80] [cursor=pointer]:
+          - tab "Business" [ref=e81]
+        - tab "Technology" [ref=e82] [cursor=pointer]:
+          - tab "Technology" [ref=e83]
+        - tab "Entertainment" [ref=e84] [cursor=pointer]:
+          - tab "Entertainment" [ref=e85]
+        - tab "Sports" [ref=e86] [cursor=pointer]:
+          - tab "Sports" [ref=e87]
+        - tab "Science" [ref=e88] [cursor=pointer]:
+          - tab "Science" [ref=e89]
+        - tab "Health" [ref=e90] [cursor=pointer]:
+          - tab "Health" [ref=e91]
+  - main [ref=e96]:
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - heading "Your briefing" [level=1] [ref=e102]
+          - paragraph [ref=e103]: Thursday, May 14
+        - generic [ref=e106]:
+          - generic [ref=e107]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: Today
+              - img [ref=e110]
+              - generic [ref=e111]:
+                - generic [ref=e112]: 36°
+                - generic [ref=e113]: 27°
+            - generic [ref=e114]:
+              - generic [ref=e115]: Fri
+              - img [ref=e116]
+              - generic [ref=e117]:
+                - generic [ref=e118]: 36°
+                - generic [ref=e119]: 27°
+            - generic [ref=e120]:
+              - generic [ref=e121]: Sat
+              - img [ref=e122]
+              - generic [ref=e123]:
+                - generic [ref=e124]: 34°
+                - generic [ref=e125]: 26°
+            - generic [ref=e126]:
+              - generic [ref=e127]: Sun
+              - img [ref=e128]
+              - generic [ref=e129]:
+                - generic [ref=e130]: 34°
+                - generic [ref=e131]: 26°
+          - generic [ref=e132]:
+            - button "Expand to view forecast" [ref=e133] [cursor=pointer]:
+              - img [ref=e134]
+            - generic "Ho Chi Minh City, 28°C, thunderstorms" [ref=e136]:
+              - img "thunderstorms" [ref=e137]:
+                - img [ref=e139]
+              - generic [ref=e144]:
+                - generic [ref=e145]:
+                  - generic [ref=e146]: Ho Chi Minh City
+                  - button "Use precise location" [ref=e147] [cursor=pointer]:
+                    - img [ref=e148]
+                - generic [ref=e150]: 28°C
+                - link "Google Weather" [ref=e151] [cursor=pointer]:
+                  - /url: https://support.google.com/websearch/answer/13687874
+      - generic [ref=e153]:
+        - heading "Top stories" [level=3] [ref=e156]:
+          - link "Top stories" [ref=e157] [cursor=pointer]:
+            - /url: ./topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRFZxYUdjU0FtVnVHZ0pWVXlnQVAB?hl=en-US&gl=US&ceid=US%3Aen
+            - text: Top stories
+            - img [ref=e158]
+        - generic [ref=e163]:
+          - link "Kouri Richins' sentencing hearing" [ref=e165] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lhdmRLUEVSRmF5YnE1YVBmY1BTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - text: Kouri Richins' sentencing hearing chevron_right
+          - generic [ref=e166]:
+            - generic [ref=e167]:
+              - link [ref=e169] [cursor=pointer]:
+                - /url: ./read/CBMiekFVX3lxTE9QUWk1TmhURHZUdGtDS080a3BVcU9valp5YTRqdlBUNG5FM3RPckJPOGxXS2R3MC1GRk12NlhxWmhoQTVUREp3OVRnVUZNYTdYVF9LcU1GOXljUlJzY1RlNmVDQ29BSlMtd01zXzlHUXNWSndKWlFhTFhR?hl=en-US&gl=US&ceid=US%3Aen
+              - figure [ref=e170]
+              - generic [ref=e171]:
+                - generic [ref=e174]: The Salt Lake Tribune
+                - generic [ref=e178]:
+                  - generic:
+                    - button "More - Judge sentences Kouri Richins to life in prison for husband’s murder" [ref=e179] [cursor=pointer]:
+                      - img [ref=e181]
+                    - tooltip [ref=e183]: More
+              - link "Judge sentences Kouri Richins to life in prison for husband’s murder - The Salt Lake Tribune - 1 hour ago - By Jordan Miller & Jessica Schreifels" [ref=e184] [cursor=pointer]:
+                - /url: ./read/CBMiekFVX3lxTE9QUWk1TmhURHZUdGtDS080a3BVcU9valp5YTRqdlBUNG5FM3RPckJPOGxXS2R3MC1GRk12NlhxWmhoQTVUREp3OVRnVUZNYTdYVF9LcU1GOXljUlJzY1RlNmVDQ29BSlMtd01zXzlHUXNWSndKWlFhTFhR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Judge sentences Kouri Richins to life in prison for husband’s murder
+              - generic [ref=e185]:
+                - time [ref=e186]: 1 hour ago
+                - separator [ref=e187]
+                - generic [ref=e188]: By Jordan Miller & Jessica Schreifels
+            - generic [ref=e189]:
+              - generic [ref=e190]:
+                - link [ref=e192] [cursor=pointer]:
+                  - /url: ./read/CBMidkFVX3lxTFBLa1pGdVBDZG1leVgxMGRwQzVpaWp0UDBJM2FoeElKTjVDSzZrRks3b1BHZ0dvM3IxajBYQ2VWUDU3a3BlQVE4RG1nSldKU3UxeXMzdkJXSW9sbFFMQTFDTGlsd0tCVE5jY2t6TTlJbGNBMk00UkE?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e193]:
+                  - generic [ref=e196]: The New York Times
+                  - generic [ref=e200]:
+                    - generic:
+                      - button "More - Utah Children’s Book Author Who Poisoned Husband Will Spend Life in Prison" [ref=e201] [cursor=pointer]:
+                        - img [ref=e203]
+                      - tooltip [ref=e205]: More
+                - link "Utah Children’s Book Author Who Poisoned Husband Will Spend Life in Prison - The New York Times - 1 hour ago - By Remy Tumin" [ref=e206] [cursor=pointer]:
+                  - /url: ./read/CBMidkFVX3lxTFBLa1pGdVBDZG1leVgxMGRwQzVpaWp0UDBJM2FoeElKTjVDSzZrRks3b1BHZ0dvM3IxajBYQ2VWUDU3a3BlQVE4RG1nSldKU3UxeXMzdkJXSW9sbFFMQTFDTGlsd0tCVE5jY2t6TTlJbGNBMk00UkE?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Utah Children’s Book Author Who Poisoned Husband Will Spend Life in Prison
+                - generic [ref=e207]:
+                  - time [ref=e208]: 1 hour ago
+                  - separator [ref=e209]
+                  - generic [ref=e210]: By Remy Tumin
+              - generic [ref=e211]:
+                - link [ref=e213] [cursor=pointer]:
+                  - /url: ./read/CBMi3gFBVV95cUxOWVhId1NveUVwZDB5YUV0RmtKVC1SOU5ra2JOcGpBdmlTYVFlN2lSSmVScmV6ZGxfSWMwdUNEbTJuR3owSFVhOERGYnppOGtlM0d3TzFPUERsR1BwY2gtc19kVWNwY1FudTBhVlY5X1U2YTN1ZkJ6RUdFNEpZUlljLVA4anNDVWp2ZWxHSGdGT1FUdUhyRng2R1dWa1dOUnBFTXdEbWdGa1hYTTBzYTZfRWoyMmdaSTBGenlGaFJsU3JjRWI1UmhMNDZoZ0dQMDh4RWRReWd1Tm0yQzZYSkE?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e214]:
+                  - generic [ref=e217]: Los Angeles Times
+                  - generic [ref=e221]:
+                    - generic:
+                      - button "More - Kouri Richins, who wrote a children’s book on grief after her husband’s death, gets life sentence" [ref=e222] [cursor=pointer]:
+                        - img [ref=e224]
+                      - tooltip [ref=e226]: More
+                - link "Kouri Richins, who wrote a children’s book on grief after her husband’s death, gets life sentence - Los Angeles Times - 8 minutes ago - By Hannah Schoenbaum" [ref=e227] [cursor=pointer]:
+                  - /url: ./read/CBMi3gFBVV95cUxOWVhId1NveUVwZDB5YUV0RmtKVC1SOU5ra2JOcGpBdmlTYVFlN2lSSmVScmV6ZGxfSWMwdUNEbTJuR3owSFVhOERGYnppOGtlM0d3TzFPUERsR1BwY2gtc19kVWNwY1FudTBhVlY5X1U2YTN1ZkJ6RUdFNEpZUlljLVA4anNDVWp2ZWxHSGdGT1FUdUhyRng2R1dWa1dOUnBFTXdEbWdGa1hYTTBzYTZfRWoyMmdaSTBGenlGaFJsU3JjRWI1UmhMNDZoZ0dQMDh4RWRReWd1Tm0yQzZYSkE?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Kouri Richins, who wrote a children’s book on grief after her husband’s death, gets life sentence
+                - generic [ref=e228]:
+                  - time [ref=e229]: 8 minutes ago
+                  - separator [ref=e230]
+                  - generic [ref=e231]: By Hannah Schoenbaum
+              - generic [ref=e232]:
+                - link [ref=e234] [cursor=pointer]:
+                  - /url: ./read/CBMirwFBVV95cUxPaFpOcVNOOUI5Qm16TmV3X0VzOVd3SHU3em12V2YtQVhoU0laRWN0QWw2aXBBSWY0MVJJV3YtNkRWb3JZVmxmaXlXUXNiM0NRUEEzLXg4SGtlV0dWZnhKN0NkT20tQVVVNU9LRnBOM21HVkRWOUE2cy1wbVBLdzBsYlZLTHRIVnNROEVMZTRDTUFsNmViS2VEWDZjeW9lUXRYemZCVXBtWEg1emlacEk0?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e235]:
+                  - generic [ref=e238]: NBC News
+                  - generic [ref=e242]:
+                    - generic:
+                      - button "More - Utah grief author sentenced to life in prison in husband’s poisoning death" [ref=e243] [cursor=pointer]:
+                        - img [ref=e245]
+                      - tooltip [ref=e247]: More
+                - link "Utah grief author sentenced to life in prison in husband’s poisoning death - NBC News - 51 minutes ago - By minyvonne burke" [ref=e248] [cursor=pointer]:
+                  - /url: ./read/CBMirwFBVV95cUxPaFpOcVNOOUI5Qm16TmV3X0VzOVd3SHU3em12V2YtQVhoU0laRWN0QWw2aXBBSWY0MVJJV3YtNkRWb3JZVmxmaXlXUXNiM0NRUEEzLXg4SGtlV0dWZnhKN0NkT20tQVVVNU9LRnBOM21HVkRWOUE2cy1wbVBLdzBsYlZLTHRIVnNROEVMZTRDTUFsNmViS2VEWDZjeW9lUXRYemZCVXBtWEg1emlacEk0?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Utah grief author sentenced to life in prison in husband’s poisoning death
+                - generic [ref=e249]:
+                  - time [ref=e250]: 51 minutes ago
+                  - separator [ref=e251]
+                  - generic [ref=e252]: By minyvonne burke
+          - link "See more headlines & perspectives - Kouri Richins' sentencing hearing" [ref=e255] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lhdmRLUEVSRmF5YnE1YVBmY1BTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - img [ref=e256]
+            - generic [ref=e258]: See more headlines & perspectives
+        - generic [ref=e262]:
+          - link "Donald Trump arrives in Beijing for summit with Xi Jinping" [ref=e264] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lLLWFpRUVSRVlfUDg3cWpVSjRpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - text: Donald Trump arrives in Beijing for summit with Xi Jinping chevron_right
+          - generic [ref=e265]:
+            - generic [ref=e266]:
+              - link [ref=e268] [cursor=pointer]:
+                - /url: ./read/CBMimgFBVV95cUxQNFZ6WmIxTlZVRmhiQW1MUmFZTkJCXzU4ZlJCcGc5eURLRXhlTHBPWmFDcEZYd3hsN3ZSZWhwMWw4dXotclVKOW9aM2dIVmhRVnBtUlA0eFFaN053cHFYYVRpVE5xV29jWkN6V1pLOGMwck5rdENrUTFLM0pFOGpMUzcwMDhwelFzV0dTZTJsNXJNcG5HWHEyVnJR?hl=en-US&gl=US&ceid=US%3Aen
+              - figure [ref=e269]
+              - generic [ref=e270]:
+                - generic [ref=e273]: The Guardian
+                - generic [ref=e277]:
+                  - generic:
+                    - 'button "More - Trump and Xi tête-à-tête: five key issues on the table in China" [ref=e278] [cursor=pointer]':
+                      - img [ref=e280]
+                    - tooltip [ref=e282]: More
+              - 'link "Trump and Xi tête-à-tête: five key issues on the table in China - The Guardian - 2 hours ago - By Mark Saunokonoko" [ref=e283] [cursor=pointer]':
+                - /url: ./read/CBMimgFBVV95cUxQNFZ6WmIxTlZVRmhiQW1MUmFZTkJCXzU4ZlJCcGc5eURLRXhlTHBPWmFDcEZYd3hsN3ZSZWhwMWw4dXotclVKOW9aM2dIVmhRVnBtUlA0eFFaN053cHFYYVRpVE5xV29jWkN6V1pLOGMwck5rdENrUTFLM0pFOGpMUzcwMDhwelFzV0dTZTJsNXJNcG5HWHEyVnJR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Trump and Xi tête-à-tête: five key issues on the table in China"
+              - generic [ref=e284]:
+                - time [ref=e285]: 2 hours ago
+                - separator [ref=e286]
+                - generic [ref=e287]: By Mark Saunokonoko
+            - generic [ref=e288]:
+              - generic [ref=e289]:
+                - link [ref=e291] [cursor=pointer]:
+                  - /url: ./read/CBMie0FVX3lxTFA0LXNSdGhVUUlfVzRRZkwySUdwV3E3Z19zR0Q0UkVESlRJYjd3QXFhdWNRdUhCbDZKU0tEU3RDYjI0b2ZBTl9sSDV1bkJtMk9yMjlHX0NQdG9ack8zODQ2M0hqV2lRUzE4N1NaSVVPaFAwUlJoMTNEam9RUQ?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e292]:
+                  - generic [ref=e295]: CNN
+                  - generic [ref=e299]:
+                    - generic:
+                      - button "More - Trump to meet with China’s Xi for high-stakes summit in Beijing" [ref=e300] [cursor=pointer]:
+                        - img [ref=e302]
+                      - tooltip [ref=e304]: More
+                - link "Trump to meet with China’s Xi for high-stakes summit in Beijing - CNN - 1 hour ago - By Betsy Klein" [ref=e305] [cursor=pointer]:
+                  - /url: ./read/CBMie0FVX3lxTFA0LXNSdGhVUUlfVzRRZkwySUdwV3E3Z19zR0Q0UkVESlRJYjd3QXFhdWNRdUhCbDZKU0tEU3RDYjI0b2ZBTl9sSDV1bkJtMk9yMjlHX0NQdG9ack8zODQ2M0hqV2lRUzE4N1NaSVVPaFAwUlJoMTNEam9RUQ?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Trump to meet with China’s Xi for high-stakes summit in Beijing
+                - generic [ref=e306]:
+                  - time [ref=e307]: 1 hour ago
+                  - separator [ref=e308]
+                  - generic [ref=e309]: By Betsy Klein
+              - generic [ref=e310]:
+                - link [ref=e312] [cursor=pointer]:
+                  - /url: ./read/CBMiggFBVV95cUxQZXFUNWhnR0ZZaHRXVUM3UGhLdFMzTDZBRERHbEd6c1ppQmlJZWxINmtYV3BfWlI0MWp6U2VxUUhNVDFaaVZCM243TjBzeTd2cnlKUGs5U3hCcWZzM0pMOUhLa1V4WEZubm1PUUF2UGVBa3hjbjJVUnd4cldhdmRTR1dR?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e313]:
+                  - generic [ref=e316]: The New York Times
+                  - generic [ref=e320]:
+                    - generic:
+                      - button "More - Trump in Beijing" [ref=e321] [cursor=pointer]:
+                        - img [ref=e323]
+                      - tooltip [ref=e325]: More
+                - link "Trump in Beijing - The New York Times - 53 minutes ago - By Katrin Bennhold" [ref=e326] [cursor=pointer]:
+                  - /url: ./read/CBMiggFBVV95cUxQZXFUNWhnR0ZZaHRXVUM3UGhLdFMzTDZBRERHbEd6c1ppQmlJZWxINmtYV3BfWlI0MWp6U2VxUUhNVDFaaVZCM243TjBzeTd2cnlKUGs5U3hCcWZzM0pMOUhLa1V4WEZubm1PUUF2UGVBa3hjbjJVUnd4cldhdmRTR1dR?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Trump in Beijing
+                - generic [ref=e327]:
+                  - time [ref=e328]: 53 minutes ago
+                  - separator [ref=e329]
+                  - generic [ref=e330]: By Katrin Bennhold
+              - generic [ref=e331]:
+                - link [ref=e333] [cursor=pointer]:
+                  - /url: ./read/CBMiekFVX3lxTFBmZndSckw4MWZhd25HUXhmRWVDTFVIaGlKUjFjX0U2ZnU4cmZ5NlZibjFVV24zajlVa196ZGRfN25NMHptZUpQaUJqMWNwSXlwajJxWHg2b3FncURoS00yTHZOVjBKM054SUtnWk9GUFYtS2poeDhtOUpn0gF_QVVfeXFMTXd0Z0VnMUl1cHpHaDYybTd6djE2dXlnQUllTG1udmYyWWNUVnpzWEJLYlBTaVNJM2x3N21Wc1UxLXdLN1hCZXY3MG0xN0VINHNmNXVwRkNHTVY1MW9iZkV3ajBjWll0NENpYVIyUEtSVk5tX3ZyMUdrM0tuWGZCNA?hl=en-US&gl=US&ceid=US%3Aen
+                - generic [ref=e334]:
+                  - generic [ref=e337]: CBS News
+                  - generic [ref=e341]:
+                    - generic:
+                      - button "More - Trump arrives in Beijing to meet with China's President Xi Jinping" [ref=e342] [cursor=pointer]:
+                        - img [ref=e344]
+                      - tooltip [ref=e346]: More
+                - link "Trump arrives in Beijing to meet with China's President Xi Jinping - CBS News - 10 hours ago" [ref=e347] [cursor=pointer]:
+                  - /url: ./read/CBMiekFVX3lxTFBmZndSckw4MWZhd25HUXhmRWVDTFVIaGlKUjFjX0U2ZnU4cmZ5NlZibjFVV24zajlVa196ZGRfN25NMHptZUpQaUJqMWNwSXlwajJxWHg2b3FncURoS00yTHZOVjBKM054SUtnWk9GUFYtS2poeDhtOUpn0gF_QVVfeXFMTXd0Z0VnMUl1cHpHaDYybTd6djE2dXlnQUllTG1udmYyWWNUVnpzWEJLYlBTaVNJM2x3N21Wc1UxLXdLN1hCZXY3MG0xN0VINHNmNXVwRkNHTVY1MW9iZkV3ajBjWll0NENpYVIyUEtSVk5tX3ZyMUdrM0tuWGZCNA?hl=en-US&gl=US&ceid=US%3Aen
+                  - text: Trump arrives in Beijing to meet with China's President Xi Jinping
+                - time [ref=e349]: 10 hours ago
+          - link "See more headlines & perspectives - Donald Trump arrives in Beijing for summit with Xi Jinping" [ref=e352] [cursor=pointer]:
+            - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2lLLWFpRUVSRVlfUDg3cWpVSjRpZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+            - img [ref=e353]
+            - generic [ref=e355]: See more headlines & perspectives
+        - generic [ref=e359]:
+          - generic [ref=e360]:
+            - link [ref=e362] [cursor=pointer]:
+              - /url: ./read/CBMihwFBVV95cUxOeTFpSFlRNUhnZjFaMHU3cXdFbW5idUNqd2haM0lhQm9LSTJsUTBWdW5uLTZlMVNzN2QyX0RyallRSE0xWEVNSnBWM1VQQXJ2YzlsQWlQQTV2RXB4cHFmRm90dVVQTmR6YzNCNngtTC01RlM3SG5Zb2xQR1g4ZDVRTFF0Z1RmM1E?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e364]:
+              - generic [ref=e365]:
+                - generic [ref=e368]: The New York Times
+                - generic [ref=e372]:
+                  - generic:
+                    - button "More - Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court" [ref=e373] [cursor=pointer]:
+                      - img [ref=e375]
+                    - tooltip [ref=e377]: More
+              - link "Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court - The New York Times - 3 hours ago - By Nicholas Bogel-Burroughs" [ref=e378] [cursor=pointer]:
+                - /url: ./read/CBMihwFBVV95cUxOeTFpSFlRNUhnZjFaMHU3cXdFbW5idUNqd2haM0lhQm9LSTJsUTBWdW5uLTZlMVNzN2QyX0RyallRSE0xWEVNSnBWM1VQQXJ2YzlsQWlQQTV2RXB4cHFmRm90dVVQTmR6YzNCNngtTC01RlM3SG5Zb2xQR1g4ZDVRTFF0Z1RmM1E?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court
+            - figure [ref=e379]
+          - generic [ref=e380]:
+            - time [ref=e381]: 3 hours ago
+            - separator [ref=e382]
+            - generic [ref=e383]: By Nicholas Bogel-Burroughs
+            - link "See more headlines & perspectives - Alex Murdaugh Murder Convictions Overturned by South Carolina’s Top Court" [ref=e384] [cursor=pointer]:
+              - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2pNeXVPRUVSR1hmS1pucU44QTZTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+              - img [ref=e385]
+              - generic [ref=e387]: See more
+        - generic [ref=e391]:
+          - generic [ref=e392]:
+            - link [ref=e394] [cursor=pointer]:
+              - /url: ./read/CBMizgFBVV95cUxPeGVGc2hBTS0tUzRFYU5XU0FxR19wZElaN095ZjNGRFlQVExYcGplM2pXUnBveFk0NmF4ZWxKNDZ1RjR3RU9DRi1BUTZYNUp4MXlsWGlodEd3WW8wc29HUG1lZXZZbGh5WGxNSmVXLUdaVEk1VlV2N0dOSG9wT3VROHhpZXVfY2RvVU5xOVpuSF9FWE91dWY1d2sxRlFOR2lLLUN6T1dfblN6bndVZldGQ2JaTUVDQmJBalRJRjRJOHlBRGtPZEk4RTRzMDl2Zw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e396]:
+              - generic [ref=e397]:
+                - generic [ref=e400]: Reuters
+                - generic [ref=e404]:
+                  - generic:
+                    - button "More - Gunshots fired in standoff at Philippine Senate over ICC suspect" [ref=e405] [cursor=pointer]:
+                      - img [ref=e407]
+                    - tooltip [ref=e409]: More
+              - link "Gunshots fired in standoff at Philippine Senate over ICC suspect - Reuters - 4 hours ago - By Eloisa Lopez & Nestor A. Corrales" [ref=e410] [cursor=pointer]:
+                - /url: ./read/CBMizgFBVV95cUxPeGVGc2hBTS0tUzRFYU5XU0FxR19wZElaN095ZjNGRFlQVExYcGplM2pXUnBveFk0NmF4ZWxKNDZ1RjR3RU9DRi1BUTZYNUp4MXlsWGlodEd3WW8wc29HUG1lZXZZbGh5WGxNSmVXLUdaVEk1VlV2N0dOSG9wT3VROHhpZXVfY2RvVU5xOVpuSF9FWE91dWY1d2sxRlFOR2lLLUN6T1dfblN6bndVZldGQ2JaTUVDQmJBalRJRjRJOHlBRGtPZEk4RTRzMDl2Zw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Gunshots fired in standoff at Philippine Senate over ICC suspect
+            - figure [ref=e411]
+          - generic [ref=e412]:
+            - time [ref=e413]: 4 hours ago
+            - separator [ref=e414]
+            - generic [ref=e415]: By Eloisa Lopez & Nestor A. Corrales
+            - link "See more headlines & perspectives - Gunshots fired in standoff at Philippine Senate over ICC suspect" [ref=e416] [cursor=pointer]:
+              - /url: ./stories/CAAqNggKIjBDQklTSGpvSmMzUnZjbmt0TXpZd1NoRUtEd2kzcXBtTkVSR1FLZmlsekwzZFBTZ0FQAQ?hl=en-US&gl=US&ceid=US%3Aen
+              - img [ref=e417]
+              - generic [ref=e419]: See more
+      - generic [ref=e422]:
+        - generic [ref=e423]:
+          - heading "Local news" [level=3] [ref=e425]:
+            - link "Local news" [ref=e426] [cursor=pointer]:
+              - /url: ./topics/CAAqHAgKIhZDQklTQ2pvSWJHOWpZV3hmZGpJb0FBUAE?hl=en-US&gl=US&ceid=US%3Aen
+              - text: Local news
+              - img [ref=e427]
+          - generic [ref=e431]:
+            - button "Manage local news" [ref=e432] [cursor=pointer]:
+              - img [ref=e433]
+            - tooltip [ref=e436]: Manage local news
+        - tablist [ref=e438]

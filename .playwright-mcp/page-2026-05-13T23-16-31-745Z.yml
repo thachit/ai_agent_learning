@@ -1,0 +1,772 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Hugging Face's logo Hugging Face" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Hugging Face's logo" [ref=e8]
+          - generic [ref=e9]: Hugging Face
+        - generic [ref=e10]:
+          - textbox "Search models, datasets, users..." [ref=e11]
+          - img [ref=e12]
+      - navigation "Main" [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Models" [ref=e17] [cursor=pointer]:
+              - /url: /models
+              - img [ref=e18]
+              - text: Models
+          - listitem [ref=e22]:
+            - link "Datasets" [ref=e23] [cursor=pointer]:
+              - /url: /datasets
+              - img [ref=e24]
+              - text: Datasets
+          - listitem [ref=e29]:
+            - link "Spaces" [ref=e30] [cursor=pointer]:
+              - /url: /spaces
+              - img [ref=e31]
+              - text: Spaces
+          - listitem [ref=e35]:
+            - link "Docs" [ref=e36] [cursor=pointer]:
+              - /url: /docs
+              - img [ref=e37]
+              - text: Docs
+          - listitem [ref=e41]:
+            - link "Pricing" [ref=e42] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e43]:
+            - button [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+          - listitem [ref=e51]:
+            - separator [ref=e52]
+          - listitem [ref=e53]:
+            - link "Log In" [ref=e54] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e55]:
+            - link "Sign Up" [ref=e56] [cursor=pointer]:
+              - /url: /join
+  - main [ref=e57]:
+    - generic [ref=e59]:
+      - generic [ref=e61]:
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - button "Main" [ref=e64] [cursor=pointer]
+          - listitem [ref=e65]:
+            - button "Tasks" [ref=e66] [cursor=pointer]
+          - listitem [ref=e67]:
+            - button "Libraries" [ref=e68] [cursor=pointer]
+          - listitem [ref=e69]:
+            - button "Languages" [ref=e70] [cursor=pointer]
+          - listitem [ref=e71]:
+            - button "Licenses" [ref=e72] [cursor=pointer]
+          - listitem [ref=e73]:
+            - button "Other" [ref=e74] [cursor=pointer]
+        - generic [ref=e75]:
+          - generic [ref=e77]: Tasks
+          - generic [ref=e78]:
+            - link "Text Generation" [ref=e79] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-generation
+              - generic [ref=e80]:
+                - img [ref=e82]
+                - generic [ref=e86]: Text Generation
+            - link "Any-to-Any" [ref=e87] [cursor=pointer]:
+              - /url: /models?pipeline_tag=any-to-any
+              - generic [ref=e88]:
+                - img [ref=e90]
+                - generic [ref=e92]: Any-to-Any
+            - link "Image-Text-to-Text" [ref=e93] [cursor=pointer]:
+              - /url: /models?pipeline_tag=image-text-to-text
+              - generic [ref=e94]:
+                - img [ref=e96]
+                - generic [ref=e100]: Image-Text-to-Text
+            - link "Image-to-Text" [ref=e101] [cursor=pointer]:
+              - /url: /models?pipeline_tag=image-to-text
+              - generic [ref=e102]:
+                - img [ref=e104]
+                - generic [ref=e108]: Image-to-Text
+            - link "Image-to-Image" [ref=e109] [cursor=pointer]:
+              - /url: /models?pipeline_tag=image-to-image
+              - generic [ref=e110]:
+                - img [ref=e112]
+                - generic [ref=e115]: Image-to-Image
+            - link "Text-to-Image" [ref=e116] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-to-image
+              - generic [ref=e117]:
+                - img [ref=e119]
+                - generic [ref=e123]: Text-to-Image
+            - link "Text-to-Video" [ref=e124] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-to-video
+              - generic [ref=e125]:
+                - img [ref=e127]
+                - generic [ref=e129]: Text-to-Video
+            - link "Text-to-Speech" [ref=e130] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-to-speech
+              - generic [ref=e131]:
+                - img [ref=e133]
+                - generic [ref=e135]: Text-to-Speech
+            - button "+ 44" [ref=e136] [cursor=pointer]
+        - generic [ref=e137]:
+          - generic [ref=e139]: Parameters
+          - generic [ref=e140]:
+            - slider "< 1B 6B 12B 32B 128B > 500B < 1B > 500B" [ref=e141]: "0"
+            - slider [ref=e142]: "10"
+            - generic [ref=e143] [cursor=pointer]:
+              - generic [ref=e145]:
+                - button "< 1B" [ref=e146]
+                - button "6B" [ref=e148]
+                - button "12B" [ref=e151]
+                - button "32B" [ref=e154]
+                - button "128B" [ref=e157]
+                - button "> 500B" [ref=e160]
+              - button "< 1B" [ref=e163]:
+                - generic [ref=e165]: < 1B
+              - button "> 500B" [ref=e166]:
+                - generic [ref=e168]: "> 500B"
+        - generic [ref=e169]:
+          - generic [ref=e171]: Libraries
+          - generic [ref=e172]:
+            - link "PyTorch" [ref=e173] [cursor=pointer]:
+              - /url: /models?library=pytorch
+              - generic [ref=e174]:
+                - img [ref=e175]
+                - generic [ref=e178]: PyTorch
+            - link "TensorFlow" [ref=e179] [cursor=pointer]:
+              - /url: /models?library=tf
+              - generic [ref=e180]:
+                - img [ref=e181]
+                - generic [ref=e186]: TensorFlow
+            - link "JAX" [ref=e187] [cursor=pointer]:
+              - /url: /models?library=jax
+              - generic [ref=e188]:
+                - img [ref=e189]
+                - generic [ref=e228]: JAX
+            - link "Transformers" [ref=e229] [cursor=pointer]:
+              - /url: /models?library=transformers
+              - generic [ref=e230]:
+                - img [ref=e231]
+                - generic [ref=e242]: Transformers
+            - link "Diffusers" [ref=e243] [cursor=pointer]:
+              - /url: /models?library=diffusers
+              - generic [ref=e244]:
+                - img [ref=e245]
+                - generic [ref=e256]: Diffusers
+            - link "GGUF" [ref=e257] [cursor=pointer]:
+              - /url: /models?library=gguf
+              - generic [ref=e258]:
+                - img [ref=e259]
+                - generic [ref=e261]: GGUF
+            - link "MLX" [ref=e262] [cursor=pointer]:
+              - /url: /models?library=mlx
+              - generic [ref=e263]:
+                - img [ref=e264]
+                - generic [ref=e269]: MLX
+            - link "Transformers.js" [ref=e270] [cursor=pointer]:
+              - /url: /models?library=transformers.js
+              - generic [ref=e271]:
+                - img [ref=e272]
+                - generic [ref=e275]: Transformers.js
+            - link "Safetensors" [ref=e276] [cursor=pointer]:
+              - /url: /models?library=safetensors
+              - generic [ref=e277]:
+                - img [ref=e278]
+                - generic [ref=e280]: Safetensors
+            - link "sentence-transformers" [ref=e281] [cursor=pointer]:
+              - /url: /models?library=sentence-transformers
+              - generic [ref=e282]:
+                - img [ref=e283]
+                - generic [ref=e294]: sentence-transformers
+            - link "ONNX" [ref=e295] [cursor=pointer]:
+              - /url: /models?library=onnx
+              - generic [ref=e296]:
+                - img [ref=e297]
+                - generic [ref=e307]: ONNX
+            - button "+ 42" [ref=e308] [cursor=pointer]
+        - generic [ref=e309]:
+          - generic [ref=e311]: Apps
+          - generic [ref=e312]:
+            - link "vLLM" [ref=e313] [cursor=pointer]:
+              - /url: /models?other=vllm
+              - generic [ref=e314]:
+                - img [ref=e315]
+                - generic [ref=e320]: vLLM
+            - link "llama.cpp" [ref=e321] [cursor=pointer]:
+              - /url: /models?other=llama.cpp
+              - generic [ref=e322]:
+                - img [ref=e323]
+                - generic [ref=e325]: llama.cpp
+            - link "MLX LM" [ref=e326] [cursor=pointer]:
+              - /url: /models?other=mlx-lm
+              - generic [ref=e327]:
+                - img [ref=e328]
+                - generic [ref=e331]: MLX LM
+            - link "LM Studio" [ref=e332] [cursor=pointer]:
+              - /url: /models?other=lmstudio
+              - generic [ref=e333]:
+                - img [ref=e334]
+                - generic [ref=e340]: LM Studio
+            - link "Ollama" [ref=e341] [cursor=pointer]:
+              - /url: /models?other=ollama
+              - generic [ref=e342]:
+                - img [ref=e343]
+                - generic [ref=e349]: Ollama
+            - link "Jan" [ref=e350] [cursor=pointer]:
+              - /url: /models?other=jan
+              - generic [ref=e351]:
+                - img [ref=e352]
+                - generic [ref=e357]: Jan
+            - link "Draw Things" [ref=e358] [cursor=pointer]:
+              - /url: /models?other=drawthings
+              - generic [ref=e359]:
+                - img [ref=e360]
+                - generic [ref=e362]: Draw Things
+            - button "+ 8" [ref=e363] [cursor=pointer]
+        - generic [ref=e364]:
+          - generic [ref=e366]: Inference Providers
+          - generic [ref=e367]:
+            - link "Groq" [ref=e368] [cursor=pointer]:
+              - /url: /models?inference_provider=groq
+              - generic [ref=e369]:
+                - img [ref=e370]
+                - generic [ref=e373]: Groq
+            - link "Novita" [ref=e374] [cursor=pointer]:
+              - /url: /models?inference_provider=novita
+              - generic [ref=e375]:
+                - img [ref=e376]
+                - generic [ref=e379]: Novita
+            - link "Cerebras" [ref=e380] [cursor=pointer]:
+              - /url: /models?inference_provider=cerebras
+              - generic [ref=e381]:
+                - img [ref=e382]
+                - generic [ref=e385]: Cerebras
+            - link "SambaNova" [ref=e386] [cursor=pointer]:
+              - /url: /models?inference_provider=sambanova
+              - generic [ref=e387]:
+                - img [ref=e388]
+                - generic [ref=e392]: SambaNova
+            - link "Nscale" [ref=e393] [cursor=pointer]:
+              - /url: /models?inference_provider=nscale
+              - generic [ref=e394]:
+                - img [ref=e395]
+                - generic [ref=e400]: Nscale
+            - link "fal" [ref=e401] [cursor=pointer]:
+              - /url: /models?inference_provider=fal-ai
+              - generic [ref=e402]:
+                - img [ref=e403]
+                - generic [ref=e405]: fal
+            - link "Hyperbolic" [ref=e406] [cursor=pointer]:
+              - /url: /models?inference_provider=hyperbolic
+              - generic [ref=e407]:
+                - img [ref=e408]
+                - generic [ref=e414]: Hyperbolic
+            - link "Together AI" [ref=e415] [cursor=pointer]:
+              - /url: /models?inference_provider=together
+              - generic [ref=e416]:
+                - img [ref=e417]
+                - generic [ref=e421]: Together AI
+            - button "+ 11" [ref=e422] [cursor=pointer]
+      - generic [ref=e423]:
+        - generic [ref=e424]:
+          - generic [ref=e425]:
+            - heading "Models" [level=1] [ref=e426]
+            - generic [ref=e428]: 2,872,655
+          - generic [ref=e430]:
+            - img [ref=e431]
+            - searchbox "Filter by name" [ref=e435]
+          - button "Inference Available" [ref=e439] [cursor=pointer]:
+            - img [ref=e440]
+            - text: Inference Available
+          - button "Sort:" [ref=e445] [cursor=pointer]:
+            - img [ref=e446]
+            - text: "Sort:"
+        - generic [ref=e450]:
+          - article [ref=e451]:
+            - link "sundaycoil/support-ticket-system Updated less than a minute ago" [ref=e452] [cursor=pointer]:
+              - /url: /sundaycoil/support-ticket-system
+              - generic [ref=e453]:
+                - generic "sundaycoil/support-ticket-system" [ref=e454]:
+                  - heading "sundaycoil/support-ticket-system" [level=4] [ref=e456]
+                - generic [ref=e458]:
+                  - text: Updated
+                  - time [ref=e459]: less than a minute ago
+          - article [ref=e460]:
+            - link "LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-1Epoch Text Generation • 8B • Updated less than a minute ago • 2.32k • 3" [ref=e461] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-1Epoch
+              - generic [ref=e462]:
+                - generic "LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-1Epoch" [ref=e463]:
+                  - heading "LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-1Epoch" [level=4] [ref=e465]
+                - generic [ref=e466]:
+                  - img [ref=e467]
+                  - text: Text Generation
+                  - generic [ref=e471]: •
+                  - 'generic "Number of parameters in the model: 8B" [ref=e472]':
+                    - img [ref=e473]
+                    - text: 8B
+                  - generic [ref=e475]: •
+                  - generic [ref=e476]:
+                    - text: Updated
+                    - time [ref=e477]: less than a minute ago
+                  - generic [ref=e478]: •
+                  - img [ref=e479]
+                  - text: 2.32k
+                  - generic [ref=e481]: •
+                  - img [ref=e482]
+                  - text: "3"
+          - article [ref=e484]:
+            - link "LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-2Epoch Text Generation • 5B • Updated less than a minute ago • 2.28k • 1" [ref=e485] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-2Epoch
+              - generic [ref=e486]:
+                - generic "LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-2Epoch" [ref=e487]:
+                  - heading "LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-2Epoch" [level=4] [ref=e489]
+                - generic [ref=e490]:
+                  - img [ref=e491]
+                  - text: Text Generation
+                  - generic [ref=e495]: •
+                  - 'generic "Number of parameters in the model: 5B" [ref=e496]':
+                    - img [ref=e497]
+                    - text: 5B
+                  - generic [ref=e499]: •
+                  - generic [ref=e500]:
+                    - text: Updated
+                    - time [ref=e501]: less than a minute ago
+                  - generic [ref=e502]: •
+                  - img [ref=e503]
+                  - text: 2.28k
+                  - generic [ref=e505]: •
+                  - img [ref=e506]
+                  - text: "1"
+          - article [ref=e508]:
+            - link "Betswish/seed0_sample5000_mmmlu_CohereLabs-aya-expanse-8b_en-ar_MAPO_5e-06 Updated less than a minute ago" [ref=e509] [cursor=pointer]:
+              - /url: /Betswish/seed0_sample5000_mmmlu_CohereLabs-aya-expanse-8b_en-ar_MAPO_5e-06
+              - generic [ref=e510]:
+                - generic "Betswish/seed0_sample5000_mmmlu_CohereLabs-aya-expanse-8b_en-ar_MAPO_5e-06" [ref=e511]:
+                  - heading "Betswish/seed0_sample5000_mmmlu_CohereLabs-aya-expanse-8b_en-ar_MAPO_5e-06" [level=4] [ref=e513]
+                - generic [ref=e515]:
+                  - text: Updated
+                  - time [ref=e516]: less than a minute ago
+          - article [ref=e517]:
+            - link "RoMALab/pi05_libero_local_only_client_5 Robotics • 4B • Updated less than a minute ago" [ref=e518] [cursor=pointer]:
+              - /url: /RoMALab/pi05_libero_local_only_client_5
+              - generic [ref=e519]:
+                - generic "RoMALab/pi05_libero_local_only_client_5" [ref=e520]:
+                  - heading "RoMALab/pi05_libero_local_only_client_5" [level=4] [ref=e522]
+                - generic [ref=e523]:
+                  - img [ref=e524]
+                  - text: Robotics
+                  - generic [ref=e526]: •
+                  - 'generic "Number of parameters in the model: 4B" [ref=e527]':
+                    - img [ref=e528]
+                    - text: 4B
+                  - generic [ref=e530]: •
+                  - generic [ref=e531]:
+                    - text: Updated
+                    - time [ref=e532]: less than a minute ago
+          - article [ref=e533]:
+            - link "LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-1Epoch Text Generation • 5B • Updated less than a minute ago • 2.32k • 1" [ref=e534] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-1Epoch
+              - generic [ref=e535]:
+                - generic "LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-1Epoch" [ref=e536]:
+                  - heading "LLM-OS-Models/gemma-4-E2B-Terminal-SFT-Native-Liquid-1Epoch" [level=4] [ref=e538]
+                - generic [ref=e539]:
+                  - img [ref=e540]
+                  - text: Text Generation
+                  - generic [ref=e544]: •
+                  - 'generic "Number of parameters in the model: 5B" [ref=e545]':
+                    - img [ref=e546]
+                    - text: 5B
+                  - generic [ref=e548]: •
+                  - generic [ref=e549]:
+                    - text: Updated
+                    - time [ref=e550]: less than a minute ago
+                  - generic [ref=e551]: •
+                  - img [ref=e552]
+                  - text: 2.32k
+                  - generic [ref=e554]: •
+                  - img [ref=e555]
+                  - text: "1"
+          - article [ref=e557]:
+            - link "LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-2Epoch Text Generation • 5B • Updated less than a minute ago • 2.33k • 3" [ref=e558] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-2Epoch
+              - generic [ref=e559]:
+                - generic "LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-2Epoch" [ref=e560]:
+                  - heading "LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-2Epoch" [level=4] [ref=e562]
+                - generic [ref=e563]:
+                  - img [ref=e564]
+                  - text: Text Generation
+                  - generic [ref=e568]: •
+                  - 'generic "Number of parameters in the model: 5B" [ref=e569]':
+                    - img [ref=e570]
+                    - text: 5B
+                  - generic [ref=e572]: •
+                  - generic [ref=e573]:
+                    - text: Updated
+                    - time [ref=e574]: less than a minute ago
+                  - generic [ref=e575]: •
+                  - img [ref=e576]
+                  - text: 2.33k
+                  - generic [ref=e578]: •
+                  - img [ref=e579]
+                  - text: "3"
+          - article [ref=e581]:
+            - link "sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed324 Updated less than a minute ago" [ref=e582] [cursor=pointer]:
+              - /url: /sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed324
+              - generic [ref=e583]:
+                - generic "sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed324" [ref=e584]:
+                  - heading "sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed324" [level=4] [ref=e586]
+                - generic [ref=e588]:
+                  - text: Updated
+                  - time [ref=e589]: less than a minute ago
+          - article [ref=e590]:
+            - link "LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-1Epoch Text Generation • 5B • Updated less than a minute ago • 2.34k • 1" [ref=e591] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-1Epoch
+              - generic [ref=e592]:
+                - generic "LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-1Epoch" [ref=e593]:
+                  - heading "LLM-OS-Models/gemma-4-E2B-it-Terminal-SFT-Native-Liquid-1Epoch" [level=4] [ref=e595]
+                - generic [ref=e596]:
+                  - img [ref=e597]
+                  - text: Text Generation
+                  - generic [ref=e601]: •
+                  - 'generic "Number of parameters in the model: 5B" [ref=e602]':
+                    - img [ref=e603]
+                    - text: 5B
+                  - generic [ref=e605]: •
+                  - generic [ref=e606]:
+                    - text: Updated
+                    - time [ref=e607]: less than a minute ago
+                  - generic [ref=e608]: •
+                  - img [ref=e609]
+                  - text: 2.34k
+                  - generic [ref=e611]: •
+                  - img [ref=e612]
+                  - text: "1"
+          - article [ref=e614]:
+            - link "Betswish/seed0_sample5000_mmmlu_google-gemma-3-4b-it_en-zh_MAPO_5e-06 4B • Updated less than a minute ago" [ref=e615] [cursor=pointer]:
+              - /url: /Betswish/seed0_sample5000_mmmlu_google-gemma-3-4b-it_en-zh_MAPO_5e-06
+              - generic [ref=e616]:
+                - generic "Betswish/seed0_sample5000_mmmlu_google-gemma-3-4b-it_en-zh_MAPO_5e-06" [ref=e617]:
+                  - heading "Betswish/seed0_sample5000_mmmlu_google-gemma-3-4b-it_en-zh_MAPO_5e-06" [level=4] [ref=e619]
+                - generic [ref=e620]:
+                  - 'generic "Number of parameters in the model: 4B" [ref=e621]':
+                    - img [ref=e622]
+                    - text: 4B
+                  - generic [ref=e624]: •
+                  - generic [ref=e625]:
+                    - text: Updated
+                    - time [ref=e626]: less than a minute ago
+          - article [ref=e627]:
+            - link "RoMALab/pi05_libero_local_only_client_7 Robotics • 4B • Updated 1 minute ago" [ref=e628] [cursor=pointer]:
+              - /url: /RoMALab/pi05_libero_local_only_client_7
+              - generic [ref=e629]:
+                - generic "RoMALab/pi05_libero_local_only_client_7" [ref=e630]:
+                  - heading "RoMALab/pi05_libero_local_only_client_7" [level=4] [ref=e632]
+                - generic [ref=e633]:
+                  - img [ref=e634]
+                  - text: Robotics
+                  - generic [ref=e636]: •
+                  - 'generic "Number of parameters in the model: 4B" [ref=e637]':
+                    - img [ref=e638]
+                    - text: 4B
+                  - generic [ref=e640]: •
+                  - generic [ref=e641]:
+                    - text: Updated
+                    - time [ref=e642]: 1 minute ago
+          - article [ref=e643]:
+            - link "anais1/yoga-pose-models Updated 1 minute ago" [ref=e644] [cursor=pointer]:
+              - /url: /anais1/yoga-pose-models
+              - generic [ref=e645]:
+                - generic "anais1/yoga-pose-models" [ref=e646]:
+                  - heading "anais1/yoga-pose-models" [level=4] [ref=e648]
+                - generic [ref=e650]:
+                  - text: Updated
+                  - time [ref=e651]: 1 minute ago
+          - article [ref=e652]:
+            - link "tntprojects/medrive Updated 1 minute ago" [ref=e653] [cursor=pointer]:
+              - /url: /tntprojects/medrive
+              - generic [ref=e654]:
+                - generic "tntprojects/medrive" [ref=e655]:
+                  - heading "tntprojects/medrive" [level=4] [ref=e657]
+                - generic [ref=e659]:
+                  - text: Updated
+                  - time [ref=e660]: 1 minute ago
+          - article [ref=e661]:
+            - link "LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-2Epoch Text Generation • 8B • Updated 1 minute ago • 2.3k • 1" [ref=e662] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-2Epoch
+              - generic [ref=e663]:
+                - generic "LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-2Epoch" [ref=e664]:
+                  - heading "LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-2Epoch" [level=4] [ref=e666]
+                - generic [ref=e667]:
+                  - img [ref=e668]
+                  - text: Text Generation
+                  - generic [ref=e672]: •
+                  - 'generic "Number of parameters in the model: 8B" [ref=e673]':
+                    - img [ref=e674]
+                    - text: 8B
+                  - generic [ref=e676]: •
+                  - generic [ref=e677]:
+                    - text: Updated
+                    - time [ref=e678]: 1 minute ago
+                  - generic [ref=e679]: •
+                  - img [ref=e680]
+                  - text: 2.3k
+                  - generic [ref=e682]: •
+                  - img [ref=e683]
+                  - text: "1"
+          - article [ref=e685]:
+            - link "Benjaminpwh/sst-en_de_2_ALL_lora Updated 1 minute ago" [ref=e686] [cursor=pointer]:
+              - /url: /Benjaminpwh/sst-en_de_2_ALL_lora
+              - generic [ref=e687]:
+                - generic "Benjaminpwh/sst-en_de_2_ALL_lora" [ref=e688]:
+                  - heading "Benjaminpwh/sst-en_de_2_ALL_lora" [level=4] [ref=e690]
+                - generic [ref=e692]:
+                  - text: Updated
+                  - time [ref=e693]: 1 minute ago
+          - article [ref=e694]:
+            - link "LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-1Epoch Text Generation • 8B • Updated 1 minute ago • 2.29k • 1" [ref=e695] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-1Epoch
+              - generic [ref=e696]:
+                - generic "LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-1Epoch" [ref=e697]:
+                  - heading "LLM-OS-Models/gemma-4-E4B-Terminal-SFT-Native-Liquid-1Epoch" [level=4] [ref=e699]
+                - generic [ref=e700]:
+                  - img [ref=e701]
+                  - text: Text Generation
+                  - generic [ref=e705]: •
+                  - 'generic "Number of parameters in the model: 8B" [ref=e706]':
+                    - img [ref=e707]
+                    - text: 8B
+                  - generic [ref=e709]: •
+                  - generic [ref=e710]:
+                    - text: Updated
+                    - time [ref=e711]: 1 minute ago
+                  - generic [ref=e712]: •
+                  - img [ref=e713]
+                  - text: 2.29k
+                  - generic [ref=e715]: •
+                  - img [ref=e716]
+                  - text: "1"
+          - article [ref=e718]:
+            - link "LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-2Epoch Text Generation • 8B • Updated 1 minute ago • 2.33k • 1" [ref=e719] [cursor=pointer]:
+              - /url: /LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-2Epoch
+              - generic [ref=e720]:
+                - generic "LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-2Epoch" [ref=e721]:
+                  - heading "LLM-OS-Models/gemma-4-E4B-it-Terminal-SFT-Native-Liquid-2Epoch" [level=4] [ref=e723]
+                - generic [ref=e724]:
+                  - img [ref=e725]
+                  - text: Text Generation
+                  - generic [ref=e729]: •
+                  - 'generic "Number of parameters in the model: 8B" [ref=e730]':
+                    - img [ref=e731]
+                    - text: 8B
+                  - generic [ref=e733]: •
+                  - generic [ref=e734]:
+                    - text: Updated
+                    - time [ref=e735]: 1 minute ago
+                  - generic [ref=e736]: •
+                  - img [ref=e737]
+                  - text: 2.33k
+                  - generic [ref=e739]: •
+                  - img [ref=e740]
+                  - text: "1"
+          - article [ref=e742]:
+            - link "ncaagcc/co Updated 1 minute ago" [ref=e743] [cursor=pointer]:
+              - /url: /ncaagcc/co
+              - generic [ref=e744]:
+                - generic "ncaagcc/co" [ref=e745]:
+                  - heading "ncaagcc/co" [level=4] [ref=e747]
+                - generic [ref=e749]:
+                  - text: Updated
+                  - time [ref=e750]: 1 minute ago
+          - article [ref=e751]:
+            - link "sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed208 Updated 1 minute ago" [ref=e752] [cursor=pointer]:
+              - /url: /sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed208
+              - generic [ref=e753]:
+                - generic "sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed208" [ref=e754]:
+                  - heading "sashaboguraev/pythia-160m-ppt-random_numbers_steps100-seed208" [level=4] [ref=e756]
+                - generic [ref=e758]:
+                  - text: Updated
+                  - time [ref=e759]: 1 minute ago
+          - article [ref=e760]:
+            - link "Lucien-shark/Linny-TokenBased-Gen2.1 Updated 1 minute ago" [ref=e761] [cursor=pointer]:
+              - /url: /Lucien-shark/Linny-TokenBased-Gen2.1
+              - generic [ref=e762]:
+                - generic "Lucien-shark/Linny-TokenBased-Gen2.1" [ref=e763]:
+                  - heading "Lucien-shark/Linny-TokenBased-Gen2.1" [level=4] [ref=e765]
+                - generic [ref=e767]:
+                  - text: Updated
+                  - time [ref=e768]: 1 minute ago
+          - article [ref=e769]:
+            - link "gradients-io-tournaments/tournament-test-grpo-tournament-001-c9a1b1af-ef37-479e-8746-bc205f29f85f-5BaseWin Updated 1 minute ago" [ref=e770] [cursor=pointer]:
+              - /url: /gradients-io-tournaments/tournament-test-grpo-tournament-001-c9a1b1af-ef37-479e-8746-bc205f29f85f-5BaseWin
+              - generic [ref=e771]:
+                - generic "gradients-io-tournaments/tournament-test-grpo-tournament-001-c9a1b1af-ef37-479e-8746-bc205f29f85f-5BaseWin" [ref=e772]:
+                  - heading "gradients-io-tournaments/tournament-test-grpo-tournament-001-c9a1b1af-ef37-479e-8746-bc205f29f85f-5BaseWin" [level=4] [ref=e774]
+                - generic [ref=e776]:
+                  - text: Updated
+                  - time [ref=e777]: 1 minute ago
+          - article [ref=e778]:
+            - link "axiboai/pi0-bimanual-towel-fold-stack-v1 Robotics • 4B • Updated 1 minute ago" [ref=e779] [cursor=pointer]:
+              - /url: /axiboai/pi0-bimanual-towel-fold-stack-v1
+              - generic [ref=e780]:
+                - generic "axiboai/pi0-bimanual-towel-fold-stack-v1" [ref=e781]:
+                  - heading "axiboai/pi0-bimanual-towel-fold-stack-v1" [level=4] [ref=e783]
+                - generic [ref=e784]:
+                  - img [ref=e785]
+                  - text: Robotics
+                  - generic [ref=e787]: •
+                  - 'generic "Number of parameters in the model: 4B" [ref=e788]':
+                    - img [ref=e789]
+                    - text: 4B
+                  - generic [ref=e791]: •
+                  - generic [ref=e792]:
+                    - text: Updated
+                    - time [ref=e793]: 1 minute ago
+          - article [ref=e794]:
+            - link "Fuld8/visionkpi-bi-sql-qwen3-8b-lora-v5 Updated 2 minutes ago" [ref=e795] [cursor=pointer]:
+              - /url: /Fuld8/visionkpi-bi-sql-qwen3-8b-lora-v5
+              - generic [ref=e796]:
+                - generic "Fuld8/visionkpi-bi-sql-qwen3-8b-lora-v5" [ref=e797]:
+                  - heading "Fuld8/visionkpi-bi-sql-qwen3-8b-lora-v5" [level=4] [ref=e799]
+                - generic [ref=e801]:
+                  - text: Updated
+                  - time [ref=e802]: 2 minutes ago
+          - article [ref=e803]:
+            - link "jegly/Box_Release_Mirror Updated 2 minutes ago" [ref=e804] [cursor=pointer]:
+              - /url: /jegly/Box_Release_Mirror
+              - generic [ref=e805]:
+                - generic "jegly/Box_Release_Mirror" [ref=e806]:
+                  - heading "jegly/Box_Release_Mirror" [level=4] [ref=e808]
+                - generic [ref=e810]:
+                  - text: Updated
+                  - time [ref=e811]: 2 minutes ago
+          - article [ref=e812]:
+            - link "Orange02/qat-ckpt Updated 2 minutes ago" [ref=e813] [cursor=pointer]:
+              - /url: /Orange02/qat-ckpt
+              - generic [ref=e814]:
+                - generic "Orange02/qat-ckpt" [ref=e815]:
+                  - heading "Orange02/qat-ckpt" [level=4] [ref=e817]
+                - generic [ref=e819]:
+                  - text: Updated
+                  - time [ref=e820]: 2 minutes ago
+          - article [ref=e821]:
+            - link "asdl-unist/test1-128LoRA-128A-VEF-5epch Robotics • Updated 2 minutes ago" [ref=e822] [cursor=pointer]:
+              - /url: /asdl-unist/test1-128LoRA-128A-VEF-5epch
+              - generic [ref=e823]:
+                - generic "asdl-unist/test1-128LoRA-128A-VEF-5epch" [ref=e824]:
+                  - heading "asdl-unist/test1-128LoRA-128A-VEF-5epch" [level=4] [ref=e826]
+                - generic [ref=e827]:
+                  - img [ref=e828]
+                  - text: Robotics
+                  - generic [ref=e830]: •
+                  - generic [ref=e831]:
+                    - text: Updated
+                    - time [ref=e832]: 2 minutes ago
+          - article [ref=e833]:
+            - link "Kaleto/Anubis-Pro-105B-NVFP4 Text Generation • 60B • Updated 2 minutes ago" [ref=e834] [cursor=pointer]:
+              - /url: /Kaleto/Anubis-Pro-105B-NVFP4
+              - generic [ref=e835]:
+                - generic "Kaleto/Anubis-Pro-105B-NVFP4" [ref=e836]:
+                  - heading "Kaleto/Anubis-Pro-105B-NVFP4" [level=4] [ref=e838]
+                - generic [ref=e839]:
+                  - img [ref=e840]
+                  - text: Text Generation
+                  - generic [ref=e844]: •
+                  - 'generic "Number of parameters in the model: 60B" [ref=e845]':
+                    - img [ref=e846]
+                    - text: 60B
+                  - generic [ref=e848]: •
+                  - generic [ref=e849]:
+                    - text: Updated
+                    - time [ref=e850]: 2 minutes ago
+          - article [ref=e851]:
+            - link "dannyliv/agent-guard-deberta-pi-base Text Classification • Updated 2 minutes ago" [ref=e852] [cursor=pointer]:
+              - /url: /dannyliv/agent-guard-deberta-pi-base
+              - generic [ref=e853]:
+                - generic "dannyliv/agent-guard-deberta-pi-base" [ref=e854]:
+                  - heading "dannyliv/agent-guard-deberta-pi-base" [level=4] [ref=e856]
+                - generic [ref=e857]:
+                  - img [ref=e858]
+                  - text: Text Classification
+                  - generic [ref=e873]: •
+                  - generic [ref=e874]:
+                    - text: Updated
+                    - time [ref=e875]: 2 minutes ago
+          - article [ref=e876]:
+            - link "TomB0421/MyAwesomeModel-TestRepo Feature Extraction • Updated 2 minutes ago" [ref=e877] [cursor=pointer]:
+              - /url: /TomB0421/MyAwesomeModel-TestRepo
+              - generic [ref=e878]:
+                - generic "TomB0421/MyAwesomeModel-TestRepo" [ref=e879]:
+                  - heading "TomB0421/MyAwesomeModel-TestRepo" [level=4] [ref=e881]
+                - generic [ref=e882]:
+                  - img [ref=e883]
+                  - text: Feature Extraction
+                  - generic [ref=e885]: •
+                  - generic [ref=e886]:
+                    - text: Updated
+                    - time [ref=e887]: 2 minutes ago
+          - article [ref=e888]:
+            - link "dannyliv/agent-guard-modernbert-base Text Classification • Updated 2 minutes ago • 7" [ref=e889] [cursor=pointer]:
+              - /url: /dannyliv/agent-guard-modernbert-base
+              - generic [ref=e890]:
+                - generic "dannyliv/agent-guard-modernbert-base" [ref=e891]:
+                  - heading "dannyliv/agent-guard-modernbert-base" [level=4] [ref=e893]
+                - generic [ref=e894]:
+                  - img [ref=e895]
+                  - text: Text Classification
+                  - generic [ref=e910]: •
+                  - generic [ref=e911]:
+                    - text: Updated
+                    - time [ref=e912]: 2 minutes ago
+                  - generic [ref=e913]: •
+                  - img [ref=e914]
+                  - text: "7"
+        - navigation [ref=e916]:
+          - list [ref=e917]:
+            - listitem [ref=e918]:
+              - link "Previous":
+                - /url: ""
+                - img
+                - text: Previous
+            - listitem [ref=e919]:
+              - link "1" [ref=e920] [cursor=pointer]:
+                - /url: "?p=0&sort=lastModified"
+            - listitem [ref=e921]:
+              - link "2" [ref=e922] [cursor=pointer]:
+                - /url: "?p=1&sort=lastModified"
+            - listitem [ref=e923]:
+              - link "3" [ref=e924] [cursor=pointer]:
+                - /url: "?p=2&sort=lastModified"
+            - listitem [ref=e925]:
+              - link "...":
+                - /url: "#"
+            - listitem [ref=e926]:
+              - link "100" [ref=e927] [cursor=pointer]:
+                - /url: "?p=99&sort=lastModified"
+            - listitem [ref=e928]:
+              - link "Next" [ref=e929] [cursor=pointer]:
+                - /url: "?p=1&sort=lastModified"
+                - text: Next
+                - img [ref=e930]
+  - contentinfo [ref=e932]:
+    - navigation [ref=e933]:
+      - button "System theme" [ref=e936] [cursor=pointer]:
+        - img [ref=e937]
+        - text: System theme
+      - link "TOS" [ref=e942] [cursor=pointer]:
+        - /url: /terms-of-service
+      - link "Privacy" [ref=e943] [cursor=pointer]:
+        - /url: /privacy
+      - link "About" [ref=e944] [cursor=pointer]:
+        - /url: /huggingface
+      - link "Careers" [ref=e945] [cursor=pointer]:
+        - /url: https://apply.workable.com/huggingface/
+      - link "Hugging Face" [ref=e946] [cursor=pointer]:
+        - /url: /
+        - img [ref=e947]
+      - link "Models" [ref=e961] [cursor=pointer]:
+        - /url: /models
+      - link "Datasets" [ref=e962] [cursor=pointer]:
+        - /url: /datasets
+      - link "Spaces" [ref=e963] [cursor=pointer]:
+        - /url: /spaces
+      - link "Pricing" [ref=e964] [cursor=pointer]:
+        - /url: /pricing
+      - link "Docs" [ref=e965] [cursor=pointer]:
+        - /url: /docs

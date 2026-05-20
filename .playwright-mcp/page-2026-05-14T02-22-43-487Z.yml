@@ -1,0 +1,1003 @@
+- generic [ref=e2]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "Hugging Face's logo Hugging Face" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "Hugging Face's logo" [ref=e8]
+          - generic [ref=e9]: Hugging Face
+        - generic [ref=e10]:
+          - textbox "Search models, datasets, users..." [ref=e11]
+          - img [ref=e12]
+      - navigation "Main" [ref=e14]:
+        - list [ref=e15]:
+          - listitem [ref=e16]:
+            - link "Models" [ref=e17] [cursor=pointer]:
+              - /url: /models
+              - img [ref=e18]
+              - text: Models
+          - listitem [ref=e22]:
+            - link "Datasets" [ref=e23] [cursor=pointer]:
+              - /url: /datasets
+              - img [ref=e24]
+              - text: Datasets
+          - listitem [ref=e29]:
+            - link "Spaces" [ref=e30] [cursor=pointer]:
+              - /url: /spaces
+              - img [ref=e31]
+              - text: Spaces
+          - listitem [ref=e35]:
+            - link "Docs" [ref=e36] [cursor=pointer]:
+              - /url: /docs
+              - img [ref=e37]
+              - text: Docs
+          - listitem [ref=e41]:
+            - link "Pricing" [ref=e42] [cursor=pointer]:
+              - /url: /pricing
+          - listitem [ref=e43]:
+            - button [ref=e45] [cursor=pointer]:
+              - img [ref=e46]
+          - listitem [ref=e51]:
+            - separator [ref=e52]
+          - listitem [ref=e53]:
+            - link "Log In" [ref=e54] [cursor=pointer]:
+              - /url: /login
+          - listitem [ref=e55]:
+            - link "Sign Up" [ref=e56] [cursor=pointer]:
+              - /url: /join
+  - main [ref=e57]:
+    - generic [ref=e59]:
+      - generic [ref=e61]:
+        - list [ref=e62]:
+          - listitem [ref=e63]:
+            - button "Main" [ref=e64] [cursor=pointer]
+          - listitem [ref=e65]:
+            - button "Tasks" [ref=e66] [cursor=pointer]
+          - listitem [ref=e67]:
+            - button "Libraries" [ref=e68] [cursor=pointer]
+          - listitem [ref=e69]:
+            - button "Languages" [ref=e70] [cursor=pointer]
+          - listitem [ref=e71]:
+            - button "Licenses" [ref=e72] [cursor=pointer]
+          - listitem [ref=e73]:
+            - button "Other" [ref=e74] [cursor=pointer]
+        - generic [ref=e75]:
+          - generic [ref=e77]: Tasks
+          - generic [ref=e78]:
+            - link "Text Generation" [ref=e79] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-generation
+              - generic [ref=e80]:
+                - img [ref=e82]
+                - generic [ref=e86]: Text Generation
+            - link "Any-to-Any" [ref=e87] [cursor=pointer]:
+              - /url: /models?pipeline_tag=any-to-any
+              - generic [ref=e88]:
+                - img [ref=e90]
+                - generic [ref=e92]: Any-to-Any
+            - link "Image-Text-to-Text" [ref=e93] [cursor=pointer]:
+              - /url: /models?pipeline_tag=image-text-to-text
+              - generic [ref=e94]:
+                - img [ref=e96]
+                - generic [ref=e100]: Image-Text-to-Text
+            - link "Image-to-Text" [ref=e101] [cursor=pointer]:
+              - /url: /models?pipeline_tag=image-to-text
+              - generic [ref=e102]:
+                - img [ref=e104]
+                - generic [ref=e108]: Image-to-Text
+            - link "Image-to-Image" [ref=e109] [cursor=pointer]:
+              - /url: /models?pipeline_tag=image-to-image
+              - generic [ref=e110]:
+                - img [ref=e112]
+                - generic [ref=e115]: Image-to-Image
+            - link "Text-to-Image" [ref=e116] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-to-image
+              - generic [ref=e117]:
+                - img [ref=e119]
+                - generic [ref=e123]: Text-to-Image
+            - link "Text-to-Video" [ref=e124] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-to-video
+              - generic [ref=e125]:
+                - img [ref=e127]
+                - generic [ref=e129]: Text-to-Video
+            - link "Text-to-Speech" [ref=e130] [cursor=pointer]:
+              - /url: /models?pipeline_tag=text-to-speech
+              - generic [ref=e131]:
+                - img [ref=e133]
+                - generic [ref=e135]: Text-to-Speech
+            - button "+ 44" [ref=e136] [cursor=pointer]
+        - generic [ref=e137]:
+          - generic [ref=e139]: Parameters
+          - generic [ref=e140]:
+            - slider "< 1B 6B 12B 32B 128B > 500B < 1B > 500B" [ref=e141]: "0"
+            - slider [ref=e142]: "10"
+            - generic [ref=e143] [cursor=pointer]:
+              - generic [ref=e145]:
+                - button "< 1B" [ref=e146]
+                - button "6B" [ref=e148]
+                - button "12B" [ref=e151]
+                - button "32B" [ref=e154]
+                - button "128B" [ref=e157]
+                - button "> 500B" [ref=e160]
+              - button "< 1B" [ref=e163]:
+                - generic [ref=e165]: < 1B
+              - button "> 500B" [ref=e166]:
+                - generic [ref=e168]: "> 500B"
+        - generic [ref=e169]:
+          - generic [ref=e171]: Libraries
+          - generic [ref=e172]:
+            - link "PyTorch" [ref=e173] [cursor=pointer]:
+              - /url: /models?library=pytorch
+              - generic [ref=e174]:
+                - img [ref=e175]
+                - generic [ref=e178]: PyTorch
+            - link "TensorFlow" [ref=e179] [cursor=pointer]:
+              - /url: /models?library=tf
+              - generic [ref=e180]:
+                - img [ref=e181]
+                - generic [ref=e186]: TensorFlow
+            - link "JAX" [ref=e187] [cursor=pointer]:
+              - /url: /models?library=jax
+              - generic [ref=e188]:
+                - img [ref=e189]
+                - generic [ref=e228]: JAX
+            - link "Transformers" [ref=e229] [cursor=pointer]:
+              - /url: /models?library=transformers
+              - generic [ref=e230]:
+                - img [ref=e231]
+                - generic [ref=e242]: Transformers
+            - link "Diffusers" [ref=e243] [cursor=pointer]:
+              - /url: /models?library=diffusers
+              - generic [ref=e244]:
+                - img [ref=e245]
+                - generic [ref=e256]: Diffusers
+            - link "GGUF" [ref=e257] [cursor=pointer]:
+              - /url: /models?library=gguf
+              - generic [ref=e258]:
+                - img [ref=e259]
+                - generic [ref=e261]: GGUF
+            - link "MLX" [ref=e262] [cursor=pointer]:
+              - /url: /models?library=mlx
+              - generic [ref=e263]:
+                - img [ref=e264]
+                - generic [ref=e269]: MLX
+            - link "Transformers.js" [ref=e270] [cursor=pointer]:
+              - /url: /models?library=transformers.js
+              - generic [ref=e271]:
+                - img [ref=e272]
+                - generic [ref=e275]: Transformers.js
+            - link "Safetensors" [ref=e276] [cursor=pointer]:
+              - /url: /models?library=safetensors
+              - generic [ref=e277]:
+                - img [ref=e278]
+                - generic [ref=e280]: Safetensors
+            - link "sentence-transformers" [ref=e281] [cursor=pointer]:
+              - /url: /models?library=sentence-transformers
+              - generic [ref=e282]:
+                - img [ref=e283]
+                - generic [ref=e294]: sentence-transformers
+            - link "ONNX" [ref=e295] [cursor=pointer]:
+              - /url: /models?library=onnx
+              - generic [ref=e296]:
+                - img [ref=e297]
+                - generic [ref=e307]: ONNX
+            - button "+ 42" [ref=e308] [cursor=pointer]
+        - generic [ref=e309]:
+          - generic [ref=e311]: Apps
+          - generic [ref=e312]:
+            - link "vLLM" [ref=e313] [cursor=pointer]:
+              - /url: /models?other=vllm
+              - generic [ref=e314]:
+                - img [ref=e315]
+                - generic [ref=e320]: vLLM
+            - link "llama.cpp" [ref=e321] [cursor=pointer]:
+              - /url: /models?other=llama.cpp
+              - generic [ref=e322]:
+                - img [ref=e323]
+                - generic [ref=e325]: llama.cpp
+            - link "MLX LM" [ref=e326] [cursor=pointer]:
+              - /url: /models?other=mlx-lm
+              - generic [ref=e327]:
+                - img [ref=e328]
+                - generic [ref=e331]: MLX LM
+            - link "LM Studio" [ref=e332] [cursor=pointer]:
+              - /url: /models?other=lmstudio
+              - generic [ref=e333]:
+                - img [ref=e334]
+                - generic [ref=e340]: LM Studio
+            - link "Ollama" [ref=e341] [cursor=pointer]:
+              - /url: /models?other=ollama
+              - generic [ref=e342]:
+                - img [ref=e343]
+                - generic [ref=e349]: Ollama
+            - link "Jan" [ref=e350] [cursor=pointer]:
+              - /url: /models?other=jan
+              - generic [ref=e351]:
+                - img [ref=e352]
+                - generic [ref=e357]: Jan
+            - link "Draw Things" [ref=e358] [cursor=pointer]:
+              - /url: /models?other=drawthings
+              - generic [ref=e359]:
+                - img [ref=e360]
+                - generic [ref=e362]: Draw Things
+            - button "+ 8" [ref=e363] [cursor=pointer]
+        - generic [ref=e364]:
+          - generic [ref=e366]: Inference Providers
+          - generic [ref=e367]:
+            - link "Groq" [ref=e368] [cursor=pointer]:
+              - /url: /models?inference_provider=groq
+              - generic [ref=e369]:
+                - img [ref=e370]
+                - generic [ref=e373]: Groq
+            - link "Novita" [ref=e374] [cursor=pointer]:
+              - /url: /models?inference_provider=novita
+              - generic [ref=e375]:
+                - img [ref=e376]
+                - generic [ref=e379]: Novita
+            - link "Cerebras" [ref=e380] [cursor=pointer]:
+              - /url: /models?inference_provider=cerebras
+              - generic [ref=e381]:
+                - img [ref=e382]
+                - generic [ref=e385]: Cerebras
+            - link "SambaNova" [ref=e386] [cursor=pointer]:
+              - /url: /models?inference_provider=sambanova
+              - generic [ref=e387]:
+                - img [ref=e388]
+                - generic [ref=e392]: SambaNova
+            - link "Nscale" [ref=e393] [cursor=pointer]:
+              - /url: /models?inference_provider=nscale
+              - generic [ref=e394]:
+                - img [ref=e395]
+                - generic [ref=e400]: Nscale
+            - link "fal" [ref=e401] [cursor=pointer]:
+              - /url: /models?inference_provider=fal-ai
+              - generic [ref=e402]:
+                - img [ref=e403]
+                - generic [ref=e405]: fal
+            - link "Hyperbolic" [ref=e406] [cursor=pointer]:
+              - /url: /models?inference_provider=hyperbolic
+              - generic [ref=e407]:
+                - img [ref=e408]
+                - generic [ref=e414]: Hyperbolic
+            - link "Together AI" [ref=e415] [cursor=pointer]:
+              - /url: /models?inference_provider=together
+              - generic [ref=e416]:
+                - img [ref=e417]
+                - generic [ref=e421]: Together AI
+            - button "+ 11" [ref=e422] [cursor=pointer]
+      - generic [ref=e423]:
+        - generic [ref=e424]:
+          - generic [ref=e425]:
+            - heading "Models" [level=1] [ref=e426]
+            - generic [ref=e428]: 2,873,001
+          - generic [ref=e430]:
+            - img [ref=e431]
+            - searchbox "Filter by name" [ref=e435]
+          - button "Inference Available" [ref=e439] [cursor=pointer]:
+            - img [ref=e440]
+            - text: Inference Available
+          - 'button "Sort: Trending" [ref=e445] [cursor=pointer]':
+            - img [ref=e446]
+            - text: "Sort: Trending"
+        - generic [ref=e450]:
+          - article [ref=e451]:
+            - link "SulphurAI/Sulphur-2-base Text-to-Video • 9B • Updated 5 days ago • 535k • 838" [ref=e452] [cursor=pointer]:
+              - /url: /SulphurAI/Sulphur-2-base
+              - generic [ref=e453]:
+                - generic "SulphurAI/Sulphur-2-base" [ref=e454]:
+                  - heading "SulphurAI/Sulphur-2-base" [level=4] [ref=e456]
+                - generic [ref=e457]:
+                  - img [ref=e458]
+                  - text: Text-to-Video
+                  - generic [ref=e460]: •
+                  - 'generic "Number of parameters in the model: 9B" [ref=e461]':
+                    - img [ref=e462]
+                    - text: 9B
+                  - generic [ref=e464]: •
+                  - generic [ref=e465]:
+                    - text: Updated
+                    - time [ref=e466]: 5 days ago
+                  - generic [ref=e467]: •
+                  - img [ref=e468]
+                  - text: 535k
+                  - generic [ref=e470]: •
+                  - img [ref=e471]
+                  - text: "838"
+          - article [ref=e473]:
+            - link "openbmb/MiniCPM-V-4.6 Image-Text-to-Text • 1B • Updated about 15 hours ago • 3.49k • 484" [ref=e474] [cursor=pointer]:
+              - /url: /openbmb/MiniCPM-V-4.6
+              - generic [ref=e475]:
+                - generic "openbmb/MiniCPM-V-4.6" [ref=e476]:
+                  - heading "openbmb/MiniCPM-V-4.6" [level=4] [ref=e478]
+                - generic [ref=e479]:
+                  - img [ref=e480]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e484]: •
+                  - 'generic "Number of parameters in the model: 1B" [ref=e485]':
+                    - img [ref=e486]
+                    - text: 1B
+                  - generic [ref=e488]: •
+                  - generic [ref=e489]:
+                    - text: Updated
+                    - time [ref=e490]: about 15 hours ago
+                  - generic [ref=e491]: •
+                  - img [ref=e492]
+                  - text: 3.49k
+                  - generic [ref=e494]: •
+                  - img [ref=e495]
+                  - text: "484"
+          - article [ref=e497]:
+            - link "Zyphra/ZAYA1-8B 9B • Updated 2 days ago • 110k • 475" [ref=e498] [cursor=pointer]:
+              - /url: /Zyphra/ZAYA1-8B
+              - generic [ref=e499]:
+                - generic "Zyphra/ZAYA1-8B" [ref=e500]:
+                  - heading "Zyphra/ZAYA1-8B" [level=4] [ref=e502]
+                - generic [ref=e503]:
+                  - 'generic "Number of parameters in the model: 9B" [ref=e504]':
+                    - img [ref=e505]
+                    - text: 9B
+                  - generic [ref=e507]: •
+                  - generic [ref=e508]:
+                    - text: Updated
+                    - time [ref=e509]: 2 days ago
+                  - generic [ref=e510]: •
+                  - img [ref=e511]
+                  - text: 110k
+                  - generic [ref=e513]: •
+                  - img [ref=e514]
+                  - text: "475"
+          - article [ref=e516]:
+            - link "HiDream-ai/HiDream-O1-Image Image-Text-to-Image • 9B • Updated 1 day ago • 7.75k • 303" [ref=e517] [cursor=pointer]:
+              - /url: /HiDream-ai/HiDream-O1-Image
+              - generic [ref=e518]:
+                - generic "HiDream-ai/HiDream-O1-Image" [ref=e519]:
+                  - heading "HiDream-ai/HiDream-O1-Image" [level=4] [ref=e521]
+                - generic [ref=e522]:
+                  - img [ref=e523]
+                  - text: Image-Text-to-Image
+                  - generic [ref=e525]: •
+                  - 'generic "Number of parameters in the model: 9B" [ref=e526]':
+                    - img [ref=e527]
+                    - text: 9B
+                  - generic [ref=e529]: •
+                  - generic [ref=e530]:
+                    - text: Updated
+                    - time [ref=e531]: 1 day ago
+                  - generic [ref=e532]: •
+                  - img [ref=e533]
+                  - text: 7.75k
+                  - generic [ref=e535]: •
+                  - img [ref=e536]
+                  - text: "303"
+          - article [ref=e538]:
+            - link "deepseek-ai/DeepSeek-V4-Pro Text Generation • 862B • Updated 8 days ago • 2.42M • • 3.93k" [ref=e539] [cursor=pointer]:
+              - /url: /deepseek-ai/DeepSeek-V4-Pro
+              - generic [ref=e540]:
+                - generic "deepseek-ai/DeepSeek-V4-Pro" [ref=e541]:
+                  - heading "deepseek-ai/DeepSeek-V4-Pro" [level=4] [ref=e543]
+                - generic [ref=e544]:
+                  - img [ref=e545]
+                  - text: Text Generation
+                  - generic [ref=e549]: •
+                  - 'generic "Number of parameters in the model: 862B" [ref=e550]':
+                    - img [ref=e551]
+                    - text: 862B
+                  - generic [ref=e553]: •
+                  - generic [ref=e554]:
+                    - text: Updated
+                    - time [ref=e555]: 8 days ago
+                  - generic [ref=e556]: •
+                  - img [ref=e557]
+                  - text: 2.42M
+                  - generic [ref=e559]: •
+                  - generic "Inference Providers available" [ref=e560]:
+                    - img [ref=e561]
+                  - generic [ref=e563]: •
+                  - img [ref=e564]
+                  - text: 3.93k
+          - article [ref=e566]:
+            - link "Supertone/supertonic-3 Text-to-Speech • Updated 7 days ago • 4.95k • 166" [ref=e567] [cursor=pointer]:
+              - /url: /Supertone/supertonic-3
+              - generic [ref=e568]:
+                - generic "Supertone/supertonic-3" [ref=e569]:
+                  - heading "Supertone/supertonic-3" [level=4] [ref=e571]
+                - generic [ref=e572]:
+                  - img [ref=e573]
+                  - text: Text-to-Speech
+                  - generic [ref=e575]: •
+                  - generic [ref=e576]:
+                    - text: Updated
+                    - time [ref=e577]: 7 days ago
+                  - generic [ref=e578]: •
+                  - img [ref=e579]
+                  - text: 4.95k
+                  - generic [ref=e581]: •
+                  - img [ref=e582]
+                  - text: "166"
+          - article [ref=e584]:
+            - link "SeeSee21/Z-Anime Text-to-Image • 6B • Updated 17 days ago • 11.5k • 349" [ref=e585] [cursor=pointer]:
+              - /url: /SeeSee21/Z-Anime
+              - generic [ref=e586]:
+                - generic "SeeSee21/Z-Anime" [ref=e587]:
+                  - heading "SeeSee21/Z-Anime" [level=4] [ref=e589]
+                - generic [ref=e590]:
+                  - img [ref=e591]
+                  - text: Text-to-Image
+                  - generic [ref=e595]: •
+                  - 'generic "Number of parameters in the model: 6B" [ref=e596]':
+                    - img [ref=e597]
+                    - text: 6B
+                  - generic [ref=e599]: •
+                  - generic [ref=e600]:
+                    - text: Updated
+                    - time [ref=e601]: 17 days ago
+                  - generic [ref=e602]: •
+                  - img [ref=e603]
+                  - text: 11.5k
+                  - generic [ref=e605]: •
+                  - img [ref=e606]
+                  - text: "349"
+          - article [ref=e608]:
+            - link "TenStrip/LTX2.3-10Eros Image-to-Video • Updated 3 days ago • 84.9k • 246" [ref=e609] [cursor=pointer]:
+              - /url: /TenStrip/LTX2.3-10Eros
+              - generic [ref=e610]:
+                - generic "TenStrip/LTX2.3-10Eros" [ref=e611]:
+                  - heading "TenStrip/LTX2.3-10Eros" [level=4] [ref=e613]
+                - generic [ref=e614]:
+                  - img [ref=e615]
+                  - text: Image-to-Video
+                  - generic [ref=e617]: •
+                  - generic [ref=e618]:
+                    - text: Updated
+                    - time [ref=e619]: 3 days ago
+                  - generic [ref=e620]: •
+                  - img [ref=e621]
+                  - text: 84.9k
+                  - generic [ref=e623]: •
+                  - img [ref=e624]
+                  - text: "246"
+          - article [ref=e626]:
+            - link "Qwen/Qwen3.6-27B Image-Text-to-Text • 28B • Updated 20 days ago • 2.77M • • 1.27k" [ref=e627] [cursor=pointer]:
+              - /url: /Qwen/Qwen3.6-27B
+              - generic [ref=e628]:
+                - generic "Qwen/Qwen3.6-27B" [ref=e629]:
+                  - heading "Qwen/Qwen3.6-27B" [level=4] [ref=e631]
+                - generic [ref=e632]:
+                  - img [ref=e633]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e637]: •
+                  - 'generic "Number of parameters in the model: 28B" [ref=e638]':
+                    - img [ref=e639]
+                    - text: 28B
+                  - generic [ref=e641]: •
+                  - generic [ref=e642]:
+                    - text: Updated
+                    - time [ref=e643]: 20 days ago
+                  - generic [ref=e644]: •
+                  - img [ref=e645]
+                  - text: 2.77M
+                  - generic [ref=e647]: •
+                  - generic "Inference Providers available" [ref=e648]:
+                    - img [ref=e649]
+                  - generic [ref=e651]: •
+                  - img [ref=e652]
+                  - text: 1.27k
+          - article [ref=e654]:
+            - link "google/gemma-4-31B-it-assistant Any-to-Any • 0.5B • Updated 3 days ago • 93.2k • 232" [ref=e655] [cursor=pointer]:
+              - /url: /google/gemma-4-31B-it-assistant
+              - generic [ref=e656]:
+                - generic "google/gemma-4-31B-it-assistant" [ref=e657]:
+                  - heading "google/gemma-4-31B-it-assistant" [level=4] [ref=e659]
+                - generic [ref=e660]:
+                  - img [ref=e661]
+                  - text: Any-to-Any
+                  - generic [ref=e663]: •
+                  - 'generic "Number of parameters in the model: 0.5B" [ref=e664]':
+                    - img [ref=e665]
+                    - text: 0.5B
+                  - generic [ref=e667]: •
+                  - generic [ref=e668]:
+                    - text: Updated
+                    - time [ref=e669]: 3 days ago
+                  - generic [ref=e670]: •
+                  - img [ref=e671]
+                  - text: 93.2k
+                  - generic [ref=e673]: •
+                  - img [ref=e674]
+                  - text: "232"
+          - article [ref=e676]:
+            - link "unsloth/Qwen3.6-27B-MTP-GGUF Image-Text-to-Text • 27B • Updated about 20 hours ago • 25.9k • 104" [ref=e677] [cursor=pointer]:
+              - /url: /unsloth/Qwen3.6-27B-MTP-GGUF
+              - generic [ref=e678]:
+                - generic "unsloth/Qwen3.6-27B-MTP-GGUF" [ref=e679]:
+                  - heading "unsloth/Qwen3.6-27B-MTP-GGUF" [level=4] [ref=e681]
+                - generic [ref=e682]:
+                  - img [ref=e683]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e687]: •
+                  - 'generic "Number of parameters in the model: 27B" [ref=e688]':
+                    - img [ref=e689]
+                    - text: 27B
+                  - generic [ref=e691]: •
+                  - generic [ref=e692]:
+                    - text: Updated
+                    - time [ref=e693]: about 20 hours ago
+                  - generic [ref=e694]: •
+                  - img [ref=e695]
+                  - text: 25.9k
+                  - generic [ref=e697]: •
+                  - img [ref=e698]
+                  - text: "104"
+          - article [ref=e700]:
+            - link "deepseek-ai/DeepSeek-V4-Flash Text Generation • 158B • Updated 8 days ago • 1.37M • • 1.07k" [ref=e701] [cursor=pointer]:
+              - /url: /deepseek-ai/DeepSeek-V4-Flash
+              - generic [ref=e702]:
+                - generic "deepseek-ai/DeepSeek-V4-Flash" [ref=e703]:
+                  - heading "deepseek-ai/DeepSeek-V4-Flash" [level=4] [ref=e705]
+                - generic [ref=e706]:
+                  - img [ref=e707]
+                  - text: Text Generation
+                  - generic [ref=e711]: •
+                  - 'generic "Number of parameters in the model: 158B" [ref=e712]':
+                    - img [ref=e713]
+                    - text: 158B
+                  - generic [ref=e715]: •
+                  - generic [ref=e716]:
+                    - text: Updated
+                    - time [ref=e717]: 8 days ago
+                  - generic [ref=e718]: •
+                  - img [ref=e719]
+                  - text: 1.37M
+                  - generic [ref=e721]: •
+                  - generic "Inference Providers available" [ref=e722]:
+                    - img [ref=e723]
+                  - generic [ref=e725]: •
+                  - img [ref=e726]
+                  - text: 1.07k
+          - article [ref=e728]:
+            - link "openai/privacy-filter Token Classification • 1B • Updated 21 days ago • 207k • 1.43k" [ref=e729] [cursor=pointer]:
+              - /url: /openai/privacy-filter
+              - generic [ref=e730]:
+                - generic "openai/privacy-filter" [ref=e731]:
+                  - heading "openai/privacy-filter" [level=4] [ref=e733]
+                - generic [ref=e734]:
+                  - img [ref=e735]
+                  - text: Token Classification
+                  - generic [ref=e743]: •
+                  - 'generic "Number of parameters in the model: 1B" [ref=e744]':
+                    - img [ref=e745]
+                    - text: 1B
+                  - generic [ref=e747]: •
+                  - generic [ref=e748]:
+                    - text: Updated
+                    - time [ref=e749]: 21 days ago
+                  - generic [ref=e750]: •
+                  - img [ref=e751]
+                  - text: 207k
+                  - generic [ref=e753]: •
+                  - img [ref=e754]
+                  - text: 1.43k
+          - article [ref=e756]:
+            - link "froggeric/Qwen-Fixed-Chat-Templates Updated about 8 hours ago • 180" [ref=e757] [cursor=pointer]:
+              - /url: /froggeric/Qwen-Fixed-Chat-Templates
+              - generic [ref=e758]:
+                - generic "froggeric/Qwen-Fixed-Chat-Templates" [ref=e759]:
+                  - heading "froggeric/Qwen-Fixed-Chat-Templates" [level=4] [ref=e761]
+                - generic [ref=e762]:
+                  - generic [ref=e763]:
+                    - text: Updated
+                    - time [ref=e764]: about 8 hours ago
+                  - generic [ref=e765]: •
+                  - img [ref=e766]
+                  - text: "180"
+          - article [ref=e768]:
+            - link "HiDream-ai/HiDream-O1-Image-Dev Image-Text-to-Image • 9B • Updated 1 day ago • 2.74k • 92" [ref=e769] [cursor=pointer]:
+              - /url: /HiDream-ai/HiDream-O1-Image-Dev
+              - generic [ref=e770]:
+                - generic "HiDream-ai/HiDream-O1-Image-Dev" [ref=e771]:
+                  - heading "HiDream-ai/HiDream-O1-Image-Dev" [level=4] [ref=e773]
+                - generic [ref=e774]:
+                  - img [ref=e775]
+                  - text: Image-Text-to-Image
+                  - generic [ref=e777]: •
+                  - 'generic "Number of parameters in the model: 9B" [ref=e778]':
+                    - img [ref=e779]
+                    - text: 9B
+                  - generic [ref=e781]: •
+                  - generic [ref=e782]:
+                    - text: Updated
+                    - time [ref=e783]: 1 day ago
+                  - generic [ref=e784]: •
+                  - img [ref=e785]
+                  - text: 2.74k
+                  - generic [ref=e787]: •
+                  - img [ref=e788]
+                  - text: "92"
+          - article [ref=e790]:
+            - link "Qwen/Qwen3.6-35B-A3B Image-Text-to-Text • 36B • Updated 20 days ago • 4.29M • • 1.75k" [ref=e791] [cursor=pointer]:
+              - /url: /Qwen/Qwen3.6-35B-A3B
+              - generic [ref=e792]:
+                - generic "Qwen/Qwen3.6-35B-A3B" [ref=e793]:
+                  - heading "Qwen/Qwen3.6-35B-A3B" [level=4] [ref=e795]
+                - generic [ref=e796]:
+                  - img [ref=e797]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e801]: •
+                  - 'generic "Number of parameters in the model: 36B" [ref=e802]':
+                    - img [ref=e803]
+                    - text: 36B
+                  - generic [ref=e805]: •
+                  - generic [ref=e806]:
+                    - text: Updated
+                    - time [ref=e807]: 20 days ago
+                  - generic [ref=e808]: •
+                  - img [ref=e809]
+                  - text: 4.29M
+                  - generic [ref=e811]: •
+                  - generic "Inference Providers available" [ref=e812]:
+                    - img [ref=e813]
+                  - generic [ref=e815]: •
+                  - img [ref=e816]
+                  - text: 1.75k
+          - article [ref=e818]:
+            - link "unsloth/Qwen3.6-35B-A3B-MTP-GGUF Image-Text-to-Text • 36B • Updated about 20 hours ago • 15.4k • 95" [ref=e819] [cursor=pointer]:
+              - /url: /unsloth/Qwen3.6-35B-A3B-MTP-GGUF
+              - generic [ref=e820]:
+                - generic "unsloth/Qwen3.6-35B-A3B-MTP-GGUF" [ref=e821]:
+                  - heading "unsloth/Qwen3.6-35B-A3B-MTP-GGUF" [level=4] [ref=e823]
+                - generic [ref=e824]:
+                  - img [ref=e825]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e829]: •
+                  - 'generic "Number of parameters in the model: 36B" [ref=e830]':
+                    - img [ref=e831]
+                    - text: 36B
+                  - generic [ref=e833]: •
+                  - generic [ref=e834]:
+                    - text: Updated
+                    - time [ref=e835]: about 20 hours ago
+                  - generic [ref=e836]: •
+                  - img [ref=e837]
+                  - text: 15.4k
+                  - generic [ref=e839]: •
+                  - img [ref=e840]
+                  - text: "95"
+          - article [ref=e842]:
+            - link "k2-fsa/OmniVoice Text-to-Speech • Updated 6 days ago • 2.24M • 871" [ref=e843] [cursor=pointer]:
+              - /url: /k2-fsa/OmniVoice
+              - generic [ref=e844]:
+                - generic "k2-fsa/OmniVoice" [ref=e845]:
+                  - heading "k2-fsa/OmniVoice" [level=4] [ref=e847]
+                - generic [ref=e848]:
+                  - img [ref=e849]
+                  - text: Text-to-Speech
+                  - generic [ref=e851]: •
+                  - generic [ref=e852]:
+                    - text: Updated
+                    - time [ref=e853]: 6 days ago
+                  - generic [ref=e854]: •
+                  - img [ref=e855]
+                  - text: 2.24M
+                  - generic [ref=e857]: •
+                  - img [ref=e858]
+                  - text: "871"
+          - article [ref=e860]:
+            - link "sensenova/SenseNova-U1-8B-MoT Any-to-Any • 18B • Updated 4 days ago • 7.73k • 245" [ref=e861] [cursor=pointer]:
+              - /url: /sensenova/SenseNova-U1-8B-MoT
+              - generic [ref=e862]:
+                - generic "sensenova/SenseNova-U1-8B-MoT" [ref=e863]:
+                  - heading "sensenova/SenseNova-U1-8B-MoT" [level=4] [ref=e865]
+                - generic [ref=e866]:
+                  - img [ref=e867]
+                  - text: Any-to-Any
+                  - generic [ref=e869]: •
+                  - 'generic "Number of parameters in the model: 18B" [ref=e870]':
+                    - img [ref=e871]
+                    - text: 18B
+                  - generic [ref=e873]: •
+                  - generic [ref=e874]:
+                    - text: Updated
+                    - time [ref=e875]: 4 days ago
+                  - generic [ref=e876]: •
+                  - img [ref=e877]
+                  - text: 7.73k
+                  - generic [ref=e879]: •
+                  - img [ref=e880]
+                  - text: "245"
+          - article [ref=e882]:
+            - link "google/gemma-4-31B-it Image-Text-to-Text • 33B • Updated 7 days ago • 9.73M • • 2.62k" [ref=e883] [cursor=pointer]:
+              - /url: /google/gemma-4-31B-it
+              - generic [ref=e884]:
+                - generic "google/gemma-4-31B-it" [ref=e885]:
+                  - heading "google/gemma-4-31B-it" [level=4] [ref=e887]
+                - generic [ref=e888]:
+                  - img [ref=e889]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e893]: •
+                  - 'generic "Number of parameters in the model: 33B" [ref=e894]':
+                    - img [ref=e895]
+                    - text: 33B
+                  - generic [ref=e897]: •
+                  - generic [ref=e898]:
+                    - text: Updated
+                    - time [ref=e899]: 7 days ago
+                  - generic [ref=e900]: •
+                  - img [ref=e901]
+                  - text: 9.73M
+                  - generic [ref=e903]: •
+                  - generic "Inference Providers available" [ref=e904]:
+                    - img [ref=e905]
+                  - generic [ref=e907]: •
+                  - img [ref=e908]
+                  - text: 2.62k
+          - article [ref=e910]:
+            - link "Jackrong/Qwopus3.6-35B-A3B-v1-GGUF Image-Text-to-Text • 35B • Updated 7 days ago • 96.8k • 121" [ref=e911] [cursor=pointer]:
+              - /url: /Jackrong/Qwopus3.6-35B-A3B-v1-GGUF
+              - generic [ref=e912]:
+                - generic "Jackrong/Qwopus3.6-35B-A3B-v1-GGUF" [ref=e913]:
+                  - heading "Jackrong/Qwopus3.6-35B-A3B-v1-GGUF" [level=4] [ref=e915]
+                - generic [ref=e916]:
+                  - img [ref=e917]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e921]: •
+                  - 'generic "Number of parameters in the model: 35B" [ref=e922]':
+                    - img [ref=e923]
+                    - text: 35B
+                  - generic [ref=e925]: •
+                  - generic [ref=e926]:
+                    - text: Updated
+                    - time [ref=e927]: 7 days ago
+                  - generic [ref=e928]: •
+                  - img [ref=e929]
+                  - text: 96.8k
+                  - generic [ref=e931]: •
+                  - img [ref=e932]
+                  - text: "121"
+          - article [ref=e934]:
+            - link "havenoammo/Qwen3.6-27B-MTP-UD-GGUF Image-Text-to-Text • 0.4B • Updated about 10 hours ago • 51.2k • 91" [ref=e935] [cursor=pointer]:
+              - /url: /havenoammo/Qwen3.6-27B-MTP-UD-GGUF
+              - generic [ref=e936]:
+                - generic "havenoammo/Qwen3.6-27B-MTP-UD-GGUF" [ref=e937]:
+                  - heading "havenoammo/Qwen3.6-27B-MTP-UD-GGUF" [level=4] [ref=e939]
+                - generic [ref=e940]:
+                  - img [ref=e941]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e945]: •
+                  - 'generic "Number of parameters in the model: 0.4B" [ref=e946]':
+                    - img [ref=e947]
+                    - text: 0.4B
+                  - generic [ref=e949]: •
+                  - generic [ref=e950]:
+                    - text: Updated
+                    - time [ref=e951]: about 10 hours ago
+                  - generic [ref=e952]: •
+                  - img [ref=e953]
+                  - text: 51.2k
+                  - generic [ref=e955]: •
+                  - img [ref=e956]
+                  - text: "91"
+          - article [ref=e958]:
+            - link "Jiunsong/supergemma4-26b-uncensored-gguf-v2 Text Generation • 25B • Updated Apr 12 • 293k • 571" [ref=e959] [cursor=pointer]:
+              - /url: /Jiunsong/supergemma4-26b-uncensored-gguf-v2
+              - generic [ref=e960]:
+                - generic "Jiunsong/supergemma4-26b-uncensored-gguf-v2" [ref=e961]:
+                  - heading "Jiunsong/supergemma4-26b-uncensored-gguf-v2" [level=4] [ref=e963]
+                - generic [ref=e964]:
+                  - img [ref=e965]
+                  - text: Text Generation
+                  - generic [ref=e969]: •
+                  - 'generic "Number of parameters in the model: 25B" [ref=e970]':
+                    - img [ref=e971]
+                    - text: 25B
+                  - generic [ref=e973]: •
+                  - generic [ref=e974]:
+                    - text: Updated
+                    - time [ref=e975]: Apr 12
+                  - generic [ref=e976]: •
+                  - img [ref=e977]
+                  - text: 293k
+                  - generic [ref=e979]: •
+                  - img [ref=e980]
+                  - text: "571"
+          - article [ref=e982]:
+            - link "AngelSlim/Hy-MT1.5-1.8B-1.25bit Translation • Updated 5 days ago • 17.4k • 169" [ref=e983] [cursor=pointer]:
+              - /url: /AngelSlim/Hy-MT1.5-1.8B-1.25bit
+              - generic [ref=e984]:
+                - generic "AngelSlim/Hy-MT1.5-1.8B-1.25bit" [ref=e985]:
+                  - heading "AngelSlim/Hy-MT1.5-1.8B-1.25bit" [level=4] [ref=e987]
+                - generic [ref=e988]:
+                  - img [ref=e989]
+                  - text: Translation
+                  - generic [ref=e992]: •
+                  - generic [ref=e993]:
+                    - text: Updated
+                    - time [ref=e994]: 5 days ago
+                  - generic [ref=e995]: •
+                  - img [ref=e996]
+                  - text: 17.4k
+                  - generic [ref=e998]: •
+                  - img [ref=e999]
+                  - text: "169"
+          - article [ref=e1001]:
+            - link "unsloth/Qwen3.6-35B-A3B-GGUF Image-Text-to-Text • 35B • Updated 24 days ago • 2.91M • 1.02k" [ref=e1002] [cursor=pointer]:
+              - /url: /unsloth/Qwen3.6-35B-A3B-GGUF
+              - generic [ref=e1003]:
+                - generic "unsloth/Qwen3.6-35B-A3B-GGUF" [ref=e1004]:
+                  - heading "unsloth/Qwen3.6-35B-A3B-GGUF" [level=4] [ref=e1006]
+                - generic [ref=e1007]:
+                  - img [ref=e1008]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e1012]: •
+                  - 'generic "Number of parameters in the model: 35B" [ref=e1013]':
+                    - img [ref=e1014]
+                    - text: 35B
+                  - generic [ref=e1016]: •
+                  - generic [ref=e1017]:
+                    - text: Updated
+                    - time [ref=e1018]: 24 days ago
+                  - generic [ref=e1019]: •
+                  - img [ref=e1020]
+                  - text: 2.91M
+                  - generic [ref=e1022]: •
+                  - img [ref=e1023]
+                  - text: 1.02k
+          - article [ref=e1025]:
+            - link "antirez/deepseek-v4-gguf Text Generation • 284B • Updated 1 day ago • 143k • 99" [ref=e1026] [cursor=pointer]:
+              - /url: /antirez/deepseek-v4-gguf
+              - generic [ref=e1027]:
+                - generic "antirez/deepseek-v4-gguf" [ref=e1028]:
+                  - heading "antirez/deepseek-v4-gguf" [level=4] [ref=e1030]
+                - generic [ref=e1031]:
+                  - img [ref=e1032]
+                  - text: Text Generation
+                  - generic [ref=e1036]: •
+                  - 'generic "Number of parameters in the model: 284B" [ref=e1037]':
+                    - img [ref=e1038]
+                    - text: 284B
+                  - generic [ref=e1040]: •
+                  - generic [ref=e1041]:
+                    - text: Updated
+                    - time [ref=e1042]: 1 day ago
+                  - generic [ref=e1043]: •
+                  - img [ref=e1044]
+                  - text: 143k
+                  - generic [ref=e1046]: •
+                  - img [ref=e1047]
+                  - text: "99"
+          - article [ref=e1049]:
+            - link "jackxinning/Leanly_AI Question Answering • 15B • Updated 10 days ago • 10.6k • 68" [ref=e1050] [cursor=pointer]:
+              - /url: /jackxinning/Leanly_AI
+              - generic [ref=e1051]:
+                - generic "jackxinning/Leanly_AI" [ref=e1052]:
+                  - heading "jackxinning/Leanly_AI" [level=4] [ref=e1054]
+                - generic [ref=e1055]:
+                  - img [ref=e1056]
+                  - text: Question Answering
+                  - generic [ref=e1061]: •
+                  - 'generic "Number of parameters in the model: 15B" [ref=e1062]':
+                    - img [ref=e1063]
+                    - text: 15B
+                  - generic [ref=e1065]: •
+                  - generic [ref=e1066]:
+                    - text: Updated
+                    - time [ref=e1067]: 10 days ago
+                  - generic [ref=e1068]: •
+                  - img [ref=e1069]
+                  - text: 10.6k
+                  - generic [ref=e1071]: •
+                  - img [ref=e1072]
+                  - text: "68"
+          - article [ref=e1074]:
+            - link "unsloth/Qwen3.6-27B-GGUF Image-Text-to-Text • 27B • Updated 21 days ago • 1.57M • 671" [ref=e1075] [cursor=pointer]:
+              - /url: /unsloth/Qwen3.6-27B-GGUF
+              - generic [ref=e1076]:
+                - generic "unsloth/Qwen3.6-27B-GGUF" [ref=e1077]:
+                  - heading "unsloth/Qwen3.6-27B-GGUF" [level=4] [ref=e1079]
+                - generic [ref=e1080]:
+                  - img [ref=e1081]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e1085]: •
+                  - 'generic "Number of parameters in the model: 27B" [ref=e1086]':
+                    - img [ref=e1087]
+                    - text: 27B
+                  - generic [ref=e1089]: •
+                  - generic [ref=e1090]:
+                    - text: Updated
+                    - time [ref=e1091]: 21 days ago
+                  - generic [ref=e1092]: •
+                  - img [ref=e1093]
+                  - text: 1.57M
+                  - generic [ref=e1095]: •
+                  - img [ref=e1096]
+                  - text: "671"
+          - article [ref=e1098]:
+            - link "DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF Image-Text-to-Text • 27B • Updated about 2 hours ago • 238k • 147" [ref=e1099] [cursor=pointer]:
+              - /url: /DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF
+              - generic [ref=e1100]:
+                - generic "DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF" [ref=e1101]:
+                  - heading "DavidAU/Qwen3.6-27B-Heretic-Uncensored-FINETUNE-NEO-CODE-Di-IMatrix-MAX-GGUF" [level=4] [ref=e1103]
+                - generic [ref=e1104]:
+                  - img [ref=e1105]
+                  - text: Image-Text-to-Text
+                  - generic [ref=e1109]: •
+                  - 'generic "Number of parameters in the model: 27B" [ref=e1110]':
+                    - img [ref=e1111]
+                    - text: 27B
+                  - generic [ref=e1113]: •
+                  - generic [ref=e1114]:
+                    - text: Updated
+                    - time [ref=e1115]: about 2 hours ago
+                  - generic [ref=e1116]: •
+                  - img [ref=e1117]
+                  - text: 238k
+                  - generic [ref=e1119]: •
+                  - img [ref=e1120]
+                  - text: "147"
+          - article [ref=e1122]:
+            - link "RuneXX/LTX-2.3-Workflows Image-to-Video • Updated about 21 hours ago • 535" [ref=e1123] [cursor=pointer]:
+              - /url: /RuneXX/LTX-2.3-Workflows
+              - generic [ref=e1124]:
+                - generic "RuneXX/LTX-2.3-Workflows" [ref=e1125]:
+                  - heading "RuneXX/LTX-2.3-Workflows" [level=4] [ref=e1127]
+                - generic [ref=e1128]:
+                  - img [ref=e1129]
+                  - text: Image-to-Video
+                  - generic [ref=e1131]: •
+                  - generic [ref=e1132]:
+                    - text: Updated
+                    - time [ref=e1133]: about 21 hours ago
+                  - generic [ref=e1134]: •
+                  - img [ref=e1135]
+                  - text: "535"
+        - navigation [ref=e1137]:
+          - list [ref=e1138]:
+            - listitem [ref=e1139]:
+              - link "Previous":
+                - /url: ""
+                - img
+                - text: Previous
+            - listitem [ref=e1140]:
+              - link "1" [ref=e1141] [cursor=pointer]:
+                - /url: "?p=0&sort=trending"
+            - listitem [ref=e1142]:
+              - link "2" [ref=e1143] [cursor=pointer]:
+                - /url: "?p=1&sort=trending"
+            - listitem [ref=e1144]:
+              - link "3" [ref=e1145] [cursor=pointer]:
+                - /url: "?p=2&sort=trending"
+            - listitem [ref=e1146]:
+              - link "...":
+                - /url: "#"
+            - listitem [ref=e1147]:
+              - link "100" [ref=e1148] [cursor=pointer]:
+                - /url: "?p=99&sort=trending"
+            - listitem [ref=e1149]:
+              - link "Next" [ref=e1150] [cursor=pointer]:
+                - /url: "?p=1&sort=trending"
+                - text: Next
+                - img [ref=e1151]
+  - contentinfo [ref=e1153]:
+    - navigation [ref=e1154]:
+      - button "System theme" [ref=e1157] [cursor=pointer]:
+        - img [ref=e1158]
+        - text: System theme
+      - link "TOS" [ref=e1163] [cursor=pointer]:
+        - /url: /terms-of-service
+      - link "Privacy" [ref=e1164] [cursor=pointer]:
+        - /url: /privacy
+      - link "About" [ref=e1165] [cursor=pointer]:
+        - /url: /huggingface
+      - link "Careers" [ref=e1166] [cursor=pointer]:
+        - /url: https://apply.workable.com/huggingface/
+      - link "Hugging Face" [ref=e1167] [cursor=pointer]:
+        - /url: /
+        - img [ref=e1168]
+      - link "Models" [ref=e1182] [cursor=pointer]:
+        - /url: /models
+      - link "Datasets" [ref=e1183] [cursor=pointer]:
+        - /url: /datasets
+      - link "Spaces" [ref=e1184] [cursor=pointer]:
+        - /url: /spaces
+      - link "Pricing" [ref=e1185] [cursor=pointer]:
+        - /url: /pricing
+      - link "Docs" [ref=e1186] [cursor=pointer]:
+        - /url: /docs

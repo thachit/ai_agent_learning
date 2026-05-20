@@ -1,0 +1,2226 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Google News" [ref=e7] [cursor=pointer]:
+        - /url: ./?hl=en-US&gl=US&ceid=US%3Aen
+        - generic [ref=e9]: News
+      - generic [ref=e10]:
+        - search [ref=e12]:
+          - combobox "Search for topics, locations & sources" [ref=e19]: US Iran war
+          - button "Advanced search" [ref=e20] [cursor=pointer]:
+            - generic [ref=e21]:
+              - generic "Advanced search" [ref=e22]:
+                - img [ref=e23]
+              - tooltip [ref=e25]: Advanced search
+          - button "Clear search" [ref=e26] [cursor=pointer]:
+            - img [ref=e27]
+          - button "Search" [ref=e30] [cursor=pointer]:
+            - img [ref=e31]
+        - generic [ref=e34]:
+          - generic [ref=e39]:
+            - button "Help" [ref=e40] [cursor=pointer]:
+              - img [ref=e42]
+            - tooltip [ref=e44]: Help
+          - generic [ref=e49]:
+            - button "Settings" [ref=e50] [cursor=pointer]:
+              - img [ref=e52]
+            - tooltip [ref=e55]: Settings
+      - generic [ref=e57]:
+        - button "Google apps" [ref=e61] [cursor=pointer]:
+          - img [ref=e62]
+        - link "Sign in" [ref=e65] [cursor=pointer]:
+          - /url: https://accounts.google.com/ServiceLogin?passive=1209600&continue=https://news.google.com/search?q%3DUS%2BIran%2Bwar%26hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&followup=https://news.google.com/search?q%3DUS%2BIran%2Bwar%26hl%3Den-US%26gl%3DUS%26ceid%3DUS:en&hl=en-US&ec=GAZAqgM
+    - navigation [ref=e68]:
+      - tablist [ref=e69]:
+        - tab "Home" [ref=e70] [cursor=pointer]:
+          - tab "Home" [ref=e71]
+        - tab "For you" [ref=e72] [cursor=pointer]:
+          - tab "For you" [ref=e73]
+        - tab "Following" [ref=e74] [cursor=pointer]:
+          - tab "Following" [ref=e75]
+        - tab "U.S." [ref=e78] [cursor=pointer]:
+          - tab "U.S." [ref=e79]
+        - tab "World" [ref=e80] [cursor=pointer]:
+          - tab "World" [ref=e81]
+        - tab "Local" [ref=e82] [cursor=pointer]:
+          - tab "Local" [ref=e83]
+        - tab "Business" [ref=e84] [cursor=pointer]:
+          - tab "Business" [ref=e85]
+        - tab "Technology" [ref=e86] [cursor=pointer]:
+          - tab "Technology" [ref=e87]
+        - tab "Entertainment" [ref=e88] [cursor=pointer]:
+          - tab "Entertainment" [ref=e89]
+        - tab "Sports" [ref=e90] [cursor=pointer]:
+          - tab "Sports" [ref=e91]
+        - tab "Science" [ref=e92] [cursor=pointer]:
+          - tab "Science" [ref=e93]
+        - tab "Health" [ref=e94] [cursor=pointer]:
+          - tab "Health" [ref=e95]
+  - main [ref=e99]:
+    - generic [ref=e101]:
+      - generic [ref=e104]:
+        - generic [ref=e105]:
+          - link [ref=e107] [cursor=pointer]:
+            - /url: ./read/CBMivwFBVV95cUxPNTJmUEpEYmVTN3V1RU5MMGxQX2NnQ0cyN1JoaDMyWjhnWUpadk9MWXhkLXYtVnVjaHpWR3IzQklQY0VjcTJrRzhaOXpZamJPNi03RVU1bGxuRmdkZ1dBY3liNUFPMkNuaUtZNWhsTDY1MjlWS25EODhkRGQ1RlZEUGpxNWI1UG9QR1dJSzllem9ROFpBVjdvT1UxS0R2eVVZbkJ2MnQ5TDlrM3JLczhNZTAwQ3NVX2VyWWtscnlDTQ?hl=en-US&gl=US&ceid=US%3Aen
+          - generic [ref=e109]:
+            - generic [ref=e110]:
+              - generic [ref=e113]: The Washington Post
+              - generic [ref=e117]:
+                - generic:
+                  - button "More - China gains major edge on U.S. amid Iran war, intelligence report finds" [ref=e118] [cursor=pointer]:
+                    - img [ref=e120]
+                  - tooltip [ref=e122]: More
+            - link "China gains major edge on U.S. amid Iran war, intelligence report finds - The Washington Post - 58 minutes ago - By John Hudson" [ref=e123] [cursor=pointer]:
+              - /url: ./read/CBMivwFBVV95cUxPNTJmUEpEYmVTN3V1RU5MMGxQX2NnQ0cyN1JoaDMyWjhnWUpadk9MWXhkLXYtVnVjaHpWR3IzQklQY0VjcTJrRzhaOXpZamJPNi03RVU1bGxuRmdkZ1dBY3liNUFPMkNuaUtZNWhsTDY1MjlWS25EODhkRGQ1RlZEUGpxNWI1UG9QR1dJSzllem9ROFpBVjdvT1UxS0R2eVVZbkJ2MnQ5TDlrM3JLczhNZTAwQ3NVX2VyWWtscnlDTQ?hl=en-US&gl=US&ceid=US%3Aen
+              - text: China gains major edge on U.S. amid Iran war, intelligence report finds
+          - figure [ref=e124]
+        - generic [ref=e125]:
+          - time [ref=e126]: 58 minutes ago
+          - separator [ref=e127]
+          - generic [ref=e128]: By John Hudson
+      - generic [ref=e129]:
+        - separator [ref=e131]
+        - generic [ref=e133]:
+          - generic [ref=e134]:
+            - link [ref=e136] [cursor=pointer]:
+              - /url: ./read/CBMivwFBVV95cUxNNDNTVHIzQV9CZkVFNkxuZ2YxVGRUX3VsOFFMN2JFY0VCeVNob2o3YUdBbU5DUFFjTndDSmJIcnk3UVRMODFHNk15blgwSy1tX2xvUDh6NnN4ZXVVNXQxek91dExtTlJlMFh0Z0Z3ZDhDbEdtVmtFMTFUSnBNbW4xQURuR2hyTXJ0U0czaWFrVnhYSU1CQkY1S1lNVnJoN2tzaE51X3h0ZldiVjJUYmNlVDRPMnNKbWM2dTNKN3EySdIBxAFBVV95cUxPX1ZoMG9wT0owLWdmZjRCd3J4NEdydUtNS2M4OVpGYVZ6MDZOWDRnWmxZVmZXRDB2ZmVKaWVyTC0xM2d6Y3dKV09PU21HQ2Fya0Yyb052V3YwT0RmQUM2OEZDei1jQThPdjVUY3p2MGN3YWFyTTVIWWstTDVHVGFfdXNPTEYzTG5WQ2RiMWl1eFNTclNGaXhyRzdnQ1ZPOTlndWE3d2pubnNjUEN0WTFqUWwtZUo1Ymd0aHl4QUVHSk8ycHBs?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e138]:
+              - generic [ref=e139]:
+                - generic [ref=e142]: Al Jazeera
+                - generic [ref=e146]:
+                  - generic:
+                    - 'button "More - Iran war live: Tehran vows ‘no retreat’; Vance says US ‘making progress’" [ref=e147] [cursor=pointer]':
+                      - img [ref=e149]
+                    - tooltip [ref=e151]: More
+              - 'link "Iran war live: Tehran vows ‘no retreat’; Vance says US ‘making progress’ - Al Jazeera - 12 hours ago - By Heba Habib" [ref=e152] [cursor=pointer]':
+                - /url: ./read/CBMivwFBVV95cUxNNDNTVHIzQV9CZkVFNkxuZ2YxVGRUX3VsOFFMN2JFY0VCeVNob2o3YUdBbU5DUFFjTndDSmJIcnk3UVRMODFHNk15blgwSy1tX2xvUDh6NnN4ZXVVNXQxek91dExtTlJlMFh0Z0Z3ZDhDbEdtVmtFMTFUSnBNbW4xQURuR2hyTXJ0U0czaWFrVnhYSU1CQkY1S1lNVnJoN2tzaE51X3h0ZldiVjJUYmNlVDRPMnNKbWM2dTNKN3EySdIBxAFBVV95cUxPX1ZoMG9wT0owLWdmZjRCd3J4NEdydUtNS2M4OVpGYVZ6MDZOWDRnWmxZVmZXRDB2ZmVKaWVyTC0xM2d6Y3dKV09PU21HQ2Fya0Yyb052V3YwT0RmQUM2OEZDei1jQThPdjVUY3p2MGN3YWFyTTVIWWstTDVHVGFfdXNPTEYzTG5WQ2RiMWl1eFNTclNGaXhyRzdnQ1ZPOTlndWE3d2pubnNjUEN0WTFqUWwtZUo1Ymd0aHl4QUVHSk8ycHBs?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran war live: Tehran vows ‘no retreat’; Vance says US ‘making progress’"
+            - figure [ref=e153]
+          - generic [ref=e154]:
+            - time [ref=e155]: 12 hours ago
+            - separator [ref=e156]
+            - generic [ref=e157]: By Heba Habib
+      - generic [ref=e158]:
+        - separator [ref=e160]
+        - generic [ref=e162]:
+          - generic [ref=e163]:
+            - link [ref=e165] [cursor=pointer]:
+              - /url: ./read/CBMiggFBVV95cUxQSWwyV3hSMndKcWduWmlWeTZwNUcxWkNUV1RzQkVDV29kbG9aMlZkVEdQUzZ6ZjliWXhoQ3ptMHNhbTRZWm94cjhnUll5d19DQk5NM1RrT1BVbTlpQlRCTS1ETUNwbk5LUC1IYnZ0dFBXVHNhckRBX3NfdGtjT0JidElB?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - generic [ref=e171]: The New York Times
+                - generic [ref=e175]:
+                  - generic:
+                    - button "More - Gen. Caine’s Silence on Iran War Leaves Questions About Military Strategy" [ref=e176] [cursor=pointer]:
+                      - img [ref=e178]
+                    - tooltip [ref=e180]: More
+              - link "Gen. Caine’s Silence on Iran War Leaves Questions About Military Strategy - The New York Times - 2 hours ago - By Greg Jaffe" [ref=e181] [cursor=pointer]:
+                - /url: ./read/CBMiggFBVV95cUxQSWwyV3hSMndKcWduWmlWeTZwNUcxWkNUV1RzQkVDV29kbG9aMlZkVEdQUzZ6ZjliWXhoQ3ptMHNhbTRZWm94cjhnUll5d19DQk5NM1RrT1BVbTlpQlRCTS1ETUNwbk5LUC1IYnZ0dFBXVHNhckRBX3NfdGtjT0JidElB?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Gen. Caine’s Silence on Iran War Leaves Questions About Military Strategy
+            - figure [ref=e182]
+          - generic [ref=e183]:
+            - time [ref=e184]: 2 hours ago
+            - separator [ref=e185]
+            - generic [ref=e186]: By Greg Jaffe
+      - generic [ref=e187]:
+        - separator [ref=e189]
+        - generic [ref=e191]:
+          - generic [ref=e192]:
+            - link [ref=e194] [cursor=pointer]:
+              - /url: ./read/CBMidEFVX3lxTE96VXY0akVTOUs2ZzlmWmp6RnkzUzhJZDE0VXpNendWUlFvd2lNSmoweTBSVURScmhZVXo5MWhxSmVfeU1UeHBtQmVRSm52bl9hZmVkSzh6cmRkRDhvMm1NTGtObTNNQ3Jka1NOWHpkOWxjQzlT?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e196]:
+              - generic [ref=e197]:
+                - generic [ref=e200]: CNN
+                - generic [ref=e204]:
+                  - generic:
+                    - 'button "More - Live updates: Cost of Iran war increases to $29 billion so far, Pentagon official says" [ref=e205] [cursor=pointer]':
+                      - img [ref=e207]
+                    - tooltip [ref=e209]: More
+              - 'link "Live updates: Cost of Iran war increases to $29 billion so far, Pentagon official says - CNN - 55 minutes ago - By Dana Karni, Nadeen Ebrahim & Charbel Mallo" [ref=e210] [cursor=pointer]':
+                - /url: ./read/CBMidEFVX3lxTE96VXY0akVTOUs2ZzlmWmp6RnkzUzhJZDE0VXpNendWUlFvd2lNSmoweTBSVURScmhZVXo5MWhxSmVfeU1UeHBtQmVRSm52bl9hZmVkSzh6cmRkRDhvMm1NTGtObTNNQ3Jka1NOWHpkOWxjQzlT?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Live updates: Cost of Iran war increases to $29 billion so far, Pentagon official says"
+            - figure [ref=e211]
+          - generic [ref=e212]:
+            - time [ref=e213]: 55 minutes ago
+            - separator [ref=e214]
+            - generic [ref=e215]: By Dana Karni, Nadeen Ebrahim & Charbel Mallo
+      - generic [ref=e216]:
+        - separator [ref=e218]
+        - generic [ref=e220]:
+          - generic [ref=e221]:
+            - link [ref=e223] [cursor=pointer]:
+              - /url: ./read/CBMiZ0FVX3lxTFBLSmMybjZnTjlNeUVzYnFOOTZvR21BTzJjSjk5cFVqdHZITkhFYllKS2IwWkw3aVo2NnNsejhuZnFYeUUtV0t3NEtTb3dQVlF3aWQydzJlbWU2WEdIMi1GMHdwZTNvMkE?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e225]:
+              - generic [ref=e226]:
+                - generic [ref=e229]: WSJ
+                - generic [ref=e233]:
+                  - generic:
+                    - 'button "More - Iran War Live News Updates: Trump Arrives in China Against Background of Unresolved Iran War" [ref=e234] [cursor=pointer]':
+                      - img [ref=e236]
+                    - tooltip [ref=e238]: More
+              - 'link "Iran War Live News Updates: Trump Arrives in China Against Background of Unresolved Iran War - WSJ - 32 minutes ago - By Summer Said, Costas Paris & Anat Peled" [ref=e239] [cursor=pointer]':
+                - /url: ./read/CBMiZ0FVX3lxTFBLSmMybjZnTjlNeUVzYnFOOTZvR21BTzJjSjk5cFVqdHZITkhFYllKS2IwWkw3aVo2NnNsejhuZnFYeUUtV0t3NEtTb3dQVlF3aWQydzJlbWU2WEdIMi1GMHdwZTNvMkE?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran War Live News Updates: Trump Arrives in China Against Background of Unresolved Iran War"
+            - figure [ref=e240]
+          - generic [ref=e241]:
+            - time [ref=e242]: 32 minutes ago
+            - separator [ref=e243]
+            - generic [ref=e244]: By Summer Said, Costas Paris & Anat Peled
+      - generic [ref=e245]:
+        - separator [ref=e247]
+        - generic [ref=e249]:
+          - generic [ref=e250]:
+            - link [ref=e252] [cursor=pointer]:
+              - /url: ./read/CBMiowFBVV95cUxNUjF1VXkyNE50MmtGb2V4TEVEd29UN084a2ZDcW9UQXhBT1p6R1JhZ2RMWWpGeUZBTXdNOXM5TXUydXhOMjZtMkVHTnNkZG51Rm5OTU5qMllQSTJ6c2pMZmhQQnNyd2FrR0tLZkNCLVJwTzl3RGk3ZFZIOEVOTGRVSm03TFZrVW8yTmhrcFA4X0tJT2tOamZ4S3pacW1JdU4wX3RV?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e254]:
+              - generic [ref=e255]:
+                - generic [ref=e258]: CBS News
+                - generic [ref=e262]:
+                  - generic:
+                    - 'button "More - Live Updates: Iran says it''s ready to repel new U.S. attack with peace talks stalled as Trump arrives in China" [ref=e263] [cursor=pointer]':
+                      - img [ref=e265]
+                    - tooltip [ref=e267]: More
+              - 'link "Live Updates: Iran says it''s ready to repel new U.S. attack with peace talks stalled as Trump arrives in China - CBS News - 49 minutes ago" [ref=e268] [cursor=pointer]':
+                - /url: ./read/CBMiowFBVV95cUxNUjF1VXkyNE50MmtGb2V4TEVEd29UN084a2ZDcW9UQXhBT1p6R1JhZ2RMWWpGeUZBTXdNOXM5TXUydXhOMjZtMkVHTnNkZG51Rm5OTU5qMllQSTJ6c2pMZmhQQnNyd2FrR0tLZkNCLVJwTzl3RGk3ZFZIOEVOTGRVSm03TFZrVW8yTmhrcFA4X0tJT2tOamZ4S3pacW1JdU4wX3RV?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Live Updates: Iran says it's ready to repel new U.S. attack with peace talks stalled as Trump arrives in China"
+            - figure [ref=e269]
+          - time [ref=e271]: 49 minutes ago
+      - generic [ref=e272]:
+        - separator [ref=e274]
+        - generic [ref=e276]:
+          - generic [ref=e277]:
+            - link [ref=e279] [cursor=pointer]:
+              - /url: ./read/CBMivgFBVV95cUxNdnI0cUJhSmpJU0FZQ3ZWNDA5X1RmZURVRmExNlBfQkJTb05PdTVOWjJyYlpld2FXbXVhYnJfTXpCckZ0Nk1RRUZSd1VVLUpCcTlqUTc2ekhYY3BJaE1oZUxpY29odzhzLXk3M2ZEM3hsU1FuZmVBcjFncC1vbEVRakdSWnRaRXBMRllxSVNwVGI5NDJWb3ZQd3dZeEY2RnUyY2RETHRaNXRFSWNPSV9rSGhvVmdEWHFzSTBsX1BB?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e281]:
+              - generic [ref=e282]:
+                - generic [ref=e285]: Reuters
+                - generic [ref=e289]:
+                  - generic:
+                    - button "More - US Senate blocks latest bid to rein in Trump Iran war powers, support grows" [ref=e290] [cursor=pointer]:
+                      - img [ref=e292]
+                    - tooltip [ref=e294]: More
+              - link "US Senate blocks latest bid to rein in Trump Iran war powers, support grows - Reuters - 3 hours ago - By Patricia Zengerle" [ref=e295] [cursor=pointer]:
+                - /url: ./read/CBMivgFBVV95cUxNdnI0cUJhSmpJU0FZQ3ZWNDA5X1RmZURVRmExNlBfQkJTb05PdTVOWjJyYlpld2FXbXVhYnJfTXpCckZ0Nk1RRUZSd1VVLUpCcTlqUTc2ekhYY3BJaE1oZUxpY29odzhzLXk3M2ZEM3hsU1FuZmVBcjFncC1vbEVRakdSWnRaRXBMRllxSVNwVGI5NDJWb3ZQd3dZeEY2RnUyY2RETHRaNXRFSWNPSV9rSGhvVmdEWHFzSTBsX1BB?hl=en-US&gl=US&ceid=US%3Aen
+                - text: US Senate blocks latest bid to rein in Trump Iran war powers, support grows
+            - figure [ref=e296]
+          - generic [ref=e297]:
+            - time [ref=e298]: 3 hours ago
+            - separator [ref=e299]
+            - generic [ref=e300]: By Patricia Zengerle
+      - generic [ref=e301]:
+        - separator [ref=e303]
+        - generic [ref=e305]:
+          - generic [ref=e306]:
+            - link [ref=e308] [cursor=pointer]:
+              - /url: ./read/CBMizAFBVV95cUxOeXhhb0N2aGpZcW84Q0l6Wmg2QXk5RnVHLUstb1FteVFyQUZGeWtXeWdxbDRZbFhZY0xqVlVxckhhLUh3UFgydUxpQWZkY1VmazQ2aTJxRGgzb3F1SXc2ZjBoYnAyWjRXY1NuY2xYNXFDbGNCR1cyQlpzd3RPMms1aFFpZkRXV0VmUzdBamtWSkk3N3BsUnpBS1E3bm11R3dOR0FhN3hpOFNyOFN5NGhESGZacm1KSjdsWF9zNEI1RV9KZFVrODEtaEQ2N0k?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e310]:
+              - generic [ref=e311]:
+                - generic [ref=e314]: NBC News
+                - generic [ref=e318]:
+                  - generic:
+                    - button "More - Pentagon considering renaming Iran war ‘Sledgehammer’ if ceasefire collapses" [ref=e319] [cursor=pointer]:
+                      - img [ref=e321]
+                    - tooltip [ref=e323]: More
+              - link "Pentagon considering renaming Iran war ‘Sledgehammer’ if ceasefire collapses - NBC News - Yesterday - By Mosheh M. Gains, Courtney Kube & Monica Alba" [ref=e324] [cursor=pointer]:
+                - /url: ./read/CBMizAFBVV95cUxOeXhhb0N2aGpZcW84Q0l6Wmg2QXk5RnVHLUstb1FteVFyQUZGeWtXeWdxbDRZbFhZY0xqVlVxckhhLUh3UFgydUxpQWZkY1VmazQ2aTJxRGgzb3F1SXc2ZjBoYnAyWjRXY1NuY2xYNXFDbGNCR1cyQlpzd3RPMms1aFFpZkRXV0VmUzdBamtWSkk3N3BsUnpBS1E3bm11R3dOR0FhN3hpOFNyOFN5NGhESGZacm1KSjdsWF9zNEI1RV9KZFVrODEtaEQ2N0k?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Pentagon considering renaming Iran war ‘Sledgehammer’ if ceasefire collapses
+            - figure [ref=e325]
+          - generic [ref=e326]:
+            - time [ref=e327]: Yesterday
+            - separator [ref=e328]
+            - generic [ref=e329]: By Mosheh M. Gains, Courtney Kube & Monica Alba
+      - generic [ref=e330]:
+        - separator [ref=e332]
+        - generic [ref=e334]:
+          - generic [ref=e335]:
+            - link [ref=e337] [cursor=pointer]:
+              - /url: ./read/CBMipwFBVV95cUxQSHpfMW5XdkFGQjFRN3VLYm5ZWm1FbVc4cW1rcTJNTWJMbENTX09SajR0STZGWmFvSlBkdlZKNS02X2lrbGNCckpPYWRmdEtvWkhDTW9hajhMUHhNeThlQ0hNVTZJUXFIMTFVZ09vcVFySW0zRDVHSmhXaGFHQmlZbUlHMEdvV2VkRG5tRU9LbFVrM2F0c0RwcXJJbFFDRFJsWTFOT3RDbw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e339]:
+              - generic [ref=e340]:
+                - generic [ref=e343]: The Guardian
+                - generic [ref=e347]:
+                  - generic:
+                    - button "More - UAE’s secret attack on Iran risks drawing Gulf states into the war" [ref=e348] [cursor=pointer]:
+                      - img [ref=e350]
+                    - tooltip [ref=e352]: More
+              - link "UAE’s secret attack on Iran risks drawing Gulf states into the war - The Guardian - 2 days ago - By Patrick Wintour" [ref=e353] [cursor=pointer]:
+                - /url: ./read/CBMipwFBVV95cUxQSHpfMW5XdkFGQjFRN3VLYm5ZWm1FbVc4cW1rcTJNTWJMbENTX09SajR0STZGWmFvSlBkdlZKNS02X2lrbGNCckpPYWRmdEtvWkhDTW9hajhMUHhNeThlQ0hNVTZJUXFIMTFVZ09vcVFySW0zRDVHSmhXaGFHQmlZbUlHMEdvV2VkRG5tRU9LbFVrM2F0c0RwcXJJbFFDRFJsWTFOT3RDbw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: UAE’s secret attack on Iran risks drawing Gulf states into the war
+            - figure [ref=e354]
+          - generic [ref=e355]:
+            - time [ref=e356]: 2 days ago
+            - separator [ref=e357]
+            - generic [ref=e358]: By Patrick Wintour
+      - generic [ref=e359]:
+        - separator [ref=e361]
+        - generic [ref=e363]:
+          - generic [ref=e364]:
+            - link [ref=e366] [cursor=pointer]:
+              - /url: ./read/CBMilAFBVV95cUxOZWxCcGttSWhmVlgyT1JvZkVJWi1WMDVXOWw3cXpDa3NjRVB6ckNHTUw2SFpaZE5PVXJtSkRNb0t6R0lWR1BHcXZPZThoM1lPektFOXNtSTJiR3FhSXJxSkstYWtmbUkyb21Qdk1hOGNBTlVyRThESkQtbHJxLVJ1bnlGcG5kQWZrUTViQkFZTnhhWW9Y?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e368]:
+              - generic [ref=e369]:
+                - generic [ref=e372]: AP News
+                - generic [ref=e376]:
+                  - generic:
+                    - button "More - Soaring inflation and plummeting economy test Iran's ability to withstand war and US blockade" [ref=e377] [cursor=pointer]:
+                      - img [ref=e379]
+                    - tooltip [ref=e381]: More
+              - link "Soaring inflation and plummeting economy test Iran's ability to withstand war and US blockade - AP News - 14 hours ago - By Mehdi Fattahi & Amir-hussein Radjy" [ref=e382] [cursor=pointer]:
+                - /url: ./read/CBMilAFBVV95cUxOZWxCcGttSWhmVlgyT1JvZkVJWi1WMDVXOWw3cXpDa3NjRVB6ckNHTUw2SFpaZE5PVXJtSkRNb0t6R0lWR1BHcXZPZThoM1lPektFOXNtSTJiR3FhSXJxSkstYWtmbUkyb21Qdk1hOGNBTlVyRThESkQtbHJxLVJ1bnlGcG5kQWZrUTViQkFZTnhhWW9Y?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Soaring inflation and plummeting economy test Iran's ability to withstand war and US blockade
+            - figure [ref=e383]
+          - generic [ref=e384]:
+            - time [ref=e385]: 14 hours ago
+            - separator [ref=e386]
+            - generic [ref=e387]: By Mehdi Fattahi & Amir-hussein Radjy
+      - generic [ref=e388]:
+        - separator [ref=e390]
+        - generic [ref=e392]:
+          - generic [ref=e393]:
+            - link [ref=e395] [cursor=pointer]:
+              - /url: ./read/CBMigwFBVV95cUxPMXlNSERRU0xnN3FTTVppbW1ITWRjOXVROE1vNndNTXVocVdPVzljQ3Z6Y1pwRWFISm5QUVJocUtPYk5jNWRZdzBTU3pYcDVwdHBLcmV0Sm96MFo4Zm1Zd3ZQVHRiYVJWalg4TWk3a2ZUeUVMSmVfMDUyTUdLQW1GV3Zzaw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e397]:
+              - generic [ref=e398]:
+                - generic [ref=e401]: The New York Times
+                - generic [ref=e405]:
+                  - generic:
+                    - 'button "More - Iran War Updates: Trump Says Iran Must Make Deal or Face Renewed Attacks" [ref=e406] [cursor=pointer]':
+                      - img [ref=e408]
+                    - tooltip [ref=e410]: More
+              - 'link "Iran War Updates: Trump Says Iran Must Make Deal or Face Renewed Attacks - The New York Times - 3 hours ago - By Adam Entous, Maggie Haberman & Ismaeel Naar" [ref=e411] [cursor=pointer]':
+                - /url: ./read/CBMigwFBVV95cUxPMXlNSERRU0xnN3FTTVppbW1ITWRjOXVROE1vNndNTXVocVdPVzljQ3Z6Y1pwRWFISm5QUVJocUtPYk5jNWRZdzBTU3pYcDVwdHBLcmV0Sm96MFo4Zm1Zd3ZQVHRiYVJWalg4TWk3a2ZUeUVMSmVfMDUyTUdLQW1GV3Zzaw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran War Updates: Trump Says Iran Must Make Deal or Face Renewed Attacks"
+            - figure [ref=e412]
+          - generic [ref=e413]:
+            - time [ref=e414]: 3 hours ago
+            - separator [ref=e415]
+            - generic [ref=e416]: By Adam Entous, Maggie Haberman & Ismaeel Naar
+      - generic [ref=e417]:
+        - separator [ref=e419]
+        - generic [ref=e421]:
+          - generic [ref=e422]:
+            - link [ref=e424] [cursor=pointer]:
+              - /url: ./read/CBMisAFBVV95cUxNNjlwN3NUZlVsZlNTNnFfdm9wMUhxNmVZOS1pRHk0YW9kSVJfMUhEZVFpZm04ay16QzdSclBzRFdfV2RWUjRDb2tHam8zSEstSURvSnlyUUt3SUdEZkNMNXR3UWoxZ3AxSUQwLVZTTnE0V18xVGVVcUozeHlRc3Fid2JtckR3Nkk1NnpuQnlhaWpGNDRIQnR6dFBxbXBpSEhreGpCeTlvZmttNXlyU1kzcw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e426]:
+              - generic [ref=e427]:
+                - generic [ref=e430]: The Washington Post
+                - generic [ref=e434]:
+                  - generic:
+                    - button "More - Why the U.S. is headed for a long war with Iran" [ref=e435] [cursor=pointer]:
+                      - img [ref=e437]
+                    - tooltip [ref=e439]: More
+              - link "Why the U.S. is headed for a long war with Iran - The Washington Post - 29 minutes ago - By Michael Hirsh" [ref=e440] [cursor=pointer]:
+                - /url: ./read/CBMisAFBVV95cUxNNjlwN3NUZlVsZlNTNnFfdm9wMUhxNmVZOS1pRHk0YW9kSVJfMUhEZVFpZm04ay16QzdSclBzRFdfV2RWUjRDb2tHam8zSEstSURvSnlyUUt3SUdEZkNMNXR3UWoxZ3AxSUQwLVZTTnE0V18xVGVVcUozeHlRc3Fid2JtckR3Nkk1NnpuQnlhaWpGNDRIQnR6dFBxbXBpSEhreGpCeTlvZmttNXlyU1kzcw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Why the U.S. is headed for a long war with Iran
+            - figure [ref=e441]
+          - generic [ref=e442]:
+            - time [ref=e443]: 29 minutes ago
+            - separator [ref=e444]
+            - generic [ref=e445]: By Michael Hirsh
+      - generic [ref=e446]:
+        - separator [ref=e448]
+        - generic [ref=e450]:
+          - generic [ref=e451]:
+            - link [ref=e453] [cursor=pointer]:
+              - /url: ./read/CBMiqAFBVV95cUxPamFrQjJGaWRNbWhyNGhFNHF3eUlFOGlJNVQtU2t3TElZUGFKZ2lHV2tldHB3T0kwTW5XdHViU1dSNTRvR0xBaXZneG5xS2k1S2ctYnBGdGpWUFFvZWNhVVNDNUt0NHFFR0JWamhmVFE0TUxXOFVTalRwRERObmpWS2t6X0QtdWU2NTAxZldWeDN2SFZUVzJTeVdwNFh5eF9wSFA2SEQ1ZHc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e455]:
+              - generic [ref=e456]:
+                - generic [ref=e459]: News From The States
+                - generic [ref=e463]:
+                  - generic:
+                    - button "More - US Senate again rejects resolution to force authorization for Iran war" [ref=e464] [cursor=pointer]:
+                      - img [ref=e466]
+                    - tooltip [ref=e468]: More
+              - link "US Senate again rejects resolution to force authorization for Iran war - News From The States - 1 hour ago - By Ashley Murray" [ref=e469] [cursor=pointer]:
+                - /url: ./read/CBMiqAFBVV95cUxPamFrQjJGaWRNbWhyNGhFNHF3eUlFOGlJNVQtU2t3TElZUGFKZ2lHV2tldHB3T0kwTW5XdHViU1dSNTRvR0xBaXZneG5xS2k1S2ctYnBGdGpWUFFvZWNhVVNDNUt0NHFFR0JWamhmVFE0TUxXOFVTalRwRERObmpWS2t6X0QtdWU2NTAxZldWeDN2SFZUVzJTeVdwNFh5eF9wSFA2SEQ1ZHc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: US Senate again rejects resolution to force authorization for Iran war
+            - figure [ref=e470]
+          - generic [ref=e471]:
+            - time [ref=e472]: 1 hour ago
+            - separator [ref=e473]
+            - generic [ref=e474]: By Ashley Murray
+      - generic [ref=e475]:
+        - separator [ref=e477]
+        - generic [ref=e479]:
+          - generic [ref=e480]:
+            - link [ref=e482] [cursor=pointer]:
+              - /url: ./read/CBMilwFBVV95cUxOV3FFcm5QOEQ4TDc5ZXZIZDlSekFMaFV4eVdUcmlkeEVScU1lQnhSVlQ1T0NFMm4xRUt4TXdWcHdUWW9pa2h6b3pRRG5wMHB0YVRXTGRWRGpXUHBvb3dQajg4emNzWDc0cDF2Y3FnNmFsbTI3NFhHMFRKa2hPLXV1azhVczNVbmxXT09Sa1RhYjdSYkxiQm13?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e484]:
+              - generic [ref=e485]:
+                - generic [ref=e488]: Council on Foreign Relations
+                - generic [ref=e492]:
+                  - generic:
+                    - button "More - What the Iran War Taught China About Fighting the United States" [ref=e493] [cursor=pointer]:
+                      - img [ref=e495]
+                    - tooltip [ref=e497]: More
+              - link "What the Iran War Taught China About Fighting the United States - Council on Foreign Relations - Yesterday - By Michael Schiffer & Elisa Catalano Ewers" [ref=e498] [cursor=pointer]:
+                - /url: ./read/CBMilwFBVV95cUxOV3FFcm5QOEQ4TDc5ZXZIZDlSekFMaFV4eVdUcmlkeEVScU1lQnhSVlQ1T0NFMm4xRUt4TXdWcHdUWW9pa2h6b3pRRG5wMHB0YVRXTGRWRGpXUHBvb3dQajg4emNzWDc0cDF2Y3FnNmFsbTI3NFhHMFRKa2hPLXV1azhVczNVbmxXT09Sa1RhYjdSYkxiQm13?hl=en-US&gl=US&ceid=US%3Aen
+                - text: What the Iran War Taught China About Fighting the United States
+            - figure [ref=e499]
+          - generic [ref=e500]:
+            - time [ref=e501]: Yesterday
+            - separator [ref=e502]
+            - generic [ref=e503]: By Michael Schiffer & Elisa Catalano Ewers
+      - generic [ref=e504]:
+        - separator [ref=e506]
+        - generic [ref=e508]:
+          - generic [ref=e509]:
+            - link [ref=e511] [cursor=pointer]:
+              - /url: ./read/CBMimwFBVV95cUxQdW5ZV1J6MXFDajZveHE2ZFh0UVZKblZvcnhVcUpyUFdnVmhNbFcwdnBJa0hqTGVtU1hZQVQ2SHBvbEhoMlpHeC1FZUdWWnVJdllwTmpfaEFjUDkwVzFoeDFUbWFjZ2g2U2cxdEM2bDNGZHpFNDEzWEJMRVdpQzU0NHpZa2V1bG9ENnk4bFhOSjhzUk9idy1zNzloTQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e513]:
+              - generic [ref=e514]:
+                - generic [ref=e517]: Time Magazine
+                - generic [ref=e521]:
+                  - generic:
+                    - 'button "More - ‘Not Even A Little Bit’: Trump Shrugs Off Americans’ Economic Concerns Over Iran War" [ref=e522] [cursor=pointer]':
+                      - img [ref=e524]
+                    - tooltip [ref=e526]: More
+              - 'link "‘Not Even A Little Bit’: Trump Shrugs Off Americans’ Economic Concerns Over Iran War - Time Magazine - 12 hours ago - By Miranda Jeyaretnam" [ref=e527] [cursor=pointer]':
+                - /url: ./read/CBMimwFBVV95cUxQdW5ZV1J6MXFDajZveHE2ZFh0UVZKblZvcnhVcUpyUFdnVmhNbFcwdnBJa0hqTGVtU1hZQVQ2SHBvbEhoMlpHeC1FZUdWWnVJdllwTmpfaEFjUDkwVzFoeDFUbWFjZ2g2U2cxdEM2bDNGZHpFNDEzWEJMRVdpQzU0NHpZa2V1bG9ENnk4bFhOSjhzUk9idy1zNzloTQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "‘Not Even A Little Bit’: Trump Shrugs Off Americans’ Economic Concerns Over Iran War"
+            - figure [ref=e528]
+          - generic [ref=e529]:
+            - time [ref=e530]: 12 hours ago
+            - separator [ref=e531]
+            - generic [ref=e532]: By Miranda Jeyaretnam
+      - generic [ref=e533]:
+        - separator [ref=e535]
+        - generic [ref=e537]:
+          - generic [ref=e538]:
+            - link [ref=e540] [cursor=pointer]:
+              - /url: ./read/CBMie0FVX3lxTE94ZG5UZlJWc0lKVmc0UTYtS0dZMkRKWGVMSWVZYWdGODJ5WmFvZDZmTEhvdmxQYXhXTWZ3QXhtUGlIb2dOSl9yclo3cHdnWTc1clNwMENGZGo3UVlTc3BnRU5BWm5EZ04zWU9HUnM1d1Q2c3V1am5pcUJjbw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e542]:
+              - generic [ref=e543]:
+                - generic [ref=e546]: Northeastern Global News
+                - generic [ref=e550]:
+                  - generic:
+                    - 'button "More - Trump-Xi Summit: Could China help end the war with Iran?" [ref=e551] [cursor=pointer]':
+                      - img [ref=e553]
+                    - tooltip [ref=e555]: More
+              - 'link "Trump-Xi Summit: Could China help end the war with Iran? - Northeastern Global News - 2 hours ago - By Tanner Stening" [ref=e556] [cursor=pointer]':
+                - /url: ./read/CBMie0FVX3lxTE94ZG5UZlJWc0lKVmc0UTYtS0dZMkRKWGVMSWVZYWdGODJ5WmFvZDZmTEhvdmxQYXhXTWZ3QXhtUGlIb2dOSl9yclo3cHdnWTc1clNwMENGZGo3UVlTc3BnRU5BWm5EZ04zWU9HUnM1d1Q2c3V1am5pcUJjbw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Trump-Xi Summit: Could China help end the war with Iran?"
+            - figure [ref=e557]
+          - generic [ref=e558]:
+            - time [ref=e559]: 2 hours ago
+            - separator [ref=e560]
+            - generic [ref=e561]: By Tanner Stening
+      - generic [ref=e562]:
+        - separator [ref=e564]
+        - generic [ref=e566]:
+          - generic [ref=e567]:
+            - link [ref=e569] [cursor=pointer]:
+              - /url: ./read/CBMigwFBVV95cUxQcHNWZnBXNXc2UUJDdUk0bFJSQWZqTHVjVklXcVBZZnhMVU9UMUZEcGdfOXp1STA5UlNkZnRET2Y2NU9OLVBUUGgxY19RVVVJMkMwbm5zSUYzYW1IZ0ZuaUQ0MWIzbnBERlhjT1pZRDh1ZWh0YTRuZ0RqeEF5MjVJMTNMZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e571]:
+              - generic [ref=e572]:
+                - generic [ref=e575]: The New York Times
+                - generic [ref=e579]:
+                  - generic:
+                    - button "More - With Trump in China, Mideast War Simmers Without End in Sight" [ref=e580] [cursor=pointer]:
+                      - img [ref=e582]
+                    - tooltip [ref=e584]: More
+              - link "With Trump in China, Mideast War Simmers Without End in Sight - The New York Times - 9 hours ago - By Aaron Boxerman" [ref=e585] [cursor=pointer]:
+                - /url: ./read/CBMigwFBVV95cUxQcHNWZnBXNXc2UUJDdUk0bFJSQWZqTHVjVklXcVBZZnhMVU9UMUZEcGdfOXp1STA5UlNkZnRET2Y2NU9OLVBUUGgxY19RVVVJMkMwbm5zSUYzYW1IZ0ZuaUQ0MWIzbnBERlhjT1pZRDh1ZWh0YTRuZ0RqeEF5MjVJMTNMZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: With Trump in China, Mideast War Simmers Without End in Sight
+            - figure [ref=e586]
+          - generic [ref=e587]:
+            - time [ref=e588]: 9 hours ago
+            - separator [ref=e589]
+            - generic [ref=e590]: By Aaron Boxerman
+      - generic [ref=e591]:
+        - separator [ref=e593]
+        - generic [ref=e595]:
+          - generic [ref=e596]:
+            - link [ref=e598] [cursor=pointer]:
+              - /url: ./read/CBMisAFBVV95cUxPbDlGVmdaU2drWnFyMS1xYTd5QWh1Y3hvbTNGZ3JIb2RjbGNsUEtEZ2x4ZEd0TGR0cFp0cDRzY1EtV2hheEpFU3RieEl2Wk1OS3VvckNsLW1RX2NSSkFPU0ItYmZHR09TRUx0YzE2eXBSZ0VBSDJZQXNZanZpWnlXbkUydjNUeHZLYnlwM243WW1HbHRwN1B1S2duaEllWWQ2S3g1c0VoMU5pM1E4eVlYONIBtgFBVV95cUxOTjF5cXlhZldlU01nRGJlUlZIMldxWFdVWGtGMTlxTHI5SkhiaFpIbUV1bHVQaEw0VDFaMnQ0ZS1YNlRONDBoVXNjQzBDV3ZVN3gzS01TY2NHQXFFZkZwN0szX1ViV2RmQ3lBcndpMDl4dFhiTVc1aG9xejBvbEV4MHU3RVpibXNyZWgyRW9ON3pnZ1JfTjJXVVo1MWRKcVBVSEdPdWI0dmtMUThwSDNlNFVKaEpkZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e600]:
+              - generic [ref=e601]:
+                - generic [ref=e604]: Al Jazeera
+                - generic [ref=e608]:
+                  - generic:
+                    - 'button "More - Iran war: What’s happening on day 74 as Tehran says ready for ‘aggression’" [ref=e609] [cursor=pointer]':
+                      - img [ref=e611]
+                    - tooltip [ref=e613]: More
+              - 'link "Iran war: What’s happening on day 74 as Tehran says ready for ‘aggression’ - Al Jazeera - 14 hours ago - By Elizabeth Melimopoulos" [ref=e614] [cursor=pointer]':
+                - /url: ./read/CBMisAFBVV95cUxPbDlGVmdaU2drWnFyMS1xYTd5QWh1Y3hvbTNGZ3JIb2RjbGNsUEtEZ2x4ZEd0TGR0cFp0cDRzY1EtV2hheEpFU3RieEl2Wk1OS3VvckNsLW1RX2NSSkFPU0ItYmZHR09TRUx0YzE2eXBSZ0VBSDJZQXNZanZpWnlXbkUydjNUeHZLYnlwM243WW1HbHRwN1B1S2duaEllWWQ2S3g1c0VoMU5pM1E4eVlYONIBtgFBVV95cUxOTjF5cXlhZldlU01nRGJlUlZIMldxWFdVWGtGMTlxTHI5SkhiaFpIbUV1bHVQaEw0VDFaMnQ0ZS1YNlRONDBoVXNjQzBDV3ZVN3gzS01TY2NHQXFFZkZwN0szX1ViV2RmQ3lBcndpMDl4dFhiTVc1aG9xejBvbEV4MHU3RVpibXNyZWgyRW9ON3pnZ1JfTjJXVVo1MWRKcVBVSEdPdWI0dmtMUThwSDNlNFVKaEpkZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran war: What’s happening on day 74 as Tehran says ready for ‘aggression’"
+            - figure [ref=e615]
+          - generic [ref=e616]:
+            - time [ref=e617]: 14 hours ago
+            - separator [ref=e618]
+            - generic [ref=e619]: By Elizabeth Melimopoulos
+      - generic [ref=e620]:
+        - separator [ref=e622]
+        - generic [ref=e624]:
+          - generic [ref=e625]:
+            - link [ref=e627] [cursor=pointer]:
+              - /url: ./read/CBMiowFBVV95cUxNbzdXTGsxTklkQWsxeEEzWDdITnFIVVR5M1pUYWFYblVlNHlKVTBYSzFZN0lwZmxaaU4zNGg5OENyWjI2YTlJcG5CWnNtV3FZUEw0aHJtSS1DR3MtNW9JT192NThUdkhUSlRxdjhKTXM4Z2o3RUJQRW14ejhXNEFtNW42ZHdMNjdnV29xbnpra1MxZ3JibWROVlpjZTM0cDVVRTJn0gGoAUFVX3lxTE9KSVhPTVVwc3hWZ0dmYnJRX056SzNqNHNXT1A4eFZPVy00U19IQzBhZmJUMjZXMmFuS254TWcxVENOempKUi1YS1E1NFlkbklLNXZKTFF2TzdJWmhUYXY3RVBPLVBpTm1mX2J0Vk9QR29DdkdvaXVITW16XzZaXzNCRFRKZHRlYW14cUtDS3dKN2k2UGVpdVU3YmQzT095UDJ4Z2tfRGZCZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e629]:
+              - generic [ref=e630]:
+                - generic [ref=e633]: Al Jazeera
+                - generic [ref=e637]:
+                  - generic:
+                    - button "More - Trump faces slew of ‘bad options’ on Iran as diplomacy falters" [ref=e638] [cursor=pointer]:
+                      - img [ref=e640]
+                    - tooltip [ref=e642]: More
+              - link "Trump faces slew of ‘bad options’ on Iran as diplomacy falters - Al Jazeera - 10 hours ago - By Virginia Pietromarchi" [ref=e643] [cursor=pointer]:
+                - /url: ./read/CBMiowFBVV95cUxNbzdXTGsxTklkQWsxeEEzWDdITnFIVVR5M1pUYWFYblVlNHlKVTBYSzFZN0lwZmxaaU4zNGg5OENyWjI2YTlJcG5CWnNtV3FZUEw0aHJtSS1DR3MtNW9JT192NThUdkhUSlRxdjhKTXM4Z2o3RUJQRW14ejhXNEFtNW42ZHdMNjdnV29xbnpra1MxZ3JibWROVlpjZTM0cDVVRTJn0gGoAUFVX3lxTE9KSVhPTVVwc3hWZ0dmYnJRX056SzNqNHNXT1A4eFZPVy00U19IQzBhZmJUMjZXMmFuS254TWcxVENOempKUi1YS1E1NFlkbklLNXZKTFF2TzdJWmhUYXY3RVBPLVBpTm1mX2J0Vk9QR29DdkdvaXVITW16XzZaXzNCRFRKZHRlYW14cUtDS3dKN2k2UGVpdVU3YmQzT095UDJ4Z2tfRGZCZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump faces slew of ‘bad options’ on Iran as diplomacy falters
+            - figure [ref=e644]
+          - generic [ref=e645]:
+            - time [ref=e646]: 10 hours ago
+            - separator [ref=e647]
+            - generic [ref=e648]: By Virginia Pietromarchi
+      - generic [ref=e649]:
+        - separator [ref=e651]
+        - generic [ref=e653]:
+          - generic [ref=e654]:
+            - link [ref=e656] [cursor=pointer]:
+              - /url: ./read/CBMifkFVX3lxTE9ld1BacjBXOENIRnpmWjg5M2xqODVXLXRCU0dvZENCN2QwODdPUXhWVzFhWkxDNVg0RFd4LVRrT25QT3hxaUFWMWlDTnkwanRZUFBfU1dnenV3dFR5MlFaQ1ZuQ01YOE9pWHJWdXZPckMzQXNwd2pyU2FNeHZXZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e658]:
+              - generic [ref=e659]:
+                - generic [ref=e662]: The New York Times
+                - generic [ref=e666]:
+                  - generic:
+                    - button "More - Senate Again Rejects Bid to End Iran War, but G.O.P. Opposition Grows" [ref=e667] [cursor=pointer]:
+                      - img [ref=e669]
+                    - tooltip [ref=e671]: More
+              - link "Senate Again Rejects Bid to End Iran War, but G.O.P. Opposition Grows - The New York Times - 5 hours ago - By Megan Mineiro" [ref=e672] [cursor=pointer]:
+                - /url: ./read/CBMifkFVX3lxTE9ld1BacjBXOENIRnpmWjg5M2xqODVXLXRCU0dvZENCN2QwODdPUXhWVzFhWkxDNVg0RFd4LVRrT25QT3hxaUFWMWlDTnkwanRZUFBfU1dnenV3dFR5MlFaQ1ZuQ01YOE9pWHJWdXZPckMzQXNwd2pyU2FNeHZXZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Senate Again Rejects Bid to End Iran War, but G.O.P. Opposition Grows
+            - figure [ref=e673]
+          - generic [ref=e674]:
+            - time [ref=e675]: 5 hours ago
+            - separator [ref=e676]
+            - generic [ref=e677]: By Megan Mineiro
+      - generic [ref=e678]:
+        - separator [ref=e680]
+        - generic [ref=e682]:
+          - generic [ref=e683]:
+            - link [ref=e685] [cursor=pointer]:
+              - /url: ./read/CBMisgFBVV95cUxOdVdPOTlHUWZ3bHduLUFNbHZ6S0JUYy0yRHBzbEZRUWxVQWRGNjVZU2JPN2t6MXNHdkFfUTdUOXl0RjZxVjUweFhjR2EyQ2xZX2lLblVqM3Zfc1YzMi1LYm0yM1otekNWNi0wLUhrc2JjYmMzdnFJbTJhYVprQ3Y5cHdnTkJNbTh3RUNfZVZxbUhxcW9TTC1ZX3B6NFhQLVRQSmlvWnd3VEZnYXVDRUNGYkFR0gG3AUFVX3lxTFAzOXo1OGFRVkxvaWx5Q0hGdEpMZk5FOVFBazRPTmNpVzRRc1BIUDFpOC1lMmJBVGJZU1ZNbXFmd0VIalZCSlF4UjFqSmdBZkE1S1E0dm11M084ZktVRE0xd3dFcVJ3Y05qZ3g5X1FRRGlfLWVtMGI5ZFo0TkZzMG9CZWJPYUxqblF3eGhLdGdLRmpCYnRNNGdwVm1VemZnRHZ6aTNLYkNBZkVHNlEtSm9NTVFDd3lzQQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e687]:
+              - generic [ref=e688]:
+                - generic [ref=e691]: Al Jazeera
+                - generic [ref=e695]:
+                  - generic:
+                    - 'button "More - Iran war day 75: Trump-Xi talks loom in Beijing as tensions rise in Gulf" [ref=e696] [cursor=pointer]':
+                      - img [ref=e698]
+                    - tooltip [ref=e700]: More
+              - 'link "Iran war day 75: Trump-Xi talks loom in Beijing as tensions rise in Gulf - Al Jazeera - 14 hours ago - By Elizabeth Melimopoulos" [ref=e701] [cursor=pointer]':
+                - /url: ./read/CBMisgFBVV95cUxOdVdPOTlHUWZ3bHduLUFNbHZ6S0JUYy0yRHBzbEZRUWxVQWRGNjVZU2JPN2t6MXNHdkFfUTdUOXl0RjZxVjUweFhjR2EyQ2xZX2lLblVqM3Zfc1YzMi1LYm0yM1otekNWNi0wLUhrc2JjYmMzdnFJbTJhYVprQ3Y5cHdnTkJNbTh3RUNfZVZxbUhxcW9TTC1ZX3B6NFhQLVRQSmlvWnd3VEZnYXVDRUNGYkFR0gG3AUFVX3lxTFAzOXo1OGFRVkxvaWx5Q0hGdEpMZk5FOVFBazRPTmNpVzRRc1BIUDFpOC1lMmJBVGJZU1ZNbXFmd0VIalZCSlF4UjFqSmdBZkE1S1E0dm11M084ZktVRE0xd3dFcVJ3Y05qZ3g5X1FRRGlfLWVtMGI5ZFo0TkZzMG9CZWJPYUxqblF3eGhLdGdLRmpCYnRNNGdwVm1VemZnRHZ6aTNLYkNBZkVHNlEtSm9NTVFDd3lzQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran war day 75: Trump-Xi talks loom in Beijing as tensions rise in Gulf"
+            - figure [ref=e702]
+          - generic [ref=e703]:
+            - time [ref=e704]: 14 hours ago
+            - separator [ref=e705]
+            - generic [ref=e706]: By Elizabeth Melimopoulos
+      - generic [ref=e707]:
+        - separator [ref=e709]
+        - generic [ref=e711]:
+          - generic [ref=e712]:
+            - link [ref=e714] [cursor=pointer]:
+              - /url: ./read/CBMiswFBVV95cUxPQy10Y2x2TTNhWjdYS0ZmQllIUWtoNUlJVnpVY21RVGp4U1ZYZnpuY3R0SnJEM1lyYi1wc0JIampFa0lEQWNZY2RNM2ozZGtULV9oZWU4SjJnY1JSUUpOdkxmeEZWOGJUMFhtUmNMbkVPNGlYU3o1LTViRTZ2WF91eUxoYWZ6RnBMeWpzbWx6TFM0SUpRMWU0emF6VmNnREMxRGtSYUJPR3ZFMVhNaW5DSVU2Y9IBuAFBVV95cUxNanBEN0hRYkJwb2pCTEtHR3FfTVUzQ0NEZTcxVVR2Z0xxSWdqenFrTUEyWFR2VkxabjlHRGN0ZkhDOTQ2MHRJaVBWX2l5QnJHWHJDQ20wYnl4aEpfV1dWdGs5dzJyNGFqT2ZnemN4VG1yeVpoMkx0cmpDVGZqSEJmUy1xWURIWDBXSEI3djhxblh3Y09Ea0dzSzY5YXItRHAwSGdmU1pxZFJMREVET2FZNF9qMkNkcTBz?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e716]:
+              - generic [ref=e717]:
+                - generic [ref=e720]: Al Jazeera
+                - generic [ref=e724]:
+                  - generic:
+                    - button "More - Three Republicans break ranks, but Senate fails to curb Trump’s war powers" [ref=e725] [cursor=pointer]:
+                      - img [ref=e727]
+                    - tooltip [ref=e729]: More
+              - link "Three Republicans break ranks, but Senate fails to curb Trump’s war powers - Al Jazeera - 2 hours ago" [ref=e730] [cursor=pointer]:
+                - /url: ./read/CBMiswFBVV95cUxPQy10Y2x2TTNhWjdYS0ZmQllIUWtoNUlJVnpVY21RVGp4U1ZYZnpuY3R0SnJEM1lyYi1wc0JIampFa0lEQWNZY2RNM2ozZGtULV9oZWU4SjJnY1JSUUpOdkxmeEZWOGJUMFhtUmNMbkVPNGlYU3o1LTViRTZ2WF91eUxoYWZ6RnBMeWpzbWx6TFM0SUpRMWU0emF6VmNnREMxRGtSYUJPR3ZFMVhNaW5DSVU2Y9IBuAFBVV95cUxNanBEN0hRYkJwb2pCTEtHR3FfTVUzQ0NEZTcxVVR2Z0xxSWdqenFrTUEyWFR2VkxabjlHRGN0ZkhDOTQ2MHRJaVBWX2l5QnJHWHJDQ20wYnl4aEpfV1dWdGs5dzJyNGFqT2ZnemN4VG1yeVpoMkx0cmpDVGZqSEJmUy1xWURIWDBXSEI3djhxblh3Y09Ea0dzSzY5YXItRHAwSGdmU1pxZFJMREVET2FZNF9qMkNkcTBz?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Three Republicans break ranks, but Senate fails to curb Trump’s war powers
+            - figure [ref=e731]
+          - time [ref=e733]: 2 hours ago
+      - generic [ref=e734]:
+        - separator [ref=e736]
+        - generic [ref=e738]:
+          - generic [ref=e739]:
+            - link [ref=e741] [cursor=pointer]:
+              - /url: ./read/CBMidkFVX3lxTFBsaDhvV2VlZnF4V2l5UTlPWE9qZzkyM3dPWndXSnd4NEVKSXlaVFdRczBlZDFsdFI5dndsQm9SSEx2ZHE5c0Foa1RHZmtfQk1WajhQdjB4VUxUX1dNXzBNd3JfVEMwYk1fMjNEdEtyRkhFS2lxU3c?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e743]:
+              - generic [ref=e744]:
+                - generic [ref=e747]: The New York Times
+                - generic [ref=e751]:
+                  - generic:
+                    - button "More - Trump Again Shifts U.S. Focus on Strait, Pausing Day-Old Escort Mission" [ref=e752] [cursor=pointer]:
+                      - img [ref=e754]
+                    - tooltip [ref=e756]: More
+              - link "Trump Again Shifts U.S. Focus on Strait, Pausing Day-Old Escort Mission - The New York Times - 3 days ago - By Erica L. Green, David E. Sanger & Peter Eavis" [ref=e757] [cursor=pointer]:
+                - /url: ./read/CBMidkFVX3lxTFBsaDhvV2VlZnF4V2l5UTlPWE9qZzkyM3dPWndXSnd4NEVKSXlaVFdRczBlZDFsdFI5dndsQm9SSEx2ZHE5c0Foa1RHZmtfQk1WajhQdjB4VUxUX1dNXzBNd3JfVEMwYk1fMjNEdEtyRkhFS2lxU3c?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump Again Shifts U.S. Focus on Strait, Pausing Day-Old Escort Mission
+            - figure [ref=e758]
+          - generic [ref=e759]:
+            - time [ref=e760]: 3 days ago
+            - separator [ref=e761]
+            - generic [ref=e762]: By Erica L. Green, David E. Sanger & Peter Eavis
+      - generic [ref=e763]:
+        - separator [ref=e765]
+        - generic [ref=e767]:
+          - generic [ref=e768]:
+            - link [ref=e770] [cursor=pointer]:
+              - /url: ./read/CBMiswFBVV95cUxNeWhzNXJJbmtpX1FnS0dyVjdDZ0xIOXc1VTk3TUFLQXpfY0RKVkltdXpIUkQ4YmctTmZBeUpHdTJJNkdHNDB2YXNhT2c0Nld5UHRHRDl5ZVd2QWl4V205ZVVIM2RMa0o0RE5MY1ZHX0hHSVJPRnpnakxMdkZkb0VzeXM4T1VRTjRRQnFLOGxHT2hjeFo1OXR4Q0ZVQzRvUTlUeVJjaGZ3YWN3Z2JCemlyTVh6MNIBuAFBVV95cUxQUzgwdi0tNkh2c21EcnAtQjhTMFdsTkcxMGJ3ZTR4ZjY3Xzl0N19UNVZON1NBRXB5QkZ2blowWmZlWFNCbVBpMUhEc0R0VWc0dGJ2WWg0R3JlSG1kT0lyU0paOXQ4ZVBzNlFnYzN5bjRXazhKb2NpSlI5ZG9MU3laUExHbnRNOTVhWEpHb1I4bEZQZWd6YUJGYmZMLVVtS1hDS3JIQ3FDRUR5bHBMWnNNX1FrY21ZRTVt?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e772]:
+              - generic [ref=e773]:
+                - generic [ref=e776]: Al Jazeera
+                - generic [ref=e780]:
+                  - generic:
+                    - button "More - UAE denies Netanyahu visited in ‘secret’ during US-Israel war on Iran" [ref=e781] [cursor=pointer]:
+                      - img [ref=e783]
+                    - tooltip [ref=e785]: More
+              - link "UAE denies Netanyahu visited in ‘secret’ during US-Israel war on Iran - Al Jazeera - 1 hour ago" [ref=e786] [cursor=pointer]:
+                - /url: ./read/CBMiswFBVV95cUxNeWhzNXJJbmtpX1FnS0dyVjdDZ0xIOXc1VTk3TUFLQXpfY0RKVkltdXpIUkQ4YmctTmZBeUpHdTJJNkdHNDB2YXNhT2c0Nld5UHRHRDl5ZVd2QWl4V205ZVVIM2RMa0o0RE5MY1ZHX0hHSVJPRnpnakxMdkZkb0VzeXM4T1VRTjRRQnFLOGxHT2hjeFo1OXR4Q0ZVQzRvUTlUeVJjaGZ3YWN3Z2JCemlyTVh6MNIBuAFBVV95cUxQUzgwdi0tNkh2c21EcnAtQjhTMFdsTkcxMGJ3ZTR4ZjY3Xzl0N19UNVZON1NBRXB5QkZ2blowWmZlWFNCbVBpMUhEc0R0VWc0dGJ2WWg0R3JlSG1kT0lyU0paOXQ4ZVBzNlFnYzN5bjRXazhKb2NpSlI5ZG9MU3laUExHbnRNOTVhWEpHb1I4bEZQZWd6YUJGYmZMLVVtS1hDS3JIQ3FDRUR5bHBMWnNNX1FrY21ZRTVt?hl=en-US&gl=US&ceid=US%3Aen
+                - text: UAE denies Netanyahu visited in ‘secret’ during US-Israel war on Iran
+            - figure [ref=e787]
+          - time [ref=e789]: 1 hour ago
+      - generic [ref=e790]:
+        - separator [ref=e792]
+        - generic [ref=e794]:
+          - generic [ref=e795]:
+            - link [ref=e797] [cursor=pointer]:
+              - /url: ./read/CBMilwFBVV95cUxOVHIyMlF1Rk1fUk9rY3JiNVh0LUVBUlhlX0dtQk5OSjUwcVFPVXJUbWdSRkpwa25iZ1lRSVcxbFNraGM2RWFsdXJJVEhHeTBPU21WckJFOFdSWHVMZ21pdS1Sc1NiWHZ5TXExWnN2Vy16eUVwcUNsdnZpWUtveUg4eVBrMnNBcjg3QU5sbHY1b2tza21pQkg00gGcAUFVX3lxTE1TT2tpV1BpUTNLMF8tUWMzcnBSWXJaclBnNlhmU2dHSXNpUmxvTzJYSmQzbWRSWDZfM1ZTMUlJdURyVzREb2YwUEFrdWJwUlViSTNDeTU3ZFBrQTNSNlZGWThWcVZWNWZZdnI0b3JOSzdWTzF6SmpjUXRhU3U0REpwRlJvS05aZ1pCWFJER3VyRFNzUGZSWWhkLVBiQQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e799]:
+              - generic [ref=e800]:
+                - generic [ref=e803]: CBS News
+                - generic [ref=e807]:
+                  - generic:
+                    - button "More - Iran threatens to \"teach a lesson\" if U.S. attacks, Trump says ceasefire is \"on life support\"" [ref=e808] [cursor=pointer]:
+                      - img [ref=e810]
+                    - tooltip [ref=e812]: More
+              - link "Iran threatens to \"teach a lesson\" if U.S. attacks, Trump says ceasefire is \"on life support\" - CBS News - 2 days ago - By Tucker Reals & Frank Andrews" [ref=e813] [cursor=pointer]:
+                - /url: ./read/CBMilwFBVV95cUxOVHIyMlF1Rk1fUk9rY3JiNVh0LUVBUlhlX0dtQk5OSjUwcVFPVXJUbWdSRkpwa25iZ1lRSVcxbFNraGM2RWFsdXJJVEhHeTBPU21WckJFOFdSWHVMZ21pdS1Sc1NiWHZ5TXExWnN2Vy16eUVwcUNsdnZpWUtveUg4eVBrMnNBcjg3QU5sbHY1b2tza21pQkg00gGcAUFVX3lxTE1TT2tpV1BpUTNLMF8tUWMzcnBSWXJaclBnNlhmU2dHSXNpUmxvTzJYSmQzbWRSWDZfM1ZTMUlJdURyVzREb2YwUEFrdWJwUlViSTNDeTU3ZFBrQTNSNlZGWThWcVZWNWZZdnI0b3JOSzdWTzF6SmpjUXRhU3U0REpwRlJvS05aZ1pCWFJER3VyRFNzUGZSWWhkLVBiQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran threatens to "teach a lesson" if U.S. attacks, Trump says ceasefire is "on life support"
+            - figure [ref=e814]
+          - generic [ref=e815]:
+            - time [ref=e816]: 2 days ago
+            - separator [ref=e817]
+            - generic [ref=e818]: By Tucker Reals & Frank Andrews
+      - generic [ref=e819]:
+        - separator [ref=e821]
+        - generic [ref=e823]:
+          - generic [ref=e824]:
+            - link [ref=e826] [cursor=pointer]:
+              - /url: ./read/CBMif0FVX3lxTFB1RWdobm1aLVIwaTlTTzFoMmhVMzIzdDdiX0FJRy1Ud1ZLQmpBTmNidzBOUnlCQzdORFRUTjBDRzl3eWE2dDhfOWFybEZJUGRlcXh5N3ZUMnV0dVpYVDNqRzdzV0REem9CckpYUTZkRjFWQkZmaF96UGZaVEZ6UGc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e828]:
+              - generic [ref=e829]:
+                - generic [ref=e832]: The New York Times
+                - generic [ref=e836]:
+                  - generic:
+                    - button "More - U.S. and Iran Exchange Fire Amid a Declared Truce" [ref=e837] [cursor=pointer]:
+                      - img [ref=e839]
+                    - tooltip [ref=e841]: More
+              - link "U.S. and Iran Exchange Fire Amid a Declared Truce - The New York Times - 3 days ago - By Farnaz Fassihi, Erica L. Green & Michael Crowley" [ref=e842] [cursor=pointer]:
+                - /url: ./read/CBMif0FVX3lxTFB1RWdobm1aLVIwaTlTTzFoMmhVMzIzdDdiX0FJRy1Ud1ZLQmpBTmNidzBOUnlCQzdORFRUTjBDRzl3eWE2dDhfOWFybEZJUGRlcXh5N3ZUMnV0dVpYVDNqRzdzV0REem9CckpYUTZkRjFWQkZmaF96UGZaVEZ6UGc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: U.S. and Iran Exchange Fire Amid a Declared Truce
+          - generic [ref=e843]:
+            - time [ref=e844]: 3 days ago
+            - separator [ref=e845]
+            - generic [ref=e846]: By Farnaz Fassihi, Erica L. Green & Michael Crowley
+      - generic [ref=e847]:
+        - separator [ref=e849]
+        - generic [ref=e851]:
+          - generic [ref=e852]:
+            - link [ref=e854] [cursor=pointer]:
+              - /url: ./read/CBMiggFBVV95cUxNajN3S2dwenYtMnRhNURUTm9PWk4xRUQteFhpSW1qX1RxWUtwMXgtYUxjU2ViYTlzbjlxcGNRbnV6cWVGenU5MGhHQ3hmMzhnMHhhbzRqeS1xSE1rQWp2dmR1RGNGdFdBT2RGajJ2OTQ2OGdMTmhhVFNWOHVGeGtWM19n?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e856]:
+              - generic [ref=e857]:
+                - generic [ref=e860]: The Guardian
+                - generic [ref=e864]:
+                  - generic:
+                    - button "More - Senate fails to curb Trump’s war on Iran even as Republican opposition grows" [ref=e865] [cursor=pointer]:
+                      - img [ref=e867]
+                    - tooltip [ref=e869]: More
+              - link "Senate fails to curb Trump’s war on Iran even as Republican opposition grows - The Guardian - 2 hours ago - By Chris Stein" [ref=e870] [cursor=pointer]:
+                - /url: ./read/CBMiggFBVV95cUxNajN3S2dwenYtMnRhNURUTm9PWk4xRUQteFhpSW1qX1RxWUtwMXgtYUxjU2ViYTlzbjlxcGNRbnV6cWVGenU5MGhHQ3hmMzhnMHhhbzRqeS1xSE1rQWp2dmR1RGNGdFdBT2RGajJ2OTQ2OGdMTmhhVFNWOHVGeGtWM19n?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Senate fails to curb Trump’s war on Iran even as Republican opposition grows
+            - figure [ref=e871]
+          - generic [ref=e872]:
+            - time [ref=e873]: 2 hours ago
+            - separator [ref=e874]
+            - generic [ref=e875]: By Chris Stein
+      - generic [ref=e876]:
+        - separator [ref=e878]
+        - generic [ref=e880]:
+          - generic [ref=e881]:
+            - link [ref=e883] [cursor=pointer]:
+              - /url: ./read/CBMidkFVX3lxTE1BWHNfdjVuNEI0dW5XU0ZtbjIyMEFwTjFlYzhVTjU1amdvT1dnbDNvQkZicWMyTi1YdkNibmtZZlBwVk5KV1ZHdXV1N3RZRTA2NlExdUZMc0ZRWUxCbjlfTXQtbXJNamo4azh0Y1lHZC1zaG0wNVE?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e885]:
+              - generic [ref=e886]:
+                - generic [ref=e889]: The New York Times
+                - generic [ref=e893]:
+                  - generic:
+                    - 'button "More - Iran War Updates: Long-Term Energy Crisis Looms as Trump Says Truce Is on ‘Life Support’" [ref=e894] [cursor=pointer]':
+                      - img [ref=e896]
+                    - tooltip [ref=e898]: More
+              - 'link "Iran War Updates: Long-Term Energy Crisis Looms as Trump Says Truce Is on ‘Life Support’ - The New York Times - 2 days ago - By Aaron Boxerman, Leo Sands & Shawn McCreesh" [ref=e899] [cursor=pointer]':
+                - /url: ./read/CBMidkFVX3lxTE1BWHNfdjVuNEI0dW5XU0ZtbjIyMEFwTjFlYzhVTjU1amdvT1dnbDNvQkZicWMyTi1YdkNibmtZZlBwVk5KV1ZHdXV1N3RZRTA2NlExdUZMc0ZRWUxCbjlfTXQtbXJNamo4azh0Y1lHZC1zaG0wNVE?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran War Updates: Long-Term Energy Crisis Looms as Trump Says Truce Is on ‘Life Support’"
+            - figure [ref=e900]
+          - generic [ref=e901]:
+            - time [ref=e902]: 2 days ago
+            - separator [ref=e903]
+            - generic [ref=e904]: By Aaron Boxerman, Leo Sands & Shawn McCreesh
+      - generic [ref=e905]:
+        - separator [ref=e907]
+        - generic [ref=e909]:
+          - generic [ref=e910]:
+            - link [ref=e912] [cursor=pointer]:
+              - /url: ./read/CBMilAFBVV95cUxPSnBhRGxZb3RaRDJBRVJRRnEwRFFubkt0VG9hc2RFVGU1S0VaUEtpUmFTTEhFeHVRWXNRZHBrMWNnUjFULUNKYWgwX0NMQ1N4S3JYbXRoYl9wSFhfazBNMDNZOEVKeTNqNFlJMmM1NGlvZUt1VnpmZjQ3blVSU2F4WTdYTElTeFdFVWlETTJzX0VPeUpo?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e914]:
+              - generic [ref=e915]:
+                - generic [ref=e918]: Time Magazine
+                - generic [ref=e922]:
+                  - generic:
+                    - button "More - Trump Says Cease-Fire With Iran on 'Life Support' After Rejecting Tehran’s Response" [ref=e923] [cursor=pointer]:
+                      - img [ref=e925]
+                    - tooltip [ref=e927]: More
+              - link "Trump Says Cease-Fire With Iran on 'Life Support' After Rejecting Tehran’s Response - Time Magazine - 2 days ago - By Miranda Jeyaretnam" [ref=e928] [cursor=pointer]:
+                - /url: ./read/CBMilAFBVV95cUxPSnBhRGxZb3RaRDJBRVJRRnEwRFFubkt0VG9hc2RFVGU1S0VaUEtpUmFTTEhFeHVRWXNRZHBrMWNnUjFULUNKYWgwX0NMQ1N4S3JYbXRoYl9wSFhfazBNMDNZOEVKeTNqNFlJMmM1NGlvZUt1VnpmZjQ3blVSU2F4WTdYTElTeFdFVWlETTJzX0VPeUpo?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump Says Cease-Fire With Iran on 'Life Support' After Rejecting Tehran’s Response
+            - figure [ref=e929]
+          - generic [ref=e930]:
+            - time [ref=e931]: 2 days ago
+            - separator [ref=e932]
+            - generic [ref=e933]: By Miranda Jeyaretnam
+      - generic [ref=e934]:
+        - separator [ref=e936]
+        - generic [ref=e938]:
+          - generic [ref=e939]:
+            - link [ref=e941] [cursor=pointer]:
+              - /url: ./read/CBMi1AFBVV95cUxOSGtuZlQ5NWdqWno2UWVJaHFHWUFWdHJiSXpudkpOc2VzX3EzOFdUSmNkREkwVk5LZDBCeEd1ZHlyemk3Nk1adWxWbUpQUG1Fa18yWUhuOEIwdXl4UzZhMW41eE05OTcyLU1KNHN3MTNVa2gwYTBTZ3BxcE90c0Zqc1NwODdCekRRTlVnTk9ySEh3QjliTU1FdDBtRDRRM1p0Rk53Z2RVcWs3Z1RRdThYQ0tkMm5wUlBhUTg2dm5fRi1EUzFVZEhxTGlrb2p1dC1RTERVbw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e943]:
+              - generic [ref=e944]:
+                - generic [ref=e947]: NDTV
+                - generic [ref=e951]:
+                  - generic:
+                    - button "More - Iran's Missiles Still Flying, So Is Hormuz Threat. US May Be Running Out" [ref=e952] [cursor=pointer]:
+                      - img [ref=e954]
+                    - tooltip [ref=e956]: More
+              - link "Iran's Missiles Still Flying, So Is Hormuz Threat. US May Be Running Out - NDTV - 9 hours ago - By chandrashekar srinivasan" [ref=e957] [cursor=pointer]:
+                - /url: ./read/CBMi1AFBVV95cUxOSGtuZlQ5NWdqWno2UWVJaHFHWUFWdHJiSXpudkpOc2VzX3EzOFdUSmNkREkwVk5LZDBCeEd1ZHlyemk3Nk1adWxWbUpQUG1Fa18yWUhuOEIwdXl4UzZhMW41eE05OTcyLU1KNHN3MTNVa2gwYTBTZ3BxcE90c0Zqc1NwODdCekRRTlVnTk9ySEh3QjliTU1FdDBtRDRRM1p0Rk53Z2RVcWs3Z1RRdThYQ0tkMm5wUlBhUTg2dm5fRi1EUzFVZEhxTGlrb2p1dC1RTERVbw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran's Missiles Still Flying, So Is Hormuz Threat. US May Be Running Out
+            - figure [ref=e958]
+          - generic [ref=e959]:
+            - time [ref=e960]: 9 hours ago
+            - separator [ref=e961]
+            - generic [ref=e962]: By chandrashekar srinivasan
+      - generic [ref=e963]:
+        - separator [ref=e965]
+        - generic [ref=e967]:
+          - generic [ref=e968]:
+            - link [ref=e970] [cursor=pointer]:
+              - /url: ./read/CBMifEFVX3lxTFBMMGpLR1A2ekp4RjhKUkRoYXNWRmFMLXQ0WTItd3o5NlJkUGREeW51RjRpVHF2d21xNVVLM3FzR0U1b0dxNU1CX2hwakRHM202R0Vsc2JLVzZhU1N4d1RTOVlzeGNxRGE5ZDYxTUVLOU9mSUZhdnFuVk56VHc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e972]:
+              - generic [ref=e973]:
+                - generic [ref=e976]: The New York Times
+                - generic [ref=e980]:
+                  - generic:
+                    - button "More - For Trump, the Iran War Looms Over China Summit" [ref=e981] [cursor=pointer]:
+                      - img [ref=e983]
+                    - tooltip [ref=e985]: More
+              - link "For Trump, the Iran War Looms Over China Summit - The New York Times - 5 hours ago - By Anton Troianovski" [ref=e986] [cursor=pointer]:
+                - /url: ./read/CBMifEFVX3lxTFBMMGpLR1A2ekp4RjhKUkRoYXNWRmFMLXQ0WTItd3o5NlJkUGREeW51RjRpVHF2d21xNVVLM3FzR0U1b0dxNU1CX2hwakRHM202R0Vsc2JLVzZhU1N4d1RTOVlzeGNxRGE5ZDYxTUVLOU9mSUZhdnFuVk56VHc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: For Trump, the Iran War Looms Over China Summit
+            - figure [ref=e987]
+          - generic [ref=e988]:
+            - time [ref=e989]: 5 hours ago
+            - separator [ref=e990]
+            - generic [ref=e991]: By Anton Troianovski
+      - generic [ref=e992]:
+        - separator [ref=e994]
+        - generic [ref=e996]:
+          - generic [ref=e997]:
+            - link [ref=e999] [cursor=pointer]:
+              - /url: ./read/CBMinAFBVV95cUxNVHhHazZ0YktlNTZJSWRFUjNtSXR1ZHp6SE9RYWJndFlyT3VoV1p5RDZQU3ppMWtDX1h4MzRvZGtfOUttSG5xWnNvT1dXUDBlZExFUWYyaDYyRWxoWUh0Tmx4SFVoMThxTEtweUplX0t6d1hjVi1Kb0YzQklwbTU4cUIzSGppeHk1akpINFNxVkJIR3BuT01GbXNjX2s?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1001]:
+              - generic [ref=e1002]:
+                - generic [ref=e1005]: Reuters
+                - generic [ref=e1009]:
+                  - generic:
+                    - button "More - Iran war looms over Trump's China visit, shifts alliances" [ref=e1010] [cursor=pointer]:
+                      - img [ref=e1012]
+                    - tooltip [ref=e1014]: More
+              - link "Iran war looms over Trump's China visit, shifts alliances - Reuters - 33 minutes ago - By Timour Azhari, Andrea Shalal & Emily Rose" [ref=e1015] [cursor=pointer]:
+                - /url: ./read/CBMinAFBVV95cUxNVHhHazZ0YktlNTZJSWRFUjNtSXR1ZHp6SE9RYWJndFlyT3VoV1p5RDZQU3ppMWtDX1h4MzRvZGtfOUttSG5xWnNvT1dXUDBlZExFUWYyaDYyRWxoWUh0Tmx4SFVoMThxTEtweUplX0t6d1hjVi1Kb0YzQklwbTU4cUIzSGppeHk1akpINFNxVkJIR3BuT01GbXNjX2s?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran war looms over Trump's China visit, shifts alliances
+            - figure [ref=e1016]
+          - generic [ref=e1017]:
+            - time [ref=e1018]: 33 minutes ago
+            - separator [ref=e1019]
+            - generic [ref=e1020]: By Timour Azhari, Andrea Shalal & Emily Rose
+      - generic [ref=e1021]:
+        - separator [ref=e1023]
+        - generic [ref=e1025]:
+          - generic [ref=e1026]:
+            - link [ref=e1028] [cursor=pointer]:
+              - /url: ./read/CBMiiAFBVV95cUxQYUlKS2loaWFDU2M5dk02SzBIS1ZYWUhkRUhJVmo2S3ZnSmJSRG40ZUVvdzRfcG4zQjNsWGpzR0NXSGhNVzFHTUZMSEVDNWs3WktEanZkdFJzc0ZDTW91OVdlQXRGRHNPRjNfTTJfOHFOVEdBX3JGYWNNSFA4RjMwXzNmY1BablEx?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1030]:
+              - generic [ref=e1031]:
+                - generic [ref=e1034]: The New York Times
+                - generic [ref=e1038]:
+                  - generic:
+                    - button "More - Lasting Truce Is Elusive After Week of Traded Attacks" [ref=e1039] [cursor=pointer]:
+                      - img [ref=e1041]
+                    - tooltip [ref=e1043]: More
+              - link "Lasting Truce Is Elusive After Week of Traded Attacks - The New York Times - 3 days ago - By Ismaeel Naar, Euan Ward & Devon Lum" [ref=e1044] [cursor=pointer]:
+                - /url: ./read/CBMiiAFBVV95cUxQYUlKS2loaWFDU2M5dk02SzBIS1ZYWUhkRUhJVmo2S3ZnSmJSRG40ZUVvdzRfcG4zQjNsWGpzR0NXSGhNVzFHTUZMSEVDNWs3WktEanZkdFJzc0ZDTW91OVdlQXRGRHNPRjNfTTJfOHFOVEdBX3JGYWNNSFA4RjMwXzNmY1BablEx?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Lasting Truce Is Elusive After Week of Traded Attacks
+            - figure [ref=e1045]
+          - generic [ref=e1046]:
+            - time [ref=e1047]: 3 days ago
+            - separator [ref=e1048]
+            - generic [ref=e1049]: By Ismaeel Naar, Euan Ward & Devon Lum
+      - generic [ref=e1050]:
+        - separator [ref=e1052]
+        - generic [ref=e1054]:
+          - generic [ref=e1055]:
+            - link [ref=e1057] [cursor=pointer]:
+              - /url: ./read/CBMiiAFBVV95cUxNT0hLa3NTZE1HbHhqTE5DVGEyTjlodjdDOGpQWFU5QW9QTnVMcUdId3BHaXRUT01GZlNxUUx5aGN2WTBFamNmOUtwYVdPVXFUSWhYcE41aWhtYnU5MXY5QjVXaVo5b0VWdkFlVzloODRnY3FUM1hrUy1WcXE5NkktbXN3MnRYN3R1?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1059]:
+              - generic [ref=e1060]:
+                - generic [ref=e1063]: The New York Times
+                - generic [ref=e1067]:
+                  - generic:
+                    - button "More - U.S. Intelligence Shows Iran Retains Substantial Missile Capabilities" [ref=e1068] [cursor=pointer]:
+                      - img [ref=e1070]
+                    - tooltip [ref=e1072]: More
+              - link "U.S. Intelligence Shows Iran Retains Substantial Missile Capabilities - The New York Times - Yesterday - By Adam Entous, Maggie Haberman & Jonathan Swan" [ref=e1073] [cursor=pointer]:
+                - /url: ./read/CBMiiAFBVV95cUxNT0hLa3NTZE1HbHhqTE5DVGEyTjlodjdDOGpQWFU5QW9QTnVMcUdId3BHaXRUT01GZlNxUUx5aGN2WTBFamNmOUtwYVdPVXFUSWhYcE41aWhtYnU5MXY5QjVXaVo5b0VWdkFlVzloODRnY3FUM1hrUy1WcXE5NkktbXN3MnRYN3R1?hl=en-US&gl=US&ceid=US%3Aen
+                - text: U.S. Intelligence Shows Iran Retains Substantial Missile Capabilities
+            - figure [ref=e1074]
+          - generic [ref=e1075]:
+            - time [ref=e1076]: Yesterday
+            - separator [ref=e1077]
+            - generic [ref=e1078]: By Adam Entous, Maggie Haberman & Jonathan Swan
+      - generic [ref=e1079]:
+        - separator [ref=e1081]
+        - generic [ref=e1083]:
+          - generic [ref=e1084]:
+            - link [ref=e1086] [cursor=pointer]:
+              - /url: ./read/CBMihgFBVV95cUxNNHJ3dHFtSGRlb2RUT1RGenJXbVBySWV4MFpsOVhOcXBvSXRjLTRwUnU4elB6WEJBcXpzWmVTbU9HRHZvb21SNVk1TVQxTWZuUjNkYXNlWXBQYzVldHYzOWFZN3QtV0Y2SGhOSGNWY3ZpblRncXpFLUNoaGJLczQtQnRxVXRiQQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1088]:
+              - generic [ref=e1089]:
+                - generic [ref=e1092]: The New York Times
+                - generic [ref=e1096]:
+                  - generic:
+                    - button "More - Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say" [ref=e1097] [cursor=pointer]:
+                      - img [ref=e1099]
+                    - tooltip [ref=e1101]: More
+              - link "Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say - The New York Times - 3 hours ago - By Julian E. Barnes, Mark Mazzetti & Dustin Volz" [ref=e1102] [cursor=pointer]:
+                - /url: ./read/CBMihgFBVV95cUxNNHJ3dHFtSGRlb2RUT1RGenJXbVBySWV4MFpsOVhOcXBvSXRjLTRwUnU4elB6WEJBcXpzWmVTbU9HRHZvb21SNVk1TVQxTWZuUjNkYXNlWXBQYzVldHYzOWFZN3QtV0Y2SGhOSGNWY3ZpblRncXpFLUNoaGJLczQtQnRxVXRiQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Chinese Firms Plot Secret Arms Sales to Iran, U.S. Officials Say
+            - figure [ref=e1103]
+          - generic [ref=e1104]:
+            - time [ref=e1105]: 3 hours ago
+            - separator [ref=e1106]
+            - generic [ref=e1107]: By Julian E. Barnes, Mark Mazzetti & Dustin Volz
+      - generic [ref=e1108]:
+        - separator [ref=e1110]
+        - generic [ref=e1112]:
+          - generic [ref=e1113]:
+            - link [ref=e1115] [cursor=pointer]:
+              - /url: ./read/CBMivAFBVV95cUxNWFQ4amNBMVZxYWFmOGNWOVNwUEZkTVJnV1RHNkwwdkdZbnVkUHlYSUdyWUNmWld6MXlOdWZSNDFMM2cyN0EyR09jOVFueWg2eV9lcVFEUFpJOWk5aEJKS1F4YUZGZnJmNkxRRTZaVm1BT1gtM2pDZWNuV1c4NXZkWkJHZ05IdUo5Ujl0emxGNUoxNjlvcmwwbThxSkl3V1BWaGZ3bGhfSDZHRGphcmhwS3NNQUZqNkFtcS1SSA?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1117]:
+              - generic [ref=e1118]:
+                - generic [ref=e1121]: Euronews.com
+                - generic [ref=e1125]:
+                  - generic:
+                    - button "More - Iran preparing for renewed war as IRGC stages drills, reports warn" [ref=e1126] [cursor=pointer]:
+                      - img [ref=e1128]
+                    - tooltip [ref=e1130]: More
+              - link "Iran preparing for renewed war as IRGC stages drills, reports warn - Euronews.com - 8 hours ago - By Aleksandar Brezar" [ref=e1131] [cursor=pointer]:
+                - /url: ./read/CBMivAFBVV95cUxNWFQ4amNBMVZxYWFmOGNWOVNwUEZkTVJnV1RHNkwwdkdZbnVkUHlYSUdyWUNmWld6MXlOdWZSNDFMM2cyN0EyR09jOVFueWg2eV9lcVFEUFpJOWk5aEJKS1F4YUZGZnJmNkxRRTZaVm1BT1gtM2pDZWNuV1c4NXZkWkJHZ05IdUo5Ujl0emxGNUoxNjlvcmwwbThxSkl3V1BWaGZ3bGhfSDZHRGphcmhwS3NNQUZqNkFtcS1SSA?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran preparing for renewed war as IRGC stages drills, reports warn
+            - figure [ref=e1132]
+          - generic [ref=e1133]:
+            - time [ref=e1134]: 8 hours ago
+            - separator [ref=e1135]
+            - generic [ref=e1136]: By Aleksandar Brezar
+      - generic [ref=e1137]:
+        - separator [ref=e1139]
+        - generic [ref=e1141]:
+          - generic [ref=e1142]:
+            - link [ref=e1144] [cursor=pointer]:
+              - /url: ./read/CBMipgFBVV95cUxQLTBLWkJ2UDF5NXFlS0MzeEN5eTMtY2ZLQWp0TF8tUGZWZzVLM0NrckdhenJFc1Ezb1l1a2FkdGFHQzZMMG9KY29oUGVxODBNeWV5SWZxYXlrQ1NVZno4WjJmbFJQZHZwVmtwSDlHUlprU1pFNTNDVFVLZUF1dHFjRG52M1VFOC1SLXRuMk0wUmNJV0dVS1NhQWpNdzFLQ0U1WU84bGtR0gGrAUFVX3lxTFBVZGlNbXpMSjRwc2c2NXB2RnBZZU5xWHkwUmFacktOLWI3aTdLYUlxcmVZMDVXOVJKRHZPQzhlNVRrQVBIRnR5dnRURGd3ZUlnY2pOUXVhVlpma3NqeFctRlBxT01nRU55MUNmbzlrdDZZRDJaMjhOaUhGUV9yMGdMbDRGc3Z5bUJidmlZMnRwX0lNWlRmSmg3bHJGbmw5TGNYdWJwY3BNRnNfTQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1146]:
+              - generic [ref=e1147]:
+                - generic [ref=e1150]: Al Jazeera
+                - generic [ref=e1154]:
+                  - generic:
+                    - 'button "More - Trump-Xi summit: China’s help in Iran may require US concessions" [ref=e1155] [cursor=pointer]':
+                      - img [ref=e1157]
+                    - tooltip [ref=e1159]: More
+              - 'link "Trump-Xi summit: China’s help in Iran may require US concessions - Al Jazeera - 4 hours ago - By Ali Harb" [ref=e1160] [cursor=pointer]':
+                - /url: ./read/CBMipgFBVV95cUxQLTBLWkJ2UDF5NXFlS0MzeEN5eTMtY2ZLQWp0TF8tUGZWZzVLM0NrckdhenJFc1Ezb1l1a2FkdGFHQzZMMG9KY29oUGVxODBNeWV5SWZxYXlrQ1NVZno4WjJmbFJQZHZwVmtwSDlHUlprU1pFNTNDVFVLZUF1dHFjRG52M1VFOC1SLXRuMk0wUmNJV0dVS1NhQWpNdzFLQ0U1WU84bGtR0gGrAUFVX3lxTFBVZGlNbXpMSjRwc2c2NXB2RnBZZU5xWHkwUmFacktOLWI3aTdLYUlxcmVZMDVXOVJKRHZPQzhlNVRrQVBIRnR5dnRURGd3ZUlnY2pOUXVhVlpma3NqeFctRlBxT01nRU55MUNmbzlrdDZZRDJaMjhOaUhGUV9yMGdMbDRGc3Z5bUJidmlZMnRwX0lNWlRmSmg3bHJGbmw5TGNYdWJwY3BNRnNfTQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Trump-Xi summit: China’s help in Iran may require US concessions"
+            - figure [ref=e1161]
+          - generic [ref=e1162]:
+            - time [ref=e1163]: 4 hours ago
+            - separator [ref=e1164]
+            - generic [ref=e1165]: By Ali Harb
+      - generic [ref=e1166]:
+        - separator [ref=e1168]
+        - generic [ref=e1170]:
+          - generic [ref=e1171]:
+            - link [ref=e1173] [cursor=pointer]:
+              - /url: ./read/CBMikwFBVV95cUxPcFRzcWVvM0p0c3hJS1h2RlR3V1RvbGNwUS0zRThsZDhoN3E5cVZKREpEc1d2cHhlLVgyZXB1QlpJYXpUZ01ZMTZWNWFEd28yekM5N1N1MFExUERuQ3ZQaXQtaG9WdElicEpZOGFBZkNoUnpaTVU2TkdtMUpRWlJoME5XSFdyNFdCSTcwVlVPY25zSVU?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1175]:
+              - generic [ref=e1176]:
+                - generic [ref=e1179]: Institute for the Study of War
+                - generic [ref=e1183]:
+                  - generic:
+                    - button "More - Iran Update Special Report, May 12, 2026" [ref=e1184] [cursor=pointer]:
+                      - img [ref=e1186]
+                    - tooltip [ref=e1188]: More
+              - link "Iran Update Special Report, May 12, 2026 - Institute for the Study of War - 22 hours ago" [ref=e1189] [cursor=pointer]:
+                - /url: ./read/CBMikwFBVV95cUxPcFRzcWVvM0p0c3hJS1h2RlR3V1RvbGNwUS0zRThsZDhoN3E5cVZKREpEc1d2cHhlLVgyZXB1QlpJYXpUZ01ZMTZWNWFEd28yekM5N1N1MFExUERuQ3ZQaXQtaG9WdElicEpZOGFBZkNoUnpaTVU2TkdtMUpRWlJoME5XSFdyNFdCSTcwVlVPY25zSVU?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran Update Special Report, May 12, 2026
+            - figure [ref=e1190]
+          - time [ref=e1192]: 22 hours ago
+      - generic [ref=e1193]:
+        - separator [ref=e1195]
+        - generic [ref=e1197]:
+          - generic [ref=e1198]:
+            - link [ref=e1200] [cursor=pointer]:
+              - /url: ./read/CBMioAFBVV95cUxPR3VNMmVpbkppOXZjRVZWNk9jTmRhRGhCcW9id1RDbFdNVlJ4N0VtNGx6cXpTVU41VkRvTkJEcEtITzk0RURTbzVoLTluYml0ZngxdFlYTXlaVDZKYjFIaHJQTTJHOHRhdDlBckRTb3JraVlwX0RWWlFnWkN3a3JwWFlJTF9UMG9QaGlLbzUyUXR0YjcyZDc5b2o3aDhmMFBR?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1202]:
+              - generic [ref=e1203]:
+                - generic [ref=e1206]: NBC News
+                - generic [ref=e1210]:
+                  - generic:
+                    - button "More - The war is on hold, but Iran’s internal crackdown is only deepening" [ref=e1211] [cursor=pointer]:
+                      - img [ref=e1213]
+                    - tooltip [ref=e1215]: More
+              - link "The war is on hold, but Iran’s internal crackdown is only deepening - NBC News - 13 hours ago - By Babak Dehghanpisheh" [ref=e1216] [cursor=pointer]:
+                - /url: ./read/CBMioAFBVV95cUxPR3VNMmVpbkppOXZjRVZWNk9jTmRhRGhCcW9id1RDbFdNVlJ4N0VtNGx6cXpTVU41VkRvTkJEcEtITzk0RURTbzVoLTluYml0ZngxdFlYTXlaVDZKYjFIaHJQTTJHOHRhdDlBckRTb3JraVlwX0RWWlFnWkN3a3JwWFlJTF9UMG9QaGlLbzUyUXR0YjcyZDc5b2o3aDhmMFBR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: The war is on hold, but Iran’s internal crackdown is only deepening
+            - figure [ref=e1217]
+          - generic [ref=e1218]:
+            - time [ref=e1219]: 13 hours ago
+            - separator [ref=e1220]
+            - generic [ref=e1221]: By Babak Dehghanpisheh
+      - generic [ref=e1222]:
+        - separator [ref=e1224]
+        - generic [ref=e1226]:
+          - generic [ref=e1227]:
+            - link [ref=e1229] [cursor=pointer]:
+              - /url: ./read/CBMijAFBVV95cUxNVUw2anhGY0VqVlhqVkhtZEhrdjdPbHhNMmotVzc3VjhqejJGeHBfcUZlMFhyT0hBTjFTdGhyU2NEU2ZOVi0xNVFBVWFYU2hUWDhvQ3BfTDU1QmNXZEJ6cFhva1lmUVVEb1R0QjBNSlpJUnV5M3Y3YVVQQlNXY3B6cUstUFNaWU1MbE1pQQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1231]:
+              - generic [ref=e1232]:
+                - generic [ref=e1235]: Time Magazine
+                - generic [ref=e1239]:
+                  - generic:
+                    - button "More - 3 Republicans Join Democrats in Closest Senate Vote Yet to Halt Iran War" [ref=e1240] [cursor=pointer]:
+                      - img [ref=e1242]
+                    - tooltip [ref=e1244]: More
+              - link "3 Republicans Join Democrats in Closest Senate Vote Yet to Halt Iran War - Time Magazine - 4 hours ago - By Nik Popli" [ref=e1245] [cursor=pointer]:
+                - /url: ./read/CBMijAFBVV95cUxNVUw2anhGY0VqVlhqVkhtZEhrdjdPbHhNMmotVzc3VjhqejJGeHBfcUZlMFhyT0hBTjFTdGhyU2NEU2ZOVi0xNVFBVWFYU2hUWDhvQ3BfTDU1QmNXZEJ6cFhva1lmUVVEb1R0QjBNSlpJUnV5M3Y3YVVQQlNXY3B6cUstUFNaWU1MbE1pQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: 3 Republicans Join Democrats in Closest Senate Vote Yet to Halt Iran War
+            - figure [ref=e1246]
+          - generic [ref=e1247]:
+            - time [ref=e1248]: 4 hours ago
+            - separator [ref=e1249]
+            - generic [ref=e1250]: By Nik Popli
+      - generic [ref=e1251]:
+        - separator [ref=e1253]
+        - generic [ref=e1255]:
+          - generic [ref=e1256]:
+            - link [ref=e1258] [cursor=pointer]:
+              - /url: ./read/CBMitwFBVV95cUxNLWpha0NTNlNRLWE1ckVKcjk0VnpEVnZjbW9aSGhMWDBDcXBLMEZrN1BJMTJja2N5RW9mVTAwa2UwWGRpRUdPVGFvbzNWU0hjVGZUZnFBbS1yajdrY0t2MC1yS0RuRF82ZXhtTmJUeTlFdTdNX0pqbzZBQmdTRE54d3kyQWhGMnhFZ0c5dF9MSENFcENuZWFBMG9GSF9wU3VQc2VhNmxvazd0Nmc1TVJvbXBOU054UG_SAbwBQVVfeXFMT1g5TUVRWFQydnBCdnB4WUFGVnVyS0ZiVDZWN2p2QmFraFZHOWZ2QW1KUTNSMmd2MWY1eDdyMlduZ3dMX215M2JDeVp4X1R2Zlg1T3dWOFFGV1pRQlZvb0VPeFpGZEw0SE9fbmU4RVgxZ2NDTDlab0hLbVp2TzNOM21PYTFqUnZKenUwRWluR0hPdEd5N2xXRHFZb2RzaDBoaWlpM3NlREZIUnpxMDBEVDhYUWFJcU9NUm9vSjI?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1260]:
+              - generic [ref=e1261]:
+                - generic [ref=e1264]: Al Jazeera
+                - generic [ref=e1268]:
+                  - generic:
+                    - button "More - Pakistan scrambles to salvage US-Iran diplomacy as ceasefire faces collapse" [ref=e1269] [cursor=pointer]:
+                      - img [ref=e1271]
+                    - tooltip [ref=e1273]: More
+              - link "Pakistan scrambles to salvage US-Iran diplomacy as ceasefire faces collapse - Al Jazeera - 2 days ago" [ref=e1274] [cursor=pointer]:
+                - /url: ./read/CBMitwFBVV95cUxNLWpha0NTNlNRLWE1ckVKcjk0VnpEVnZjbW9aSGhMWDBDcXBLMEZrN1BJMTJja2N5RW9mVTAwa2UwWGRpRUdPVGFvbzNWU0hjVGZUZnFBbS1yajdrY0t2MC1yS0RuRF82ZXhtTmJUeTlFdTdNX0pqbzZBQmdTRE54d3kyQWhGMnhFZ0c5dF9MSENFcENuZWFBMG9GSF9wU3VQc2VhNmxvazd0Nmc1TVJvbXBOU054UG_SAbwBQVVfeXFMT1g5TUVRWFQydnBCdnB4WUFGVnVyS0ZiVDZWN2p2QmFraFZHOWZ2QW1KUTNSMmd2MWY1eDdyMlduZ3dMX215M2JDeVp4X1R2Zlg1T3dWOFFGV1pRQlZvb0VPeFpGZEw0SE9fbmU4RVgxZ2NDTDlab0hLbVp2TzNOM21PYTFqUnZKenUwRWluR0hPdEd5N2xXRHFZb2RzaDBoaWlpM3NlREZIUnpxMDBEVDhYUWFJcU9NUm9vSjI?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Pakistan scrambles to salvage US-Iran diplomacy as ceasefire faces collapse
+            - figure [ref=e1275]
+          - time [ref=e1277]: 2 days ago
+      - generic [ref=e1278]:
+        - separator [ref=e1280]
+        - generic [ref=e1282]:
+          - generic [ref=e1283]:
+            - link [ref=e1285] [cursor=pointer]:
+              - /url: ./read/CBMiwAFBVV95cUxOSGFTbXluTzcyMWpKcjRXTzJGTDRYU29nWGNRdE0wV0VQcGptYWQtQ3pFOW1XYXZWRTdrUndxOHhuai1ZMDctOEFhZEpuTnhlRkl0MWtDZGViRmE5X3NiUVhJS3lSRlRILTZzdVd3WDg5Q0pzZmVTQllFMm5WUS1ySm5HZkdNX0k1T1h4VTNtOGU1TlNqVGdLbm9hMTBFc0MxaGRJT0NZeFllQWNKY2dIRDRtdlZvcll0NjU5b1Z3NmU?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1287]:
+              - generic [ref=e1288]:
+                - generic [ref=e1291]: The Washington Post
+                - generic [ref=e1295]:
+                  - generic:
+                    - button "More - Senate rejects bill to halt Iran war despite lawmakers’ growing frustrations" [ref=e1296] [cursor=pointer]:
+                      - img [ref=e1298]
+                    - tooltip [ref=e1300]: More
+              - link "Senate rejects bill to halt Iran war despite lawmakers’ growing frustrations - The Washington Post - 10 minutes ago - By Noah Robertson" [ref=e1301] [cursor=pointer]:
+                - /url: ./read/CBMiwAFBVV95cUxOSGFTbXluTzcyMWpKcjRXTzJGTDRYU29nWGNRdE0wV0VQcGptYWQtQ3pFOW1XYXZWRTdrUndxOHhuai1ZMDctOEFhZEpuTnhlRkl0MWtDZGViRmE5X3NiUVhJS3lSRlRILTZzdVd3WDg5Q0pzZmVTQllFMm5WUS1ySm5HZkdNX0k1T1h4VTNtOGU1TlNqVGdLbm9hMTBFc0MxaGRJT0NZeFllQWNKY2dIRDRtdlZvcll0NjU5b1Z3NmU?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Senate rejects bill to halt Iran war despite lawmakers’ growing frustrations
+            - figure [ref=e1302]
+          - generic [ref=e1303]:
+            - time [ref=e1304]: 10 minutes ago
+            - separator [ref=e1305]
+            - generic [ref=e1306]: By Noah Robertson
+      - generic [ref=e1307]:
+        - separator [ref=e1309]
+        - generic [ref=e1311]:
+          - generic [ref=e1312]:
+            - link [ref=e1314] [cursor=pointer]:
+              - /url: ./read/CBMihwFBVV95cUxNZU44d1h0cXk5TlRBWVRYUmtIX0NxVlZuUWtyZnVpQk55VzZqbXZjLVpnU201SzNaWUFjeUhJZEVkM01DdTd0U1RQLUNkUk9UeERQbDRieFZxZjZIeXF1Y3RTMXFTb2NXQ2NnUmswLTRqX1lkZ1lvdkVSZWlhSms5Z1FCcHhuSTg?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1316]:
+              - generic [ref=e1317]:
+                - generic [ref=e1320]: The New York Times
+                - generic [ref=e1324]:
+                  - generic:
+                    - button "More - Why the Bombing of Iran Tied the U.S. More Closely to China" [ref=e1325] [cursor=pointer]:
+                      - img [ref=e1327]
+                    - tooltip [ref=e1329]: More
+              - link "Why the Bombing of Iran Tied the U.S. More Closely to China - The New York Times - 5 hours ago - By Ana Claire Swanson & John Ismay" [ref=e1330] [cursor=pointer]:
+                - /url: ./read/CBMihwFBVV95cUxNZU44d1h0cXk5TlRBWVRYUmtIX0NxVlZuUWtyZnVpQk55VzZqbXZjLVpnU201SzNaWUFjeUhJZEVkM01DdTd0U1RQLUNkUk9UeERQbDRieFZxZjZIeXF1Y3RTMXFTb2NXQ2NnUmswLTRqX1lkZ1lvdkVSZWlhSms5Z1FCcHhuSTg?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Why the Bombing of Iran Tied the U.S. More Closely to China
+            - figure [ref=e1331]
+          - generic [ref=e1332]:
+            - time [ref=e1333]: 5 hours ago
+            - separator [ref=e1334]
+            - generic [ref=e1335]: By Ana Claire Swanson & John Ismay
+      - generic [ref=e1336]:
+        - separator [ref=e1338]
+        - generic [ref=e1340]:
+          - generic [ref=e1341]:
+            - link [ref=e1343] [cursor=pointer]:
+              - /url: ./read/CBMiiAFBVV95cUxQbFRSZkRXXzN3bHhCRGxkVjQxSEVCR2c3eHRhVC1saDQ2MU9WSXI4MEZtQllCT0RuX2RFOUxOallRNndvY25FUFg4amRGMWJwSGJmcElQZ0dfZjdIdHVIakxVQlpCZlFScGZNSE5Ndm1kRTVJako5UzZic3lKQzFfQmtBQ0NMWjVh?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1345]:
+              - generic [ref=e1346]:
+                - generic [ref=e1349]: The Guardian
+                - generic [ref=e1353]:
+                  - generic:
+                    - button "More - ‘I don’t think about Americans’ financial situation,’ says Trump amid Iran talks" [ref=e1354] [cursor=pointer]:
+                      - img [ref=e1356]
+                    - tooltip [ref=e1358]: More
+              - link "‘I don’t think about Americans’ financial situation,’ says Trump amid Iran talks - The Guardian - 5 hours ago - By Joseph Gedeon" [ref=e1359] [cursor=pointer]:
+                - /url: ./read/CBMiiAFBVV95cUxQbFRSZkRXXzN3bHhCRGxkVjQxSEVCR2c3eHRhVC1saDQ2MU9WSXI4MEZtQllCT0RuX2RFOUxOallRNndvY25FUFg4amRGMWJwSGJmcElQZ0dfZjdIdHVIakxVQlpCZlFScGZNSE5Ndm1kRTVJako5UzZic3lKQzFfQmtBQ0NMWjVh?hl=en-US&gl=US&ceid=US%3Aen
+                - text: ‘I don’t think about Americans’ financial situation,’ says Trump amid Iran talks
+            - figure [ref=e1360]
+          - generic [ref=e1361]:
+            - time [ref=e1362]: 5 hours ago
+            - separator [ref=e1363]
+            - generic [ref=e1364]: By Joseph Gedeon
+      - generic [ref=e1365]:
+        - separator [ref=e1367]
+        - generic [ref=e1369]:
+          - generic [ref=e1370]:
+            - link [ref=e1372] [cursor=pointer]:
+              - /url: ./read/CBMiqAFBVV95cUxOa0RsY0d5dFNEbTFFcHB0OW1YRW9saTlpWFdLb0dxelJueU53bUduV0I2eVk0YlUwSmpOOUxxTmF2RDV1Nk41clA0d01MTnU2SjhZbzlHaWlRSVhOUjZDWkFXWi1kdzNMYjliSnBMR1h5Nl9xY3c0TjdWbHRJNjdqbnBsWkp3bnFvRGxzdm56SjFCcC1mTFpCcVI4OXU2QlNHRDRybGxpenY?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1374]:
+              - generic [ref=e1375]:
+                - generic [ref=e1378]: The New York Times
+                - generic [ref=e1382]:
+                  - generic:
+                    - button "More - A Revealing Trump Remark Points to Republicans’ Midterm Challenges" [ref=e1383] [cursor=pointer]:
+                      - img [ref=e1385]
+                    - tooltip [ref=e1387]: More
+              - link "A Revealing Trump Remark Points to Republicans’ Midterm Challenges - The New York Times - 1 hour ago - By Katie Glueck" [ref=e1388] [cursor=pointer]:
+                - /url: ./read/CBMiqAFBVV95cUxOa0RsY0d5dFNEbTFFcHB0OW1YRW9saTlpWFdLb0dxelJueU53bUduV0I2eVk0YlUwSmpOOUxxTmF2RDV1Nk41clA0d01MTnU2SjhZbzlHaWlRSVhOUjZDWkFXWi1kdzNMYjliSnBMR1h5Nl9xY3c0TjdWbHRJNjdqbnBsWkp3bnFvRGxzdm56SjFCcC1mTFpCcVI4OXU2QlNHRDRybGxpenY?hl=en-US&gl=US&ceid=US%3Aen
+                - text: A Revealing Trump Remark Points to Republicans’ Midterm Challenges
+            - figure [ref=e1389]
+          - generic [ref=e1390]:
+            - time [ref=e1391]: 1 hour ago
+            - separator [ref=e1392]
+            - generic [ref=e1393]: By Katie Glueck
+      - generic [ref=e1394]:
+        - separator [ref=e1396]
+        - generic [ref=e1398]:
+          - generic [ref=e1399]:
+            - link [ref=e1401] [cursor=pointer]:
+              - /url: ./read/CBMijwFBVV95cUxQaG4xSnA5LVNaQjJqMzNxc3VtSXhmUWlVZ1NxNW53YXJvTzdEZHBTVHpDR19QSV9MWkFES3I3Tnk4eElkd0llNERxVjNWSGtqNUVMV3NycjJmbXhCYl9aQkFMWHl2ODJQb2VQQ3dqYzZYcEFLbEpKSnFPNkctbTNCRHBSZnhLOUxsOXFIRlFKRQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1403]:
+              - generic [ref=e1404]:
+                - generic [ref=e1407]: The New York Times
+                - generic [ref=e1411]:
+                  - generic:
+                    - button "More - Opinion | The Iran War Worsens America's Democratic Erosion" [ref=e1412] [cursor=pointer]:
+                      - img [ref=e1414]
+                    - tooltip [ref=e1416]: More
+              - link "Opinion | The Iran War Worsens America's Democratic Erosion - The New York Times - 13 hours ago" [ref=e1417] [cursor=pointer]:
+                - /url: ./read/CBMijwFBVV95cUxQaG4xSnA5LVNaQjJqMzNxc3VtSXhmUWlVZ1NxNW53YXJvTzdEZHBTVHpDR19QSV9MWkFES3I3Tnk4eElkd0llNERxVjNWSGtqNUVMV3NycjJmbXhCYl9aQkFMWHl2ODJQb2VQQ3dqYzZYcEFLbEpKSnFPNkctbTNCRHBSZnhLOUxsOXFIRlFKRQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Opinion | The Iran War Worsens America's Democratic Erosion
+            - figure [ref=e1418]
+          - time [ref=e1420]: 13 hours ago
+      - generic [ref=e1421]:
+        - separator [ref=e1423]
+        - generic [ref=e1425]:
+          - generic [ref=e1426]:
+            - link [ref=e1428] [cursor=pointer]:
+              - /url: ./read/CBMiekFVX3lxTE95OEtKblEyZ1p4SGphVG1FUTRyd3hOcWNkdE1fQ2NFUDJVcmhOQ1JjT3NQVkp3MmVqMG5FVmQwcWVPb2EyUEhEeWQtZGJDT2p2M05ncmllakIzWWpJVjhlWVFqWkRWN2NUTm5OZks1cktwaEJVRUNEXzJB0gF_QVVfeXFMUEQ0ellpTXNNV0N2Z0doU0hxc1FobGZBNDQ5dkc4ZVpwOXhYM19sWEdhMzMxeGFCcnI1T2M4Qk0wd1p6SXhWZVBVNXgydDI1d1JPbFQ2WEpqYlZrVjg0Uk5vOHBNZkM2MWZCdUZESTRTV1BRazV0d1RqcnFvZHlJbw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1430]:
+              - generic [ref=e1431]:
+                - generic [ref=e1434]: CBS News
+                - generic [ref=e1438]:
+                  - generic:
+                    - button "More - Senate defeats 7th attempt to limit Trump's Iran war powers, despite new GOP defection" [ref=e1439] [cursor=pointer]:
+                      - img [ref=e1441]
+                    - tooltip [ref=e1443]: More
+              - link "Senate defeats 7th attempt to limit Trump's Iran war powers, despite new GOP defection - CBS News - 5 hours ago - By Kaia Hubbard" [ref=e1444] [cursor=pointer]:
+                - /url: ./read/CBMiekFVX3lxTE95OEtKblEyZ1p4SGphVG1FUTRyd3hOcWNkdE1fQ2NFUDJVcmhOQ1JjT3NQVkp3MmVqMG5FVmQwcWVPb2EyUEhEeWQtZGJDT2p2M05ncmllakIzWWpJVjhlWVFqWkRWN2NUTm5OZks1cktwaEJVRUNEXzJB0gF_QVVfeXFMUEQ0ellpTXNNV0N2Z0doU0hxc1FobGZBNDQ5dkc4ZVpwOXhYM19sWEdhMzMxeGFCcnI1T2M4Qk0wd1p6SXhWZVBVNXgydDI1d1JPbFQ2WEpqYlZrVjg0Uk5vOHBNZkM2MWZCdUZESTRTV1BRazV0d1RqcnFvZHlJbw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Senate defeats 7th attempt to limit Trump's Iran war powers, despite new GOP defection
+            - figure [ref=e1445]
+          - generic [ref=e1446]:
+            - time [ref=e1447]: 5 hours ago
+            - separator [ref=e1448]
+            - generic [ref=e1449]: By Kaia Hubbard
+      - generic [ref=e1450]:
+        - separator [ref=e1452]
+        - generic [ref=e1454]:
+          - generic [ref=e1455]:
+            - link [ref=e1457] [cursor=pointer]:
+              - /url: ./read/CBMijgFBVV95cUxNUTU1Umo2ODVFeEhUdVFYLTJmUEw5RjhPaGYteEhBblRBSWZHUzNLYVZkR21PZFc1Sk5fbGhmZS1CanNlUDkxSnNmWDlVQVJuWEFxM05nb2Nvb0hOQVdHUFhDQ0Z2MG1HSkV0WllzTjVCNnFaYnVxLWF0aVlvSjNMbUM0Uk53OEFlNHlmVmVR?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1459]:
+              - generic [ref=e1460]:
+                - generic [ref=e1463]: CNN
+                - generic [ref=e1467]:
+                  - generic:
+                    - button "More - Iran’s ‘garbage’ peace offering is proof it thinks it has won the war" [ref=e1468] [cursor=pointer]:
+                      - img [ref=e1470]
+                    - tooltip [ref=e1472]: More
+              - link "Iran’s ‘garbage’ peace offering is proof it thinks it has won the war - CNN - 2 days ago - By Mostafa Salem" [ref=e1473] [cursor=pointer]:
+                - /url: ./read/CBMijgFBVV95cUxNUTU1Umo2ODVFeEhUdVFYLTJmUEw5RjhPaGYteEhBblRBSWZHUzNLYVZkR21PZFc1Sk5fbGhmZS1CanNlUDkxSnNmWDlVQVJuWEFxM05nb2Nvb0hOQVdHUFhDQ0Z2MG1HSkV0WllzTjVCNnFaYnVxLWF0aVlvSjNMbUM0Uk53OEFlNHlmVmVR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran’s ‘garbage’ peace offering is proof it thinks it has won the war
+            - figure [ref=e1474]
+          - generic [ref=e1475]:
+            - time [ref=e1476]: 2 days ago
+            - separator [ref=e1477]
+            - generic [ref=e1478]: By Mostafa Salem
+      - generic [ref=e1479]:
+        - separator [ref=e1481]
+        - generic [ref=e1483]:
+          - generic [ref=e1484]:
+            - link [ref=e1486] [cursor=pointer]:
+              - /url: ./read/CBMiggFBVV95cUxQMnR5RDZkZlFnTG5qYUlmd2swMUVxM0ktM21nX3pDUTJGOTFYY1ZnZ2dvdVYwRkdpVWE0VkJpY0EwLWVhTXhFM3FHQlhXQnNUTC1CeDk0TEhtQXdINHRGa1RkN1UyVFRGUV85NEoyck55Qkgtazg0Sng0M09mbDFrelZn?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1488]:
+              - generic [ref=e1489]:
+                - generic [ref=e1492]: Foreign Policy
+                - generic [ref=e1496]:
+                  - generic:
+                    - button "More - Why Congress Can’t Stop Trump’s Iran War" [ref=e1497] [cursor=pointer]:
+                      - img [ref=e1499]
+                    - tooltip [ref=e1501]: More
+              - link "Why Congress Can’t Stop Trump’s Iran War - Foreign Policy - 4 hours ago - By Rachel Oswald" [ref=e1502] [cursor=pointer]:
+                - /url: ./read/CBMiggFBVV95cUxQMnR5RDZkZlFnTG5qYUlmd2swMUVxM0ktM21nX3pDUTJGOTFYY1ZnZ2dvdVYwRkdpVWE0VkJpY0EwLWVhTXhFM3FHQlhXQnNUTC1CeDk0TEhtQXdINHRGa1RkN1UyVFRGUV85NEoyck55Qkgtazg0Sng0M09mbDFrelZn?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Why Congress Can’t Stop Trump’s Iran War
+            - figure [ref=e1503]
+          - generic [ref=e1504]:
+            - time [ref=e1505]: 4 hours ago
+            - separator [ref=e1506]
+            - generic [ref=e1507]: By Rachel Oswald
+      - generic [ref=e1508]:
+        - separator [ref=e1510]
+        - generic [ref=e1512]:
+          - generic [ref=e1513]:
+            - link [ref=e1515] [cursor=pointer]:
+              - /url: ./read/CBMivAFBVV95cUxNUU1UX0EyUF81bHpIcnVVQUo0VzZaeF9SVjd3dlFGSXN1T2k3aENDTFpKdkdHYTJtSFAxUzMzXzh3c1VYLTA5d2phLVRWRHNBeGZkS2d5QWFVLTVjM2VrVHNwdWwwcDQzVTdLQkxyLUJ4VXJDWDBrMXI3NWZTdlp1Um5PbXplZjlHQWVuUmJrNmZQdVBCU0hUaXlTTklSczNDRzhpMDRTYmFaN0JReF9MRzBfalpxSkhCWTVWag?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1517]:
+              - generic [ref=e1518]:
+                - generic [ref=e1521]: NBC News
+                - generic [ref=e1525]:
+                  - generic:
+                    - button "More - Netanyahu’s secret visit to UAE during the Iran war leads to a breakthrough, his office says" [ref=e1526] [cursor=pointer]:
+                      - img [ref=e1528]
+                    - tooltip [ref=e1530]: More
+              - link "Netanyahu’s secret visit to UAE during the Iran war leads to a breakthrough, his office says - NBC News - 1 hour ago" [ref=e1531] [cursor=pointer]:
+                - /url: ./read/CBMivAFBVV95cUxNUU1UX0EyUF81bHpIcnVVQUo0VzZaeF9SVjd3dlFGSXN1T2k3aENDTFpKdkdHYTJtSFAxUzMzXzh3c1VYLTA5d2phLVRWRHNBeGZkS2d5QWFVLTVjM2VrVHNwdWwwcDQzVTdLQkxyLUJ4VXJDWDBrMXI3NWZTdlp1Um5PbXplZjlHQWVuUmJrNmZQdVBCU0hUaXlTTklSczNDRzhpMDRTYmFaN0JReF9MRzBfalpxSkhCWTVWag?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Netanyahu’s secret visit to UAE during the Iran war leads to a breakthrough, his office says
+            - figure [ref=e1532]
+          - time [ref=e1534]: 1 hour ago
+      - generic [ref=e1535]:
+        - separator [ref=e1537]
+        - generic [ref=e1539]:
+          - generic [ref=e1540]:
+            - link [ref=e1542] [cursor=pointer]:
+              - /url: ./read/CBMiiwFBVV95cUxQRGI4eE1GSjlmbmlqblQwT1ZKVFVaTzA4NHUzbGFKRGhDWXo1ZmRNZENUbVR0RGhhRTZjUEtzWHM4TnQ4U2o3elByMl9Gakh1OTktZXJmSkx0ZHcxYmxHM0ZZX3ZYRnNST0k1bXdfMGQyUk55N21PZENCU2swMEpmbF90aEFKcnhpMUUw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1544]:
+              - generic [ref=e1545]:
+                - generic [ref=e1548]: The Atlantic
+                - generic [ref=e1552]:
+                  - generic:
+                    - 'button "More - Photos: The Global Cost of the Iran War" [ref=e1553] [cursor=pointer]':
+                      - img [ref=e1555]
+                    - tooltip [ref=e1557]: More
+              - 'link "Photos: The Global Cost of the Iran War - The Atlantic - 2 hours ago - By Alan Taylor" [ref=e1558] [cursor=pointer]':
+                - /url: ./read/CBMiiwFBVV95cUxQRGI4eE1GSjlmbmlqblQwT1ZKVFVaTzA4NHUzbGFKRGhDWXo1ZmRNZENUbVR0RGhhRTZjUEtzWHM4TnQ4U2o3elByMl9Gakh1OTktZXJmSkx0ZHcxYmxHM0ZZX3ZYRnNST0k1bXdfMGQyUk55N21PZENCU2swMEpmbF90aEFKcnhpMUUw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Photos: The Global Cost of the Iran War"
+            - figure [ref=e1559]
+          - generic [ref=e1560]:
+            - time [ref=e1561]: 2 hours ago
+            - separator [ref=e1562]
+            - generic [ref=e1563]: By Alan Taylor
+      - generic [ref=e1564]:
+        - separator [ref=e1566]
+        - generic [ref=e1568]:
+          - generic [ref=e1569]:
+            - link [ref=e1571] [cursor=pointer]:
+              - /url: ./read/CBMiuwFBVV95cUxOWV9vTjl6WGxZbHlST2ZUZjgtRFo2SzBMb2JFWHlBQmRPanYyUEUzMkYwQTJFT0I1MDVwbmU0ekg1Yzd5a1JkLTU5V0hfNjhJWlVwQmRtNlc4OGNyMHdWbW5IS0dNdE9DMU9Ud2xyUVF6Q0p2ZkhNMmNZcmJuVW56bUVMLXpDT0pIczVVT0ZvUllvdHhsOHJQTElXNG5uSGVpeU9aWXYtT25HNWphMVZIa3ZCc2xZdi1YTlVB?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1573]:
+              - generic [ref=e1574]:
+                - generic [ref=e1577]: Politico
+                - generic [ref=e1581]:
+                  - generic:
+                    - button "More - Iran war is fueling China’s clean energy surge ahead of Trump-Xi talks" [ref=e1582] [cursor=pointer]:
+                      - img [ref=e1584]
+                    - tooltip [ref=e1586]: More
+              - link "Iran war is fueling China’s clean energy surge ahead of Trump-Xi talks - Politico - 1 hour ago" [ref=e1587] [cursor=pointer]:
+                - /url: ./read/CBMiuwFBVV95cUxOWV9vTjl6WGxZbHlST2ZUZjgtRFo2SzBMb2JFWHlBQmRPanYyUEUzMkYwQTJFT0I1MDVwbmU0ekg1Yzd5a1JkLTU5V0hfNjhJWlVwQmRtNlc4OGNyMHdWbW5IS0dNdE9DMU9Ud2xyUVF6Q0p2ZkhNMmNZcmJuVW56bUVMLXpDT0pIczVVT0ZvUllvdHhsOHJQTElXNG5uSGVpeU9aWXYtT25HNWphMVZIa3ZCc2xZdi1YTlVB?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Iran war is fueling China’s clean energy surge ahead of Trump-Xi talks
+            - figure [ref=e1588]
+          - time [ref=e1590]: 1 hour ago
+      - generic [ref=e1591]:
+        - separator [ref=e1593]
+        - generic [ref=e1595]:
+          - generic [ref=e1596]:
+            - link [ref=e1598] [cursor=pointer]:
+              - /url: ./read/CBMiigFBVV95cUxNVjA0bk01NjR1M1NtTFl1QjB6elhPeTZGbHFlYWItZFFaR1JlaW43dUU4T0tsOXJSUmhsSGFvWWN2Ny1ZQXJLamNsN2NCcWpGekdqNDdjYi0taUNqZUJmTlpUN3lpYmVvREhYQ05fNzd5aDJGX2FpemFTcWVXUFUxdWN0XzM3T3MxdFE?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1600]:
+              - generic [ref=e1601]:
+                - generic [ref=e1604]: Foreign Policy
+                - generic [ref=e1608]:
+                  - generic:
+                    - button "More - Is It Really a ‘Cease-Fire’ if Both Sides Are Still Shooting?" [ref=e1609] [cursor=pointer]:
+                      - img [ref=e1611]
+                    - tooltip [ref=e1613]: More
+              - link "Is It Really a ‘Cease-Fire’ if Both Sides Are Still Shooting? - Foreign Policy - 6 hours ago - By John Haltiwanger" [ref=e1614] [cursor=pointer]:
+                - /url: ./read/CBMiigFBVV95cUxNVjA0bk01NjR1M1NtTFl1QjB6elhPeTZGbHFlYWItZFFaR1JlaW43dUU4T0tsOXJSUmhsSGFvWWN2Ny1ZQXJLamNsN2NCcWpGekdqNDdjYi0taUNqZUJmTlpUN3lpYmVvREhYQ05fNzd5aDJGX2FpemFTcWVXUFUxdWN0XzM3T3MxdFE?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Is It Really a ‘Cease-Fire’ if Both Sides Are Still Shooting?
+            - figure [ref=e1615]
+          - generic [ref=e1616]:
+            - time [ref=e1617]: 6 hours ago
+            - separator [ref=e1618]
+            - generic [ref=e1619]: By John Haltiwanger
+      - generic [ref=e1620]:
+        - separator [ref=e1622]
+        - generic [ref=e1624]:
+          - generic [ref=e1625]:
+            - link [ref=e1627] [cursor=pointer]:
+              - /url: ./read/CBMirgFBVV95cUxNR1BKQ28ySlFfYXJ3MDJXNTQ2cGtlM25GYVhrUFd6QTlWd3JFQzRoeGVYNHpNYXNiSS02NkkwNUYzbUxIYWE4SHpZTmNfaE9sZ0htSGR4emI0NGlCU3JkbmY5ajdsdTJiX1pjNWF6T3RZLWdWVWlIRUxTcmNmYm1mSUYya1ZBTkdQVkctbVNUZ2N2c3Q4al94eEVZR3NOUDNfUDhaTDZJSzQzR1VaaXfSAbMBQVVfeXFMTi03WnBwbWhvLWNuejdobWNaSWRQS09DMEdZM0NfMjBuMkxoOGh6NzhVOXJ4bnVaSG13c3VhYnZtV2YtWHNHQTJlOGhESENFcG16c09IQTQxLWMzZkVtQVRuVHlQX2xKMHVEMzU5T3MxQlJQOGNFblpZMFZfMFAzSTdBLWpXWmFLZGxxY3VSb215VlNaWEc1WFM0WWdXV0c4VEI2NVVkZjZmUmpBNTExNzJ2ZkE?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1629]:
+              - generic [ref=e1630]:
+                - generic [ref=e1633]: Al Jazeera
+                - generic [ref=e1637]:
+                  - generic:
+                    - 'button "More - US, Iran clash in Hormuz as war escalates: What happened, why it matters" [ref=e1638] [cursor=pointer]':
+                      - img [ref=e1640]
+                    - tooltip [ref=e1642]: More
+              - 'link "US, Iran clash in Hormuz as war escalates: What happened, why it matters - Al Jazeera - 6 days ago - By Priyanka Shankar" [ref=e1643] [cursor=pointer]':
+                - /url: ./read/CBMirgFBVV95cUxNR1BKQ28ySlFfYXJ3MDJXNTQ2cGtlM25GYVhrUFd6QTlWd3JFQzRoeGVYNHpNYXNiSS02NkkwNUYzbUxIYWE4SHpZTmNfaE9sZ0htSGR4emI0NGlCU3JkbmY5ajdsdTJiX1pjNWF6T3RZLWdWVWlIRUxTcmNmYm1mSUYya1ZBTkdQVkctbVNUZ2N2c3Q4al94eEVZR3NOUDNfUDhaTDZJSzQzR1VaaXfSAbMBQVVfeXFMTi03WnBwbWhvLWNuejdobWNaSWRQS09DMEdZM0NfMjBuMkxoOGh6NzhVOXJ4bnVaSG13c3VhYnZtV2YtWHNHQTJlOGhESENFcG16c09IQTQxLWMzZkVtQVRuVHlQX2xKMHVEMzU5T3MxQlJQOGNFblpZMFZfMFAzSTdBLWpXWmFLZGxxY3VSb215VlNaWEc1WFM0WWdXV0c4VEI2NVVkZjZmUmpBNTExNzJ2ZkE?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "US, Iran clash in Hormuz as war escalates: What happened, why it matters"
+            - figure [ref=e1644]
+          - generic [ref=e1645]:
+            - time [ref=e1646]: 6 days ago
+            - separator [ref=e1647]
+            - generic [ref=e1648]: By Priyanka Shankar
+      - generic [ref=e1649]:
+        - separator [ref=e1651]
+        - generic [ref=e1653]:
+          - generic [ref=e1654]:
+            - link [ref=e1656] [cursor=pointer]:
+              - /url: ./read/CBMieEFVX3lxTE9vREpkb05MNEdQSmVybkNZQ2U4U1NyY0dCZGRYQmZjWGVsUm5QMVgzdWlza3d4SURVZXFDWmNrUEdMd0RiUXFQV2MyWWk4OXdFLWdoOFhDYzhYenFmV3VETEJKTE9CekdacjVjMGU0cG16ckdKZXMzZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1658]:
+              - generic [ref=e1659]:
+                - generic [ref=e1662]: NPR
+                - generic [ref=e1666]:
+                  - generic:
+                    - button "More - An intimate look at one military family's life on pause as the Iran war continues" [ref=e1667] [cursor=pointer]:
+                      - img [ref=e1669]
+                    - tooltip [ref=e1671]: More
+              - link "An intimate look at one military family's life on pause as the Iran war continues - NPR - 13 hours ago - By Juliana Kim" [ref=e1672] [cursor=pointer]:
+                - /url: ./read/CBMieEFVX3lxTE9vREpkb05MNEdQSmVybkNZQ2U4U1NyY0dCZGRYQmZjWGVsUm5QMVgzdWlza3d4SURVZXFDWmNrUEdMd0RiUXFQV2MyWWk4OXdFLWdoOFhDYzhYenFmV3VETEJKTE9CekdacjVjMGU0cG16ckdKZXMzZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: An intimate look at one military family's life on pause as the Iran war continues
+            - figure [ref=e1673]
+          - generic [ref=e1674]:
+            - time [ref=e1675]: 13 hours ago
+            - separator [ref=e1676]
+            - generic [ref=e1677]: By Juliana Kim
+      - generic [ref=e1678]:
+        - separator [ref=e1680]
+        - generic [ref=e1682]:
+          - generic [ref=e1683]:
+            - link [ref=e1685] [cursor=pointer]:
+              - /url: ./read/CBMijgFBVV95cUxPMkxmWTI1ZTZZT1dGX2J3eV9oYXNsc3ltdlJmT1BLY0R3bmczdHFoTm1ESTgtelYtQ3V1bFhRanZkSUV4eHJYYjVqWGljcVFyOWNyN29zRUlQbkxyUFB6R3hEdVhka01weVhLVjUxRnh6eE5CcFk4LXVjVUN5T1hBUWZFRGpIaWx0Vmk1aDFn0gGTAUFVX3lxTE9SUXF1blN0N1cxaE84VVpQWENPS2NMLVZBaTFaR0tBMWpXb3RfeGFveVZCWTd1aG9qNHJPM0ZOcDVkMGhMVjJVaEx3UTVBR3l2ZHROMlJINDRKS2NQcnF4R3Z0S2ZiV0wzS015eGU2VFhIS1p3dnJaN0Q5VFlnYmRNM2VWX1puQ1cycWwzamdWUk5DMA?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1687]:
+              - generic [ref=e1688]:
+                - generic [ref=e1691]: CNBC
+                - generic [ref=e1695]:
+                  - generic:
+                    - button "More - U.S. crude oil tops $100 again as hope fades for a U.S.-Iran peace deal" [ref=e1696] [cursor=pointer]:
+                      - img [ref=e1698]
+                    - tooltip [ref=e1700]: More
+              - link "U.S. crude oil tops $100 again as hope fades for a U.S.-Iran peace deal - CNBC - 2 days ago - By Spencer Littleford Kimball" [ref=e1701] [cursor=pointer]:
+                - /url: ./read/CBMijgFBVV95cUxPMkxmWTI1ZTZZT1dGX2J3eV9oYXNsc3ltdlJmT1BLY0R3bmczdHFoTm1ESTgtelYtQ3V1bFhRanZkSUV4eHJYYjVqWGljcVFyOWNyN29zRUlQbkxyUFB6R3hEdVhka01weVhLVjUxRnh6eE5CcFk4LXVjVUN5T1hBUWZFRGpIaWx0Vmk1aDFn0gGTAUFVX3lxTE9SUXF1blN0N1cxaE84VVpQWENPS2NMLVZBaTFaR0tBMWpXb3RfeGFveVZCWTd1aG9qNHJPM0ZOcDVkMGhMVjJVaEx3UTVBR3l2ZHROMlJINDRKS2NQcnF4R3Z0S2ZiV0wzS015eGU2VFhIS1p3dnJaN0Q5VFlnYmRNM2VWX1puQ1cycWwzamdWUk5DMA?hl=en-US&gl=US&ceid=US%3Aen
+                - text: U.S. crude oil tops $100 again as hope fades for a U.S.-Iran peace deal
+            - figure [ref=e1702]
+          - generic [ref=e1703]:
+            - time [ref=e1704]: 2 days ago
+            - separator [ref=e1705]
+            - generic [ref=e1706]: By Spencer Littleford Kimball
+      - generic [ref=e1707]:
+        - separator [ref=e1709]
+        - generic [ref=e1711]:
+          - generic [ref=e1712]:
+            - link [ref=e1714] [cursor=pointer]:
+              - /url: ./read/CBMivAFBVV95cUxQbC1BSmV2UWRXeml1a0RPaDJZejk1SXVRS3R2alg5U3NSMHRCQTVkUUVSVUNlb0dYaC1JQlNkYzNLelJNbWFrLUZ1RFR1ZG5qbm8xbjJqREhTZmxLeUhDWkhPbVVoek9IX1J4UTVRU3BwM1dzZmNPcTAteWhGamtwZjFaT1RfN0VhOE1ScUZFZ2oyU1ZUWEJrd1Rrc29YbEM4TWMxRHo5cExITkdYSTFVdy1tTnRRNUZiU2hrVdIBwgFBVV95cUxNUW1tLXFVb2JXM2JvX2FXenk2dXN2NE8wcWJsdnhYMFpPWmVFejhsa1RjUkI3anFYbmp5cWdrdkcxeHVoMUs4RDZVdHNvNzBlQXRLOTY1QUozNENST2VkMDJzdHdkRFV2NWF6XzhwcE0xQU1mNWQwTWVGMjdYb2Zha3JGZk1TeGN3WmFZNFZzNkx6YndyWEs5TG5NdUh6bkQxVVRDc0lMWjVWNDRXaV9ZZjRaeHlTQ2ltMFAzdDhfTXpnUQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1716]:
+              - generic [ref=e1717]:
+                - generic [ref=e1720]: Fox News
+                - generic [ref=e1724]:
+                  - generic:
+                    - button "More - Navy SEAL veteran warns China, Russia are watching US-Iran war to gauge American military strength" [ref=e1725] [cursor=pointer]:
+                      - img [ref=e1727]
+                    - tooltip [ref=e1729]: More
+              - link "Navy SEAL veteran warns China, Russia are watching US-Iran war to gauge American military strength - Fox News - 1 hour ago" [ref=e1730] [cursor=pointer]:
+                - /url: ./read/CBMivAFBVV95cUxQbC1BSmV2UWRXeml1a0RPaDJZejk1SXVRS3R2alg5U3NSMHRCQTVkUUVSVUNlb0dYaC1JQlNkYzNLelJNbWFrLUZ1RFR1ZG5qbm8xbjJqREhTZmxLeUhDWkhPbVVoek9IX1J4UTVRU3BwM1dzZmNPcTAteWhGamtwZjFaT1RfN0VhOE1ScUZFZ2oyU1ZUWEJrd1Rrc29YbEM4TWMxRHo5cExITkdYSTFVdy1tTnRRNUZiU2hrVdIBwgFBVV95cUxNUW1tLXFVb2JXM2JvX2FXenk2dXN2NE8wcWJsdnhYMFpPWmVFejhsa1RjUkI3anFYbmp5cWdrdkcxeHVoMUs4RDZVdHNvNzBlQXRLOTY1QUozNENST2VkMDJzdHdkRFV2NWF6XzhwcE0xQU1mNWQwTWVGMjdYb2Zha3JGZk1TeGN3WmFZNFZzNkx6YndyWEs5TG5NdUh6bkQxVVRDc0lMWjVWNDRXaV9ZZjRaeHlTQ2ltMFAzdDhfTXpnUQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Navy SEAL veteran warns China, Russia are watching US-Iran war to gauge American military strength
+            - figure [ref=e1731]
+          - time [ref=e1733]: 1 hour ago
+      - generic [ref=e1734]:
+        - separator [ref=e1736]
+        - generic [ref=e1738]:
+          - generic [ref=e1739]:
+            - link [ref=e1741] [cursor=pointer]:
+              - /url: ./read/CBMiakFVX3lxTE1BeUpNQWVQX1Azek52UHhvTXc0d0ZGelJsSjlrcWRqMHhvUW5CODUtYThfV0plVERTdk1oaFpIUTBVZmtyelg2RWF4LXpVeDlMb0NXeDJ4QU1vb19QSmhlZnZ5STk1VW8ycmc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1743]:
+              - generic [ref=e1744]:
+                - generic [ref=e1747]: The Jerusalem Post
+                - generic [ref=e1751]:
+                  - generic:
+                    - button "More - Chinese supertanker exits Gulf, crossing Hormuz after months of delay" [ref=e1752] [cursor=pointer]:
+                      - img [ref=e1754]
+                    - tooltip [ref=e1756]: More
+              - link "Chinese supertanker exits Gulf, crossing Hormuz after months of delay - The Jerusalem Post - 8 hours ago" [ref=e1757] [cursor=pointer]:
+                - /url: ./read/CBMiakFVX3lxTE1BeUpNQWVQX1Azek52UHhvTXc0d0ZGelJsSjlrcWRqMHhvUW5CODUtYThfV0plVERTdk1oaFpIUTBVZmtyelg2RWF4LXpVeDlMb0NXeDJ4QU1vb19QSmhlZnZ5STk1VW8ycmc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Chinese supertanker exits Gulf, crossing Hormuz after months of delay
+            - figure [ref=e1758]
+          - time [ref=e1760]: 8 hours ago
+      - generic [ref=e1761]:
+        - separator [ref=e1763]
+        - generic [ref=e1765]:
+          - generic [ref=e1766]:
+            - link [ref=e1768] [cursor=pointer]:
+              - /url: ./read/CBMicEFVX3lxTE5rR0M3UnlLcUx1c0lFenRVOVgzc182cWFCYVVHcFZWQXRKbFpzblRlbTRaZThNMm1zTHE1aXk5cnpncnE5OWotVmJ1a1hrZW14TGlmM3Q0YzN3QTNGRHZpcTEtNDk4eld2MzJuWjJVSng?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1770]:
+              - generic [ref=e1771]:
+                - generic [ref=e1774]: MS NOW
+                - generic [ref=e1778]:
+                  - generic:
+                    - button "More - Opinion | What the White House and Wall Street are getting wrong about the Iran war" [ref=e1779] [cursor=pointer]:
+                      - img [ref=e1781]
+                    - tooltip [ref=e1783]: More
+              - link "Opinion | What the White House and Wall Street are getting wrong about the Iran war - MS NOW - 12 hours ago - By Nicholas Grossman" [ref=e1784] [cursor=pointer]:
+                - /url: ./read/CBMicEFVX3lxTE5rR0M3UnlLcUx1c0lFenRVOVgzc182cWFCYVVHcFZWQXRKbFpzblRlbTRaZThNMm1zTHE1aXk5cnpncnE5OWotVmJ1a1hrZW14TGlmM3Q0YzN3QTNGRHZpcTEtNDk4eld2MzJuWjJVSng?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Opinion | What the White House and Wall Street are getting wrong about the Iran war
+            - figure [ref=e1785]
+          - generic [ref=e1786]:
+            - time [ref=e1787]: 12 hours ago
+            - separator [ref=e1788]
+            - generic [ref=e1789]: By Nicholas Grossman
+      - generic [ref=e1790]:
+        - separator [ref=e1792]
+        - generic [ref=e1794]:
+          - generic [ref=e1795]:
+            - link [ref=e1797] [cursor=pointer]:
+              - /url: ./read/CBMikgFBVV95cUxPTXhUR0ZnNjJscVF3aVZwTm95bWFpY19fRnJRUnRCV0cxREtveHBtNk5Ma0M1aTA0djN4bFBXaXF6NVdWNDMxZkFoWG9ocVdXT2hjc09aV1dlSlB2ZUFKSmxJX0pVRDFFV0xiZk5aUzdZeWQ0bUEwYmNXSlNpM2RxaGJaWGtEcDJreGJIMnowSFp1dw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1799]:
+              - generic [ref=e1800]:
+                - generic [ref=e1803]: Stars and Stripes
+                - generic [ref=e1807]:
+                  - generic:
+                    - button "More - More Republicans vote with Democrats to curb Iran war, but measure fails again" [ref=e1808] [cursor=pointer]:
+                      - img [ref=e1810]
+                    - tooltip [ref=e1812]: More
+              - link "More Republicans vote with Democrats to curb Iran war, but measure fails again - Stars and Stripes - 3 hours ago - By Svetlana Shkolnikova" [ref=e1813] [cursor=pointer]:
+                - /url: ./read/CBMikgFBVV95cUxPTXhUR0ZnNjJscVF3aVZwTm95bWFpY19fRnJRUnRCV0cxREtveHBtNk5Ma0M1aTA0djN4bFBXaXF6NVdWNDMxZkFoWG9ocVdXT2hjc09aV1dlSlB2ZUFKSmxJX0pVRDFFV0xiZk5aUzdZeWQ0bUEwYmNXSlNpM2RxaGJaWGtEcDJreGJIMnowSFp1dw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: More Republicans vote with Democrats to curb Iran war, but measure fails again
+            - figure [ref=e1814]
+          - generic [ref=e1815]:
+            - time [ref=e1816]: 3 hours ago
+            - separator [ref=e1817]
+            - generic [ref=e1818]: By Svetlana Shkolnikova
+      - generic [ref=e1819]:
+        - separator [ref=e1821]
+        - generic [ref=e1823]:
+          - generic [ref=e1824]:
+            - link [ref=e1826] [cursor=pointer]:
+              - /url: ./read/CBMilgFBVV95cUxNNkZPWVh3WGxFbzJpbVJyNEswaDhEUlJBbDI3RGJ6WXRHQ1dmZ2FaNzRLVXVYTjRQSmszTTdzSzRLbmYyS241ZndEUGwxQjBHcXNleEhDaDFjaGlTVm9wc1E5MzE0bVFvOWptRl9HUmUwTzNsdW5sNE5JUTREMkp2X3hWdmVTRkxyREI2cEtqUnJIdzhRdmfSAZsBQVVfeXFMTk1VMFpLbWVoYmhxVWRKRlg3M0RwWjBTelpzak5SSE95eEo4UFRKdjRCT2JBMk5WVlZjdDBFbVJCSlZMQmVIRS1PQTBVb1VSY1FqNHZ4Qmx2Mm8xR0diZklVUmJ0SGNaUEFnYktSaTk1YVk3MVFWa0F2YXVsblRHUndHZlFQbWxhNW4wQnYzLWFxcFVqbU1rU0dORXc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1828]:
+              - generic [ref=e1829]:
+                - generic [ref=e1832]: ABC7 Los Angeles
+                - generic [ref=e1836]:
+                  - generic:
+                    - button "More - Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan" [ref=e1837] [cursor=pointer]:
+                      - img [ref=e1839]
+                    - tooltip [ref=e1841]: More
+              - link "Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan - ABC7 Los Angeles - 9 hours ago - By Josh Boak, Aamer Madhani & Will Weissert" [ref=e1842] [cursor=pointer]:
+                - /url: ./read/CBMilgFBVV95cUxNNkZPWVh3WGxFbzJpbVJyNEswaDhEUlJBbDI3RGJ6WXRHQ1dmZ2FaNzRLVXVYTjRQSmszTTdzSzRLbmYyS241ZndEUGwxQjBHcXNleEhDaDFjaGlTVm9wc1E5MzE0bVFvOWptRl9HUmUwTzNsdW5sNE5JUTREMkp2X3hWdmVTRkxyREI2cEtqUnJIdzhRdmfSAZsBQVVfeXFMTk1VMFpLbWVoYmhxVWRKRlg3M0RwWjBTelpzak5SSE95eEo4UFRKdjRCT2JBMk5WVlZjdDBFbVJCSlZMQmVIRS1PQTBVb1VSY1FqNHZ4Qmx2Mm8xR0diZklVUmJ0SGNaUEFnYktSaTk1YVk3MVFWa0F2YXVsblRHUndHZlFQbWxhNW4wQnYzLWFxcFVqbU1rU0dORXc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump arrives in Beijing for talks with China's Xi on Iran war, trade and US arms sales to Taiwan
+            - figure [ref=e1843]
+          - generic [ref=e1844]:
+            - time [ref=e1845]: 9 hours ago
+            - separator [ref=e1846]
+            - generic [ref=e1847]: By Josh Boak, Aamer Madhani & Will Weissert
+      - generic [ref=e1848]:
+        - separator [ref=e1850]
+        - generic [ref=e1852]:
+          - generic [ref=e1853]:
+            - link [ref=e1855] [cursor=pointer]:
+              - /url: ./read/CBMiWkFVX3lxTE9sdVNiMEk4LUxWOE95R0FVcnBPOU1HQmMzMGxRSXVpelF3bENVdS1aQ2NNR05MMFNQeXpHajdodG16c2JwZ01DTHk5bGk0VU5TdVBzQzlXVFIyZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1857]:
+              - generic [ref=e1858]:
+                - generic [ref=e1861]: BBC
+                - generic [ref=e1865]:
+                  - generic:
+                    - button "More - Netanyahu secretly visited UAE during war with Iran" [ref=e1866] [cursor=pointer]:
+                      - img [ref=e1868]
+                    - tooltip [ref=e1870]: More
+              - link "Netanyahu secretly visited UAE during war with Iran - BBC - 2 hours ago - By Ione Wells" [ref=e1871] [cursor=pointer]:
+                - /url: ./read/CBMiWkFVX3lxTE9sdVNiMEk4LUxWOE95R0FVcnBPOU1HQmMzMGxRSXVpelF3bENVdS1aQ2NNR05MMFNQeXpHajdodG16c2JwZ01DTHk5bGk0VU5TdVBzQzlXVFIyZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Netanyahu secretly visited UAE during war with Iran
+            - figure [ref=e1872]
+          - generic [ref=e1873]:
+            - time [ref=e1874]: 2 hours ago
+            - separator [ref=e1875]
+            - generic [ref=e1876]: By Ione Wells
+      - generic [ref=e1877]:
+        - separator [ref=e1879]
+        - generic [ref=e1881]:
+          - generic [ref=e1882]:
+            - link [ref=e1884] [cursor=pointer]:
+              - /url: ./read/CBMimwFBVV95cUxOSzgzLVh5eVBQd2JNMUVJZENBeWM0bjhOLW1manByMy15V0VQampCdzlpbnQ1ZHNEYjFYMzB2ZmpYc1lUSC1iMExoRDgydmE2MmZlQzAxdmhBclZlRHVKSUl4YlNBc09XVkRVYnhPS1M2ZkljbGdZY0xxT1NKRFBVREpLN2RwZElVbVhERTVINWZNczRLWWRFbnJ4OA?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1886]:
+              - generic [ref=e1887]:
+                - generic [ref=e1890]: The Times of Israel
+                - generic [ref=e1894]:
+                  - generic:
+                    - 'button "More - Iran War: ‘I Don’t Think About American Financial Situation.’ — Trump" [ref=e1895] [cursor=pointer]':
+                      - img [ref=e1897]
+                    - tooltip [ref=e1899]: More
+              - 'link "Iran War: ‘I Don’t Think About American Financial Situation.’ — Trump - The Times of Israel - 3 hours ago - By Bill Keenan" [ref=e1900] [cursor=pointer]':
+                - /url: ./read/CBMimwFBVV95cUxOSzgzLVh5eVBQd2JNMUVJZENBeWM0bjhOLW1manByMy15V0VQampCdzlpbnQ1ZHNEYjFYMzB2ZmpYc1lUSC1iMExoRDgydmE2MmZlQzAxdmhBclZlRHVKSUl4YlNBc09XVkRVYnhPS1M2ZkljbGdZY0xxT1NKRFBVREpLN2RwZElVbVhERTVINWZNczRLWWRFbnJ4OA?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran War: ‘I Don’t Think About American Financial Situation.’ — Trump"
+            - figure [ref=e1901]
+          - generic [ref=e1902]:
+            - time [ref=e1903]: 3 hours ago
+            - separator [ref=e1904]
+            - generic [ref=e1905]: By Bill Keenan
+      - generic [ref=e1906]:
+        - separator [ref=e1908]
+        - generic [ref=e1910]:
+          - generic [ref=e1911]:
+            - link [ref=e1913] [cursor=pointer]:
+              - /url: ./read/CBMigAFBVV95cUxOdlN4VUNKQURBQUk2T1owMU5kdks5ZGptdmxtcTVjeGZQWGdBMmxEOERkQ2tuQ04yeXlOTnBCTTFxZHoyblZLZ1NqVFVIWUpJaTNfSm5TMEdIallUX0E0NDNxdHpETmp5RUd0Vnlra0dEOW94aE50c3R3b2hWbmh3cg?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1915]:
+              - generic [ref=e1916]:
+                - generic [ref=e1919]: CNN
+                - generic [ref=e1923]:
+                  - generic:
+                    - button "More - On the road to Tehran, Iranians on edge as threat of resumption of war looms" [ref=e1924] [cursor=pointer]:
+                      - img [ref=e1926]
+                    - tooltip [ref=e1928]: More
+              - link "On the road to Tehran, Iranians on edge as threat of resumption of war looms - CNN - 3 hours ago - By Matthew Chance" [ref=e1929] [cursor=pointer]:
+                - /url: ./read/CBMigAFBVV95cUxOdlN4VUNKQURBQUk2T1owMU5kdks5ZGptdmxtcTVjeGZQWGdBMmxEOERkQ2tuQ04yeXlOTnBCTTFxZHoyblZLZ1NqVFVIWUpJaTNfSm5TMEdIallUX0E0NDNxdHpETmp5RUd0Vnlra0dEOW94aE50c3R3b2hWbmh3cg?hl=en-US&gl=US&ceid=US%3Aen
+                - text: On the road to Tehran, Iranians on edge as threat of resumption of war looms
+            - figure [ref=e1930]
+          - generic [ref=e1931]:
+            - time [ref=e1932]: 3 hours ago
+            - separator [ref=e1933]
+            - generic [ref=e1934]: By Matthew Chance
+      - generic [ref=e1935]:
+        - separator [ref=e1937]
+        - generic [ref=e1939]:
+          - generic [ref=e1940]:
+            - link [ref=e1942] [cursor=pointer]:
+              - /url: ./read/CBMisAFBVV95cUxQSEVCNkJUelpnMWMxeFR5UGUxNktucFlYUjBYdTVsYTZtdTBlRXZPaDB4LTVYNTZtWDB6TW81Mzd5RGpha1hheGV5dnhQcGs0T1FQU2FiYjA3OWtqOFB1cDd6Z0NKVm40cjdVbU9hdHVuX0ZON1o5emZVR3JKSVFZazFXaVBUQTlkT2ZFQUlnd2gtbWRRSzBnUW5UVFgySUJaZXE4cUVzSXcwd21IOElta9IBxAFBVV95cUxQaVg4c2JiUmJhT2pTbHFkVUt3RzdTQkI4WHlLdXNRVVFGeHFhRzRhLUJtOWZCTXNGdXFIZlNWb2NSX2hYUGRZVEJVbmRmV0dJRHFsTUNEVVQ1cFFPc0g0YlM4WkdhNXF5Zzh3RWFIWXBuc2NYYzNkRVdQRF9lY2lJblJwMTE4a1d4b2NTOG5HNjU3c05FTGpveG51ZEVieDZlWTE2UjBKYzhhUDUtVERCMFZkenpVc0RDZzJZd0hJZnpLODhi?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1944]:
+              - generic [ref=e1945]:
+                - generic [ref=e1948]: WIBW
+                - generic [ref=e1952]:
+                  - generic:
+                    - button "More - Trump arrives in Beijing for talks with China’s Xi on Iran war, trade and US arms sales to Taiwan" [ref=e1953] [cursor=pointer]:
+                      - img [ref=e1955]
+                    - tooltip [ref=e1957]: More
+              - link "Trump arrives in Beijing for talks with China’s Xi on Iran war, trade and US arms sales to Taiwan - WIBW - 7 hours ago - By Josh Boak, Aamer Madhani & Will Weissert" [ref=e1958] [cursor=pointer]:
+                - /url: ./read/CBMisAFBVV95cUxQSEVCNkJUelpnMWMxeFR5UGUxNktucFlYUjBYdTVsYTZtdTBlRXZPaDB4LTVYNTZtWDB6TW81Mzd5RGpha1hheGV5dnhQcGs0T1FQU2FiYjA3OWtqOFB1cDd6Z0NKVm40cjdVbU9hdHVuX0ZON1o5emZVR3JKSVFZazFXaVBUQTlkT2ZFQUlnd2gtbWRRSzBnUW5UVFgySUJaZXE4cUVzSXcwd21IOElta9IBxAFBVV95cUxQaVg4c2JiUmJhT2pTbHFkVUt3RzdTQkI4WHlLdXNRVVFGeHFhRzRhLUJtOWZCTXNGdXFIZlNWb2NSX2hYUGRZVEJVbmRmV0dJRHFsTUNEVVQ1cFFPc0g0YlM4WkdhNXF5Zzh3RWFIWXBuc2NYYzNkRVdQRF9lY2lJblJwMTE4a1d4b2NTOG5HNjU3c05FTGpveG51ZEVieDZlWTE2UjBKYzhhUDUtVERCMFZkenpVc0RDZzJZd0hJZnpLODhi?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump arrives in Beijing for talks with China’s Xi on Iran war, trade and US arms sales to Taiwan
+            - figure [ref=e1959]
+          - generic [ref=e1960]:
+            - time [ref=e1961]: 7 hours ago
+            - separator [ref=e1962]
+            - generic [ref=e1963]: By Josh Boak, Aamer Madhani & Will Weissert
+      - generic [ref=e1964]:
+        - separator [ref=e1966]
+        - generic [ref=e1968]:
+          - generic [ref=e1969]:
+            - link [ref=e1971] [cursor=pointer]:
+              - /url: ./read/CBMixgFBVV95cUxNZ3AwWHE4ZVJFY21WdTZ2VVhUREZ6NmJnU0F5VGk1bW5BeVB5eGthRDVpOFJBZWtFX2hjd1ZrNTR4ZDFHc29jZEYtdV9ZMmhVeDhIVG5QVkZVR1d3RFpBNUxMSC1UalpIRlZ3YjNBRXdIWUR1UXBydVBXS0xKUUE5NlkyM1FldDJBTDRXNzgzd1lTVUJqbkdTNWNkeVA2TDdiTlRrTWtDQTAxbTRkd1dDWjB0WmQtTVpLX0oxTGVvOFV6clREbXc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e1973]:
+              - generic [ref=e1974]:
+                - generic [ref=e1977]: Yahoo
+                - generic [ref=e1981]:
+                  - generic:
+                    - button "More - Trump lands in China in search of wins. How the Iran war could complicate his summit with President Xi." [ref=e1982] [cursor=pointer]:
+                      - img [ref=e1984]
+                    - tooltip [ref=e1986]: More
+              - link "Trump lands in China in search of wins. How the Iran war could complicate his summit with President Xi. - Yahoo - 2 hours ago - By Andrew Romano" [ref=e1987] [cursor=pointer]:
+                - /url: ./read/CBMixgFBVV95cUxNZ3AwWHE4ZVJFY21WdTZ2VVhUREZ6NmJnU0F5VGk1bW5BeVB5eGthRDVpOFJBZWtFX2hjd1ZrNTR4ZDFHc29jZEYtdV9ZMmhVeDhIVG5QVkZVR1d3RFpBNUxMSC1UalpIRlZ3YjNBRXdIWUR1UXBydVBXS0xKUUE5NlkyM1FldDJBTDRXNzgzd1lTVUJqbkdTNWNkeVA2TDdiTlRrTWtDQTAxbTRkd1dDWjB0WmQtTVpLX0oxTGVvOFV6clREbXc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump lands in China in search of wins. How the Iran war could complicate his summit with President Xi.
+            - figure [ref=e1988]
+          - generic [ref=e1989]:
+            - time [ref=e1990]: 2 hours ago
+            - separator [ref=e1991]
+            - generic [ref=e1992]: By Andrew Romano
+      - generic [ref=e1993]:
+        - separator [ref=e1995]
+        - generic [ref=e1997]:
+          - generic [ref=e1998]:
+            - link [ref=e2000] [cursor=pointer]:
+              - /url: ./read/CBMiigFBVV95cUxPM2daam5ZcnBFVDFRTzEzNTUxQnVpZWRDT1FXSENJUWlhUEZCNFhNU0FuUjdpTG9MdTZxZTV5TFlVMlh0eGNmbWM5YmZaeUxrZUh5dTlHa1NuRDVMMGFKVFBZZUVBX3k3ZDlrMms1YXhvV1NncE1IWjN3am5oSVVWVURpY0M5R25nTnc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2002]:
+              - generic [ref=e2003]:
+                - generic [ref=e2006]: The New York Times
+                - generic [ref=e2010]:
+                  - generic:
+                    - button "More - Pentagon Puts Iran War Cost at $29 Billion as Hegseth Deflects on Funding" [ref=e2011] [cursor=pointer]:
+                      - img [ref=e2013]
+                    - tooltip [ref=e2015]: More
+              - link "Pentagon Puts Iran War Cost at $29 Billion as Hegseth Deflects on Funding - The New York Times - 2 days ago - By Megan Mineiro" [ref=e2016] [cursor=pointer]:
+                - /url: ./read/CBMiigFBVV95cUxPM2daam5ZcnBFVDFRTzEzNTUxQnVpZWRDT1FXSENJUWlhUEZCNFhNU0FuUjdpTG9MdTZxZTV5TFlVMlh0eGNmbWM5YmZaeUxrZUh5dTlHa1NuRDVMMGFKVFBZZUVBX3k3ZDlrMms1YXhvV1NncE1IWjN3am5oSVVWVURpY0M5R25nTnc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Pentagon Puts Iran War Cost at $29 Billion as Hegseth Deflects on Funding
+            - figure [ref=e2017]
+          - generic [ref=e2018]:
+            - time [ref=e2019]: 2 days ago
+            - separator [ref=e2020]
+            - generic [ref=e2021]: By Megan Mineiro
+      - generic [ref=e2022]:
+        - separator [ref=e2024]
+        - generic [ref=e2026]:
+          - generic [ref=e2027]:
+            - link [ref=e2029] [cursor=pointer]:
+              - /url: ./read/CBMirAFBVV95cUxNVTczVHlnVjF3YVZaT1NHZFpIakZpYU5lUWZuMTM3bU4tLWpZYWcwRHg2TWg3OG1hODNXN2FMa1lqVXF6TmNjbzl1VlY2U3RxZWNVNzJkYUZVeDlVd3ZyN0tSdkN5OWowZV9fUGRxSVNpUU9EQXhwMjNkOEtZOGlqZGRqaDQ0SGZSb3h5bU9MeFVzZWluT3ZsODY1OXg1Sy1XSHVieDVVOC1FX0hH0gGyAUFVX3lxTE9ZeGJTeGQ4R0ZvNjU0b09ONjZxVWVSdHJ2Vmh6YVRZeWtMTEhZODFNUTlIWUhpVWMyanFqT2U0dU9uOEdtM0JsbVp1STVpd1djNzVUXy1xYzlfSmdFR3RZay05dlJaaWpqTUxyZk55aXpGdDRnTHZBX1J6NXV2dUtMenlpUkM3UmVBbVQyM3YySGZxYkhLR2JBSFFlMXh6cURaenktNnhURWZUMnA0Z3BIQWc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2031]:
+              - generic [ref=e2032]:
+                - generic [ref=e2035]: Al Jazeera
+                - generic [ref=e2039]:
+                  - generic:
+                    - 'button "More - Iran war day 70: US, Iran trade fire in Hormuz amid ceasefire tensions" [ref=e2040] [cursor=pointer]':
+                      - img [ref=e2042]
+                    - tooltip [ref=e2044]: More
+              - 'link "Iran war day 70: US, Iran trade fire in Hormuz amid ceasefire tensions - Al Jazeera - 6 days ago - By Elizabeth Melimopoulos" [ref=e2045] [cursor=pointer]':
+                - /url: ./read/CBMirAFBVV95cUxNVTczVHlnVjF3YVZaT1NHZFpIakZpYU5lUWZuMTM3bU4tLWpZYWcwRHg2TWg3OG1hODNXN2FMa1lqVXF6TmNjbzl1VlY2U3RxZWNVNzJkYUZVeDlVd3ZyN0tSdkN5OWowZV9fUGRxSVNpUU9EQXhwMjNkOEtZOGlqZGRqaDQ0SGZSb3h5bU9MeFVzZWluT3ZsODY1OXg1Sy1XSHVieDVVOC1FX0hH0gGyAUFVX3lxTE9ZeGJTeGQ4R0ZvNjU0b09ONjZxVWVSdHJ2Vmh6YVRZeWtMTEhZODFNUTlIWUhpVWMyanFqT2U0dU9uOEdtM0JsbVp1STVpd1djNzVUXy1xYzlfSmdFR3RZay05dlJaaWpqTUxyZk55aXpGdDRnTHZBX1J6NXV2dUtMenlpUkM3UmVBbVQyM3YySGZxYkhLR2JBSFFlMXh6cURaenktNnhURWZUMnA0Z3BIQWc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran war day 70: US, Iran trade fire in Hormuz amid ceasefire tensions"
+            - figure [ref=e2046]
+          - generic [ref=e2047]:
+            - time [ref=e2048]: 6 days ago
+            - separator [ref=e2049]
+            - generic [ref=e2050]: By Elizabeth Melimopoulos
+      - generic [ref=e2051]:
+        - separator [ref=e2053]
+        - generic [ref=e2055]:
+          - generic [ref=e2056]:
+            - link [ref=e2058] [cursor=pointer]:
+              - /url: ./read/CBMifEFVX3lxTE92bFJWdGE5aVlfSE5XUTBaTmpTTnFpdng1SGRsbUNoTG5hdDhwMHlSYjE5T2NVdGtVN0dJOXZIanMwRDNlYVAtaUd2WDZ1ZkNGYVZiSHBrWjIzQzF3ZkM4ZjhjNlhoRjhHVnMyam01Rkhya3JEZlgwOTdLNTM?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2060]:
+              - generic [ref=e2061]:
+                - generic [ref=e2064]: CNN
+                - generic [ref=e2068]:
+                  - generic:
+                    - 'button "More - Fact check: Trump falsely claims the inflation rate was just 1.7% prior to the Iran war" [ref=e2069] [cursor=pointer]':
+                      - img [ref=e2071]
+                    - tooltip [ref=e2073]: More
+              - 'link "Fact check: Trump falsely claims the inflation rate was just 1.7% prior to the Iran war - CNN - 4 hours ago - By Daniel Dale" [ref=e2074] [cursor=pointer]':
+                - /url: ./read/CBMifEFVX3lxTE92bFJWdGE5aVlfSE5XUTBaTmpTTnFpdng1SGRsbUNoTG5hdDhwMHlSYjE5T2NVdGtVN0dJOXZIanMwRDNlYVAtaUd2WDZ1ZkNGYVZiSHBrWjIzQzF3ZkM4ZjhjNlhoRjhHVnMyam01Rkhya3JEZlgwOTdLNTM?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Fact check: Trump falsely claims the inflation rate was just 1.7% prior to the Iran war"
+            - figure [ref=e2075]
+          - generic [ref=e2076]:
+            - time [ref=e2077]: 4 hours ago
+            - separator [ref=e2078]
+            - generic [ref=e2079]: By Daniel Dale
+      - generic [ref=e2080]:
+        - separator [ref=e2082]
+        - generic [ref=e2084]:
+          - generic [ref=e2085]:
+            - link [ref=e2087] [cursor=pointer]:
+              - /url: ./read/CBMixAFBVV95cUxOZnNrYUc2Sml4cXhlRWNQVURVYzJoWDhqb1lBamtNbzJUdnFlMUd6VXFhVlBvVTRGa3FTd2dFc3p4ZF9fUlRHam5DdXF5eXlXSFJRcFdCQkhsaEdYbVNEcHNwb3RmS2VlNHZncHdwUV9ZSkdoS3I4Z09Yel9MTFdBdlc5dkRVcmFtS09GeExIVnBzRGM4bjd4SkNaNGpGeTlTcVJtcnFjTGxCTzhiOTZlTXhubXgyM1ZmcVJvYnVkZF9xLV9O?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2089]:
+              - generic [ref=e2090]:
+                - generic [ref=e2093]: NPR
+                - generic [ref=e2097]:
+                  - generic:
+                    - button "More - War in Iran costs $29 billion so far. And, students are finally improving in math" [ref=e2098] [cursor=pointer]:
+                      - img [ref=e2100]
+                    - tooltip [ref=e2102]: More
+              - link "War in Iran costs $29 billion so far. And, students are finally improving in math - NPR - 10 hours ago - By Brittney Melton" [ref=e2103] [cursor=pointer]:
+                - /url: ./read/CBMixAFBVV95cUxOZnNrYUc2Sml4cXhlRWNQVURVYzJoWDhqb1lBamtNbzJUdnFlMUd6VXFhVlBvVTRGa3FTd2dFc3p4ZF9fUlRHam5DdXF5eXlXSFJRcFdCQkhsaEdYbVNEcHNwb3RmS2VlNHZncHdwUV9ZSkdoS3I4Z09Yel9MTFdBdlc5dkRVcmFtS09GeExIVnBzRGM4bjd4SkNaNGpGeTlTcVJtcnFjTGxCTzhiOTZlTXhubXgyM1ZmcVJvYnVkZF9xLV9O?hl=en-US&gl=US&ceid=US%3Aen
+                - text: War in Iran costs $29 billion so far. And, students are finally improving in math
+            - figure [ref=e2104]
+          - generic [ref=e2105]:
+            - time [ref=e2106]: 10 hours ago
+            - separator [ref=e2107]
+            - generic [ref=e2108]: By Brittney Melton
+      - generic [ref=e2109]:
+        - separator [ref=e2111]
+        - generic [ref=e2113]:
+          - generic [ref=e2114]:
+            - link [ref=e2116] [cursor=pointer]:
+              - /url: ./read/CBMimAFBVV95cUxOQV9ndXFlNGExSXRaay1vRURsRU16SWZNcXpjNTk3dVJwRE9uR3BlSU11LTRjaWVSTTdvN2pxRlBjY2N3dmRTQm1abElWY1phTkhrdHhJbzJucV9BTDRiRDJVTW5sa0tzSFZEYU9uWEMxV0t4MHduNEYzUGt3Y3pFRkk3amIyOVo0Y25kam9nQXR3b0FUVlBpNw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2118]:
+              - generic [ref=e2119]:
+                - generic [ref=e2122]: Reuters
+                - generic [ref=e2126]:
+                  - generic:
+                    - button "More - World markets feel the strain as US–Iran war grinds on" [ref=e2127] [cursor=pointer]:
+                      - img [ref=e2129]
+                    - tooltip [ref=e2131]: More
+              - link "World markets feel the strain as US–Iran war grinds on - Reuters - 2 days ago - By Dhara Ranasinghe & Karin Strohecker" [ref=e2132] [cursor=pointer]:
+                - /url: ./read/CBMimAFBVV95cUxOQV9ndXFlNGExSXRaay1vRURsRU16SWZNcXpjNTk3dVJwRE9uR3BlSU11LTRjaWVSTTdvN2pxRlBjY2N3dmRTQm1abElWY1phTkhrdHhJbzJucV9BTDRiRDJVTW5sa0tzSFZEYU9uWEMxV0t4MHduNEYzUGt3Y3pFRkk3amIyOVo0Y25kam9nQXR3b0FUVlBpNw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: World markets feel the strain as US–Iran war grinds on
+            - figure [ref=e2133]
+          - generic [ref=e2134]:
+            - time [ref=e2135]: 2 days ago
+            - separator [ref=e2136]
+            - generic [ref=e2137]: By Dhara Ranasinghe & Karin Strohecker
+      - generic [ref=e2138]:
+        - separator [ref=e2140]
+        - generic [ref=e2142]:
+          - generic [ref=e2143]:
+            - link [ref=e2145] [cursor=pointer]:
+              - /url: ./read/CBMinwFBVV95cUxPNnl6MlR6YUQ0cFdpMVUxUnlnNnhoYTBSWVVWaWs4a2ZZRVhsMDBEMU5lZTFidHZtb01YcG9vT2tLcEdJV3RjM3VlcmFBdTJrS3pDZklTd3JCWmNsMnd3T2EyQ0R6WXhYRUFVd3NoZ0NSQjdXN05kanE1cUpMX2JBVnRSTUpOUGxkS1pxUnhOa3cyZnRHTVRpcHQ0Yzg0MXPSAaQBQVVfeXFMT3YyRUVaUFlRMmpXV1EwR21qZC1tU3JEbjktSmUtSk9VTk1BWW9ob3dqNmxTMElUV25xRmtrTmZuWXFfY2JObmRzczMxTjV6aC1TM0oyYlljNU01OEpwTnVsb2I5bmhiTml3U1RhdlRxcE5WVjhYTzBxLWE4cWJDVndBTkZDYTZlRERUQ195RnBSdjUyYVc2UUhNazJORFRfd0IxN08?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2147]:
+              - generic [ref=e2148]:
+                - generic [ref=e2151]: Al Jazeera
+                - generic [ref=e2155]:
+                  - generic:
+                    - button "More - Italy-US ties strained as pope and Iran war dominate talks" [ref=e2156] [cursor=pointer]:
+                      - img [ref=e2158]
+                    - tooltip [ref=e2160]: More
+              - link "Italy-US ties strained as pope and Iran war dominate talks - Al Jazeera - 6 days ago" [ref=e2161] [cursor=pointer]:
+                - /url: ./read/CBMinwFBVV95cUxPNnl6MlR6YUQ0cFdpMVUxUnlnNnhoYTBSWVVWaWs4a2ZZRVhsMDBEMU5lZTFidHZtb01YcG9vT2tLcEdJV3RjM3VlcmFBdTJrS3pDZklTd3JCWmNsMnd3T2EyQ0R6WXhYRUFVd3NoZ0NSQjdXN05kanE1cUpMX2JBVnRSTUpOUGxkS1pxUnhOa3cyZnRHTVRpcHQ0Yzg0MXPSAaQBQVVfeXFMT3YyRUVaUFlRMmpXV1EwR21qZC1tU3JEbjktSmUtSk9VTk1BWW9ob3dqNmxTMElUV25xRmtrTmZuWXFfY2JObmRzczMxTjV6aC1TM0oyYlljNU01OEpwTnVsb2I5bmhiTml3U1RhdlRxcE5WVjhYTzBxLWE4cWJDVndBTkZDYTZlRERUQ195RnBSdjUyYVc2UUhNazJORFRfd0IxN08?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Italy-US ties strained as pope and Iran war dominate talks
+            - figure [ref=e2162]
+          - time [ref=e2164]: 6 days ago
+      - generic [ref=e2165]:
+        - separator [ref=e2167]
+        - generic [ref=e2169]:
+          - generic [ref=e2170]:
+            - link [ref=e2172] [cursor=pointer]:
+              - /url: ./read/CBMitAFBVV95cUxOejlQbUtRWXNCSnpJNXd5d1ZLQW9mbmxZZjRQRVZmVlJkdF8tM2I2NG1mQUVfYUVOTVAybXY0SEgwWWFTRm9paThMc2RNNDVVaGhxTGJkYkNBRlpybWJsYnhLX05kTDlFcU0xV0RqTFUzN2FiRG1IckNHQzY0cWJneGotSWdiUnRiekVmci1zeE9UTV9uMGFSRWw5WmxtNF9Ibk9Jb0hyR1dQTGp0czdEQVJVdVg?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2174]:
+              - generic [ref=e2175]:
+                - generic [ref=e2178]: Bloomberg.com
+                - generic [ref=e2182]:
+                  - generic:
+                    - button "More - Trump Repeats War Threats Against Iran Ahead of Meeting With Xi" [ref=e2183] [cursor=pointer]:
+                      - img [ref=e2185]
+                    - tooltip [ref=e2187]: More
+              - link "Trump Repeats War Threats Against Iran Ahead of Meeting With Xi - Bloomberg.com - 13 hours ago - By Patrick Sykes & Omar Tamo" [ref=e2188] [cursor=pointer]:
+                - /url: ./read/CBMitAFBVV95cUxOejlQbUtRWXNCSnpJNXd5d1ZLQW9mbmxZZjRQRVZmVlJkdF8tM2I2NG1mQUVfYUVOTVAybXY0SEgwWWFTRm9paThMc2RNNDVVaGhxTGJkYkNBRlpybWJsYnhLX05kTDlFcU0xV0RqTFUzN2FiRG1IckNHQzY0cWJneGotSWdiUnRiekVmci1zeE9UTV9uMGFSRWw5WmxtNF9Ibk9Jb0hyR1dQTGp0czdEQVJVdVg?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump Repeats War Threats Against Iran Ahead of Meeting With Xi
+            - figure [ref=e2189]
+          - generic [ref=e2190]:
+            - time [ref=e2191]: 13 hours ago
+            - separator [ref=e2192]
+            - generic [ref=e2193]: By Patrick Sykes & Omar Tamo
+      - generic [ref=e2194]:
+        - separator [ref=e2196]
+        - generic [ref=e2198]:
+          - generic [ref=e2199]:
+            - link [ref=e2201] [cursor=pointer]:
+              - /url: ./read/CBMiwAFBVV95cUxOTVVFMkg1RWEyY2p4SFJYUW1ELWU5Qm85RVpYZHBFSFlfbzV3djU3REZwaHZuYnZ3Y0pkb3B4YlQwZTFqcFpJUFY1VDNaZktGaGI2c2RXc0QzYnhteU5xTjRuUGI1cXc5S2p0ZXQwbDk3S1JheXdBZExXbDd5QVo2M2tlaUxoc1poaVl2QlVOekxiTkNNUXlfbjBXUnVobTVMNzBKdXJMVFlhVXlQN3R6VEhjOWlUVi1ya2hoYmxneGLSAcgBQVVfeXFMTmR5SF9hSm9oSFFiWXVvS2hyYzVXWWdkUm5idmw2TkxLMHp1cXROZHhIZG4tbGdpdi1qYnJmWFRNbjllY1kzbU1ZazFfR1BqMlRYRmxLeHJLVDE5MG90VnFYN2ZCWWtHdHRqbjNDUVJadlhwMVhyVFJsVDQ1d0pIRmEwaXdXcVJaQTdEVmNXV2JWbjlXMFNlMGszQk1ETTN6dmR1TExCUUZuRTFWZ0daUy1QUE9RVUN4bnVfMld4Rl9yaVBwbTJyeXQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2203]:
+              - generic [ref=e2204]:
+                - generic [ref=e2207]: NDTV
+                - generic [ref=e2211]:
+                  - generic:
+                    - 'button "More - ''Don''t Have Control Over Our Enriched Uranium'': Iran Minister" [ref=e2212] [cursor=pointer]':
+                      - img [ref=e2214]
+                    - tooltip [ref=e2216]: More
+              - 'link "''Don''t Have Control Over Our Enriched Uranium'': Iran Minister - NDTV - 7 hours ago - By Samiran Mishra & Vishnu Som" [ref=e2217] [cursor=pointer]':
+                - /url: ./read/CBMiwAFBVV95cUxOTVVFMkg1RWEyY2p4SFJYUW1ELWU5Qm85RVpYZHBFSFlfbzV3djU3REZwaHZuYnZ3Y0pkb3B4YlQwZTFqcFpJUFY1VDNaZktGaGI2c2RXc0QzYnhteU5xTjRuUGI1cXc5S2p0ZXQwbDk3S1JheXdBZExXbDd5QVo2M2tlaUxoc1poaVl2QlVOekxiTkNNUXlfbjBXUnVobTVMNzBKdXJMVFlhVXlQN3R6VEhjOWlUVi1ya2hoYmxneGLSAcgBQVVfeXFMTmR5SF9hSm9oSFFiWXVvS2hyYzVXWWdkUm5idmw2TkxLMHp1cXROZHhIZG4tbGdpdi1qYnJmWFRNbjllY1kzbU1ZazFfR1BqMlRYRmxLeHJLVDE5MG90VnFYN2ZCWWtHdHRqbjNDUVJadlhwMVhyVFJsVDQ1d0pIRmEwaXdXcVJaQTdEVmNXV2JWbjlXMFNlMGszQk1ETTN6dmR1TExCUUZuRTFWZ0daUy1QUE9RVUN4bnVfMld4Rl9yaVBwbTJyeXQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "'Don't Have Control Over Our Enriched Uranium': Iran Minister"
+            - figure [ref=e2218]
+          - generic [ref=e2219]:
+            - time [ref=e2220]: 7 hours ago
+            - separator [ref=e2221]
+            - generic [ref=e2222]: By Samiran Mishra & Vishnu Som
+      - generic [ref=e2223]:
+        - separator [ref=e2225]
+        - generic [ref=e2227]:
+          - generic [ref=e2228]:
+            - link [ref=e2230] [cursor=pointer]:
+              - /url: ./read/CBMiugFBVV95cUxPMmNvX01KRDlNbmVOZGFvSVV1NkRnNjBrVzVIZElzSFd0Ulc1Ni1DdVIzc2hERFBpWXdUSVI2dUo1d3Roa3dodlRnZkxDalVGMGYyWE1TMkVFM3hWZDd2X19WdnZoUTFJZXZhek1IeF9zdU5tWWpTRERBQnlXYzJiR0EwTVRzRHdFMXRpXzBqZW5zNXhmSUViNmExWkkwZ1IxbEh3bjBkbGNCVkQyeS1RMlExRkNDdy1UNHc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2232]:
+              - generic [ref=e2233]:
+                - generic [ref=e2236]: Honolulu Star-Advertiser
+                - generic [ref=e2240]:
+                  - generic:
+                    - button "More - Trump says U.S. does not need China to end Iran war" [ref=e2241] [cursor=pointer]:
+                      - img [ref=e2243]
+                    - tooltip [ref=e2245]: More
+              - link "Trump says U.S. does not need China to end Iran war - Honolulu Star-Advertiser - 14 hours ago - By Gram Slattery & Marwa Rashad" [ref=e2246] [cursor=pointer]:
+                - /url: ./read/CBMiugFBVV95cUxPMmNvX01KRDlNbmVOZGFvSVV1NkRnNjBrVzVIZElzSFd0Ulc1Ni1DdVIzc2hERFBpWXdUSVI2dUo1d3Roa3dodlRnZkxDalVGMGYyWE1TMkVFM3hWZDd2X19WdnZoUTFJZXZhek1IeF9zdU5tWWpTRERBQnlXYzJiR0EwTVRzRHdFMXRpXzBqZW5zNXhmSUViNmExWkkwZ1IxbEh3bjBkbGNCVkQyeS1RMlExRkNDdy1UNHc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump says U.S. does not need China to end Iran war
+            - figure [ref=e2247]
+          - generic [ref=e2248]:
+            - time [ref=e2249]: 14 hours ago
+            - separator [ref=e2250]
+            - generic [ref=e2251]: By Gram Slattery & Marwa Rashad
+      - generic [ref=e2252]:
+        - separator [ref=e2254]
+        - generic [ref=e2256]:
+          - generic [ref=e2257]:
+            - link [ref=e2259] [cursor=pointer]:
+              - /url: ./read/CBMic0FVX3lxTE5PTEszRmlINW83RG5ZR1ZQSVIwNVQ4bmRsMGNYNG5LcDhaZjhONFNROUVnYkxKelY0VWlyWWp1WGw5UkdpZW9sVjF3S2lGREdQZ0VLRXZ5eGI0Uk9IUE5FbGMyUGhrUzIzOTBCZUMzam5iM1U?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2261]:
+              - generic [ref=e2262]:
+                - generic [ref=e2265]: NPR
+                - generic [ref=e2269]:
+                  - generic:
+                    - button "More - Trump lands in China as Iran war smolders" [ref=e2270] [cursor=pointer]:
+                      - img [ref=e2272]
+                    - tooltip [ref=e2274]: More
+              - link "Trump lands in China as Iran war smolders - NPR - 2 days ago - By Tamara Keith" [ref=e2275] [cursor=pointer]:
+                - /url: ./read/CBMic0FVX3lxTE5PTEszRmlINW83RG5ZR1ZQSVIwNVQ4bmRsMGNYNG5LcDhaZjhONFNROUVnYkxKelY0VWlyWWp1WGw5UkdpZW9sVjF3S2lGREdQZ0VLRXZ5eGI0Uk9IUE5FbGMyUGhrUzIzOTBCZUMzam5iM1U?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump lands in China as Iran war smolders
+            - figure [ref=e2276]
+          - generic [ref=e2277]:
+            - time [ref=e2278]: 2 days ago
+            - separator [ref=e2279]
+            - generic [ref=e2280]: By Tamara Keith
+      - generic [ref=e2281]:
+        - separator [ref=e2283]
+        - generic [ref=e2285]:
+          - generic [ref=e2286]:
+            - link [ref=e2288] [cursor=pointer]:
+              - /url: ./read/CBMi0AFBVV95cUxNUEZCbVk5d0ZqTlJadkFyX3VRS0NHd0h2ZS13OG1uZk9ERWl5QUNxWUk1LVRtd3JoTHY1ZGtxWnRGTDFfWUhGLUtpekhqRnRra05PT1JZeFNRUUQtR21qU3NnSmgzd05jYVVnT3FsdElVU3Q3azd5Z283aE5CTHZhTkw2cS14RjhiNW05Yzk1dkFrdHAwYkpUNlFCOWZNZU9mZ29xZUwwS1BnYWpCUHkxQXZaRGc3OHpJWmNpQ3VuLVpfWkdDaWJFTEU5aEhEVW1L0gHWAUFVX3lxTE05bEZNNEpxMVhhd1ZTaWRFUUFWUnE3SVlDTzNBNmw5RXVwa3NXMHQ3RmhCbGJiSHNHTzUzRk9Mekp1Y2lXa0wzUVhnRFZQM2pBVGtHWlFtWlE1akdfOFhtb204TWVua25TOHR2X3lJWDVndnpxTEdRelQxYU1WV0tLTjJLLVplYkNpMWtZZDBFZ214RWpwUFF4SUxHOW56UWhEZE1GZThPM053RUFXWW9LUzE3azFuSk5pZy1XX2VIN09oMmI3bVZtMkdCckFYcHFCajVVUEE?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2290]:
+              - generic [ref=e2291]:
+                - generic [ref=e2294]: PBS
+                - generic [ref=e2298]:
+                  - generic:
+                    - 'button "More - WATCH: Murray calls Pentagon''s Iran war cost estimate ''suspiciously low,'' presses for damage price tag" [ref=e2299] [cursor=pointer]':
+                      - img [ref=e2301]
+                    - tooltip [ref=e2303]: More
+              - 'link "WATCH: Murray calls Pentagon''s Iran war cost estimate ''suspiciously low,'' presses for damage price tag - PBS - Yesterday - By Maria Ramirez Uribe" [ref=e2304] [cursor=pointer]':
+                - /url: ./read/CBMi0AFBVV95cUxNUEZCbVk5d0ZqTlJadkFyX3VRS0NHd0h2ZS13OG1uZk9ERWl5QUNxWUk1LVRtd3JoTHY1ZGtxWnRGTDFfWUhGLUtpekhqRnRra05PT1JZeFNRUUQtR21qU3NnSmgzd05jYVVnT3FsdElVU3Q3azd5Z283aE5CTHZhTkw2cS14RjhiNW05Yzk1dkFrdHAwYkpUNlFCOWZNZU9mZ29xZUwwS1BnYWpCUHkxQXZaRGc3OHpJWmNpQ3VuLVpfWkdDaWJFTEU5aEhEVW1L0gHWAUFVX3lxTE05bEZNNEpxMVhhd1ZTaWRFUUFWUnE3SVlDTzNBNmw5RXVwa3NXMHQ3RmhCbGJiSHNHTzUzRk9Mekp1Y2lXa0wzUVhnRFZQM2pBVGtHWlFtWlE1akdfOFhtb204TWVua25TOHR2X3lJWDVndnpxTEdRelQxYU1WV0tLTjJLLVplYkNpMWtZZDBFZ214RWpwUFF4SUxHOW56UWhEZE1GZThPM053RUFXWW9LUzE3azFuSk5pZy1XX2VIN09oMmI3bVZtMkdCckFYcHFCajVVUEE?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "WATCH: Murray calls Pentagon's Iran war cost estimate 'suspiciously low,' presses for damage price tag"
+            - figure [ref=e2305]
+          - generic [ref=e2306]:
+            - time [ref=e2307]: Yesterday
+            - separator [ref=e2308]
+            - generic [ref=e2309]: By Maria Ramirez Uribe
+      - generic [ref=e2310]:
+        - separator [ref=e2312]
+        - generic [ref=e2314]:
+          - generic [ref=e2315]:
+            - link [ref=e2317] [cursor=pointer]:
+              - /url: ./read/CBMiiAFBVV95cUxQWnhyaS1tS3NVV19VeVRlS1RUeUhFblVCTkRCWmg2Z2YwTW1uR051ZFctc3F2eEcyN29hbkJkLUY3THpPVzVaYVRlcTRybGlrTGVsX3ZvTFJyQmRELVNHckg3Nk9uOUw3V2RyN2lZY0dIMW1jLWVQSUVTdXBTZGpuVE55cDBQcG01?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2319]:
+              - generic [ref=e2320]:
+                - generic [ref=e2323]: Radio Free Europe/Radio Liberty
+                - generic [ref=e2327]:
+                  - generic:
+                    - button "More - Prominent Rights Lawyer Sotoudeh Released On Bail" [ref=e2328] [cursor=pointer]:
+                      - img [ref=e2330]
+                    - tooltip [ref=e2332]: More
+              - link "Prominent Rights Lawyer Sotoudeh Released On Bail - Radio Free Europe/Radio Liberty - 16 hours ago - By Golnaz Esfandiari" [ref=e2333] [cursor=pointer]:
+                - /url: ./read/CBMiiAFBVV95cUxQWnhyaS1tS3NVV19VeVRlS1RUeUhFblVCTkRCWmg2Z2YwTW1uR051ZFctc3F2eEcyN29hbkJkLUY3THpPVzVaYVRlcTRybGlrTGVsX3ZvTFJyQmRELVNHckg3Nk9uOUw3V2RyN2lZY0dIMW1jLWVQSUVTdXBTZGpuVE55cDBQcG01?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Prominent Rights Lawyer Sotoudeh Released On Bail
+            - figure [ref=e2334]
+          - generic [ref=e2335]:
+            - time [ref=e2336]: 16 hours ago
+            - separator [ref=e2337]
+            - generic [ref=e2338]: By Golnaz Esfandiari
+      - generic [ref=e2339]:
+        - separator [ref=e2341]
+        - generic [ref=e2343]:
+          - generic [ref=e2344]:
+            - link [ref=e2346] [cursor=pointer]:
+              - /url: ./read/CBMiwgFBVV95cUxNcWhqd2haNHowUFBPZURfSjRKWHd3OWlIVDZJZHNfSFNPNG15eVNfYlRNUWNxeEtKNzNsOVgyVlF5bzRfNlh3WWQyeF9HaW9tRExCS085TUxpVnNOSDNPcmJDb196WXNKcUx1a21maXFiRV9JRVFydUdHQlFKQUZ6a01PeUk0SzFpRmt6ckVKd3RlSG5NaUNFU2JRd0ZibXF5M2tnWmlIck1yZ1JOLUF6ZzRhRGdVRC1falhsZzc5TzBZQQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2348]:
+              - generic [ref=e2349]:
+                - generic [ref=e2352]: The Times of Israel
+                - generic [ref=e2356]:
+                  - generic:
+                    - button "More - Republican-controlled US Senate backs Trump on Iran war despite deadline lapse" [ref=e2357] [cursor=pointer]:
+                      - img [ref=e2359]
+                    - tooltip [ref=e2361]: More
+              - link "Republican-controlled US Senate backs Trump on Iran war despite deadline lapse - The Times of Israel - 4 hours ago" [ref=e2362] [cursor=pointer]:
+                - /url: ./read/CBMiwgFBVV95cUxNcWhqd2haNHowUFBPZURfSjRKWHd3OWlIVDZJZHNfSFNPNG15eVNfYlRNUWNxeEtKNzNsOVgyVlF5bzRfNlh3WWQyeF9HaW9tRExCS085TUxpVnNOSDNPcmJDb196WXNKcUx1a21maXFiRV9JRVFydUdHQlFKQUZ6a01PeUk0SzFpRmt6ckVKd3RlSG5NaUNFU2JRd0ZibXF5M2tnWmlIck1yZ1JOLUF6ZzRhRGdVRC1falhsZzc5TzBZQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Republican-controlled US Senate backs Trump on Iran war despite deadline lapse
+            - figure [ref=e2363]
+          - time [ref=e2365]: 4 hours ago
+      - generic [ref=e2366]:
+        - separator [ref=e2368]
+        - generic [ref=e2370]:
+          - generic [ref=e2371]:
+            - link [ref=e2373] [cursor=pointer]:
+              - /url: ./read/CBMi3wFBVV95cUxOMHFqcExjdXl0eERzU0hGNWV5bzFYMnIwekJCLVdWczhVOHJySVVYdjdsakRrWVN4QU8tdHZSVFdCWjNZQmVWcVZmclpxd3gyZVFobnVhZ0ptWWZ1UF82aFFZUzluOS1zb0k3S2Z4d0VvSGpXOTBzNEZkazJneGZ0akc1UWVtVFI0aDNzbTR5TVJEcFR1X0ZhTmgxa1B0dElndHdGOE1aM0Jvc19jZlpmeWVUbVJqMHMtMjZWbzZuclZ2eFVTN28xbEIzdjhMeU1aZnA3U2E4N1RzQ1lobmlR?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2375]:
+              - generic [ref=e2376]:
+                - generic [ref=e2379]: Los Angeles Times
+                - generic [ref=e2383]:
+                  - generic:
+                    - button "More - Trump arrives in Beijing for talks with China's Xi on Iran war, trade and U.S. arms sales to Taiwan" [ref=e2384] [cursor=pointer]:
+                      - img [ref=e2386]
+                    - tooltip [ref=e2388]: More
+              - link "Trump arrives in Beijing for talks with China's Xi on Iran war, trade and U.S. arms sales to Taiwan - Los Angeles Times - 7 hours ago - By Aamer Madhani, Josh Boak & Will Weissert" [ref=e2389] [cursor=pointer]:
+                - /url: ./read/CBMi3wFBVV95cUxOMHFqcExjdXl0eERzU0hGNWV5bzFYMnIwekJCLVdWczhVOHJySVVYdjdsakRrWVN4QU8tdHZSVFdCWjNZQmVWcVZmclpxd3gyZVFobnVhZ0ptWWZ1UF82aFFZUzluOS1zb0k3S2Z4d0VvSGpXOTBzNEZkazJneGZ0akc1UWVtVFI0aDNzbTR5TVJEcFR1X0ZhTmgxa1B0dElndHdGOE1aM0Jvc19jZlpmeWVUbVJqMHMtMjZWbzZuclZ2eFVTN28xbEIzdjhMeU1aZnA3U2E4N1RzQ1lobmlR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump arrives in Beijing for talks with China's Xi on Iran war, trade and U.S. arms sales to Taiwan
+            - figure [ref=e2390]
+          - generic [ref=e2391]:
+            - time [ref=e2392]: 7 hours ago
+            - separator [ref=e2393]
+            - generic [ref=e2394]: By Aamer Madhani, Josh Boak & Will Weissert
+      - generic [ref=e2395]:
+        - separator [ref=e2397]
+        - generic [ref=e2399]:
+          - generic [ref=e2400]:
+            - link [ref=e2402] [cursor=pointer]:
+              - /url: ./read/CBMiowFBVV95cUxNX2YtQ3B2NlBfTUd1TlAzWGpfS3pOVWJhU0k0TjEzWnpxRHJDdFpQRTl3MmpnZGV4TVc0SjNmeXhUcm1OX19VQ2FwVmxEdVBlLU9mNl9YeERoZ3pwZGoyOFI3UmZNdktUcDF6Y0Z5YUN3cWVxa2hCZUd1cmRSaUlldV9ucEh2cFVuLWdmRVNMNjViUk14eWFOajNWOFQyQjZIRXhV?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2404]:
+              - generic [ref=e2405]:
+                - generic [ref=e2408]: The Independent
+                - generic [ref=e2412]:
+                  - generic:
+                    - button "More - Trump’s remarkable military failure shows abject fiasco of his Iran war" [ref=e2413] [cursor=pointer]:
+                      - img [ref=e2415]
+                    - tooltip [ref=e2417]: More
+              - link "Trump’s remarkable military failure shows abject fiasco of his Iran war - The Independent - 6 hours ago - By Sam Kiley" [ref=e2418] [cursor=pointer]:
+                - /url: ./read/CBMiowFBVV95cUxNX2YtQ3B2NlBfTUd1TlAzWGpfS3pOVWJhU0k0TjEzWnpxRHJDdFpQRTl3MmpnZGV4TVc0SjNmeXhUcm1OX19VQ2FwVmxEdVBlLU9mNl9YeERoZ3pwZGoyOFI3UmZNdktUcDF6Y0Z5YUN3cWVxa2hCZUd1cmRSaUlldV9ucEh2cFVuLWdmRVNMNjViUk14eWFOajNWOFQyQjZIRXhV?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump’s remarkable military failure shows abject fiasco of his Iran war
+            - figure [ref=e2419]
+          - generic [ref=e2420]:
+            - time [ref=e2421]: 6 hours ago
+            - separator [ref=e2422]
+            - generic [ref=e2423]: By Sam Kiley
+      - generic [ref=e2424]:
+        - separator [ref=e2426]
+        - generic [ref=e2428]:
+          - generic [ref=e2429]:
+            - link [ref=e2431] [cursor=pointer]:
+              - /url: ./read/CBMifEFVX3lxTE1NZDA3bVB6aWJPcVRfX1UzbmtXX3dycjdVMTR1cnNkQW5vWl8yZjBuenEzRmtDZ1pldnJRY1FDSThTY1RadHRsY1hoZHpEOVhVY1IxQkZ1TlpFWjJ4cTdWMVdFNFotY3F6ZUJLcExhdEx4V0taN29naUFkLVk?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2433]:
+              - generic [ref=e2434]:
+                - generic [ref=e2437]: The New York Times
+                - generic [ref=e2441]:
+                  - generic:
+                    - button "More - Inflation Jumps as War-Driven Energy Costs Drive Up Prices" [ref=e2442] [cursor=pointer]:
+                      - img [ref=e2444]
+                    - tooltip [ref=e2446]: More
+              - link "Inflation Jumps as War-Driven Energy Costs Drive Up Prices - The New York Times - 2 days ago" [ref=e2447] [cursor=pointer]:
+                - /url: ./read/CBMifEFVX3lxTE1NZDA3bVB6aWJPcVRfX1UzbmtXX3dycjdVMTR1cnNkQW5vWl8yZjBuenEzRmtDZ1pldnJRY1FDSThTY1RadHRsY1hoZHpEOVhVY1IxQkZ1TlpFWjJ4cTdWMVdFNFotY3F6ZUJLcExhdEx4V0taN29naUFkLVk?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Inflation Jumps as War-Driven Energy Costs Drive Up Prices
+            - figure [ref=e2448]
+          - time [ref=e2450]: 2 days ago
+      - generic [ref=e2451]:
+        - separator [ref=e2453]
+        - generic [ref=e2455]:
+          - generic [ref=e2456]:
+            - link [ref=e2458] [cursor=pointer]:
+              - /url: ./read/CBMitgFBVV95cUxNOHVNRkd3UHdqTXpyNHV1b2pWYWhyUWZ5UUhQQlpnVGtrZmZUbEVpNm1tUUE5TnpRUFVTVVotSS1vVTYzRUZ3cVJmSlpLclVzT1NUNld3eUZUWEphMG50b0lOX3hNVGlQNkE3elZERmNNYy1xdm54eGVyOGRLajBERmtESU1UazR5YmZCX0xfM2pjV2tobDZ0TWFleDV2N05rZjR0S3o4R09EYk1TQ2lsUEJBYVJBdw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2460]:
+              - generic [ref=e2461]:
+                - generic [ref=e2464]: Forbes
+                - generic [ref=e2468]:
+                  - generic:
+                    - button "More - All The Shortages Caused By The Iran War—So Far" [ref=e2469] [cursor=pointer]:
+                      - img [ref=e2471]
+                    - tooltip [ref=e2473]: More
+              - link "All The Shortages Caused By The Iran War—So Far - Forbes - 8 hours ago - By Mary Whitfill" [ref=e2474] [cursor=pointer]:
+                - /url: ./read/CBMitgFBVV95cUxNOHVNRkd3UHdqTXpyNHV1b2pWYWhyUWZ5UUhQQlpnVGtrZmZUbEVpNm1tUUE5TnpRUFVTVVotSS1vVTYzRUZ3cVJmSlpLclVzT1NUNld3eUZUWEphMG50b0lOX3hNVGlQNkE3elZERmNNYy1xdm54eGVyOGRLajBERmtESU1UazR5YmZCX0xfM2pjV2tobDZ0TWFleDV2N05rZjR0S3o4R09EYk1TQ2lsUEJBYVJBdw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: All The Shortages Caused By The Iran War—So Far
+            - figure [ref=e2475]
+          - generic [ref=e2476]:
+            - time [ref=e2477]: 8 hours ago
+            - separator [ref=e2478]
+            - generic [ref=e2479]: By Mary Whitfill
+      - generic [ref=e2480]:
+        - separator [ref=e2482]
+        - generic [ref=e2484]:
+          - generic [ref=e2485]:
+            - link [ref=e2487] [cursor=pointer]:
+              - /url: ./read/CBMifEFVX3lxTFBiYUhBeUVYVXJjSm9IQ2dQTlE3TzhQcXpfZHlRd2ZnNXc1Q0JUalgtRzVac3d4UnIzMVlrWmFOVzV1bTBOaGxsU3RUMWgxbTNweTNaQ002MUIwbUpMQWY5VTllZ3IxLVU0ZGVFajJLbjhpdHNHck5TSkVZOU3SAYIBQVVfeXFMUG5Gakc2TzE0c2JlR0g4WjhETmdpTTRXYTRINVJBR0RVWDRVNS16THB5VFJfSUFiMzVtTzFzX1YyZXFxUTZ5cFFQR2ZBZ0ZWVUhWRjdLQ01BRUJwZG1kVlFLNVRLUE56ZllzVUNLWWVTeUtHQV9lWll3WGlCNVczR3huQQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2489]:
+              - generic [ref=e2490]:
+                - generic [ref=e2493]: The Hill
+                - generic [ref=e2497]:
+                  - generic:
+                    - button "More - 3 GOP senators break with leadership, vote to advance resolution to end Iran war" [ref=e2498] [cursor=pointer]:
+                      - img [ref=e2500]
+                    - tooltip [ref=e2502]: More
+              - link "3 GOP senators break with leadership, vote to advance resolution to end Iran war - The Hill - 5 hours ago - By Alexander Bolton" [ref=e2503] [cursor=pointer]:
+                - /url: ./read/CBMifEFVX3lxTFBiYUhBeUVYVXJjSm9IQ2dQTlE3TzhQcXpfZHlRd2ZnNXc1Q0JUalgtRzVac3d4UnIzMVlrWmFOVzV1bTBOaGxsU3RUMWgxbTNweTNaQ002MUIwbUpMQWY5VTllZ3IxLVU0ZGVFajJLbjhpdHNHck5TSkVZOU3SAYIBQVVfeXFMUG5Gakc2TzE0c2JlR0g4WjhETmdpTTRXYTRINVJBR0RVWDRVNS16THB5VFJfSUFiMzVtTzFzX1YyZXFxUTZ5cFFQR2ZBZ0ZWVUhWRjdLQ01BRUJwZG1kVlFLNVRLUE56ZllzVUNLWWVTeUtHQV9lWll3WGlCNVczR3huQQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: 3 GOP senators break with leadership, vote to advance resolution to end Iran war
+            - figure [ref=e2504]
+          - generic [ref=e2505]:
+            - time [ref=e2506]: 5 hours ago
+            - separator [ref=e2507]
+            - generic [ref=e2508]: By Alexander Bolton
+      - generic [ref=e2509]:
+        - separator [ref=e2511]
+        - generic [ref=e2513]:
+          - generic [ref=e2514]:
+            - link [ref=e2516] [cursor=pointer]:
+              - /url: ./read/CBMi4AFBVV95cUxQODd6aGwxblZWN0NudnRkSlNrc2VnSVNISnBFZTFXT0ZKbWlIZEhNZmtKTTdVQWZpM0UyQ3I4eXdDMFZGMG1lNlJRaGYyRnBmWlNOSXlPSzNvQ3ZUSzRINnNoS2QwS0dpOVN6bkxiaE9OS0NRRzVmQ1JzZlU2bWVOTGZYMV9jQ1hGMW5hU29fbUtOMVB3MHJhZXZwTC1UUzdBdXpTU2M4TDdQLVdFZWptYmNwbS16VmJHRV9nX3JBVjVON1BtUTZSZGVoWGtoMnhGcU5tT05TdEZ0U1BMeWF0RdIB5gFBVV95cUxNNU9wcDhxM1FIYzFMYnRrc1p2RG5LSVlacUhYVlByVkdUZUxxZlRabEk4anZ4SGRhTFl2NnRESllvQjh1VWNrOWFsalVWZ1c0N05FdUFlYm1sdmVyUm5lUGdkQlFESzJXeG9IWFVMMy1ocHZrWXhHVElNUnE5TlFjcnVhV2hNcFlJVVVib3RheXNCTzZRM0M2ZDFBbWRLV0ZKcWQ0bTcxTGlsMThJb1FFQjVNelNua0JxRjFLZGdLRS1GYWoxZ09vSWloWUt3NUlEVzV1blZqUFFlcGJfUmYyOU0xMF9SZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2518]:
+              - generic [ref=e2519]:
+                - generic [ref=e2522]: Idaho State Journal
+                - generic [ref=e2526]:
+                  - generic:
+                    - button "More - Cost of Iran war rises to $29B as US gas prices spike" [ref=e2527] [cursor=pointer]:
+                      - img [ref=e2529]
+                    - tooltip [ref=e2531]: More
+              - link "Cost of Iran war rises to $29B as US gas prices spike - Idaho State Journal - 3 hours ago - By Ashley Murray" [ref=e2532] [cursor=pointer]:
+                - /url: ./read/CBMi4AFBVV95cUxQODd6aGwxblZWN0NudnRkSlNrc2VnSVNISnBFZTFXT0ZKbWlIZEhNZmtKTTdVQWZpM0UyQ3I4eXdDMFZGMG1lNlJRaGYyRnBmWlNOSXlPSzNvQ3ZUSzRINnNoS2QwS0dpOVN6bkxiaE9OS0NRRzVmQ1JzZlU2bWVOTGZYMV9jQ1hGMW5hU29fbUtOMVB3MHJhZXZwTC1UUzdBdXpTU2M4TDdQLVdFZWptYmNwbS16VmJHRV9nX3JBVjVON1BtUTZSZGVoWGtoMnhGcU5tT05TdEZ0U1BMeWF0RdIB5gFBVV95cUxNNU9wcDhxM1FIYzFMYnRrc1p2RG5LSVlacUhYVlByVkdUZUxxZlRabEk4anZ4SGRhTFl2NnRESllvQjh1VWNrOWFsalVWZ1c0N05FdUFlYm1sdmVyUm5lUGdkQlFESzJXeG9IWFVMMy1ocHZrWXhHVElNUnE5TlFjcnVhV2hNcFlJVVVib3RheXNCTzZRM0M2ZDFBbWRLV0ZKcWQ0bTcxTGlsMThJb1FFQjVNelNua0JxRjFLZGdLRS1GYWoxZ09vSWloWUt3NUlEVzV1blZqUFFlcGJfUmYyOU0xMF9SZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Cost of Iran war rises to $29B as US gas prices spike
+            - figure [ref=e2533]
+          - generic [ref=e2534]:
+            - time [ref=e2535]: 3 hours ago
+            - separator [ref=e2536]
+            - generic [ref=e2537]: By Ashley Murray
+      - generic [ref=e2538]:
+        - separator [ref=e2540]
+        - generic [ref=e2542]:
+          - generic [ref=e2543]:
+            - link [ref=e2545] [cursor=pointer]:
+              - /url: ./read/CBMiswFBVV95cUxOdm83YUM0dlJzbS1aT2Z0SHg2NUdKMDgyempPa3NKNEpMaXRiQjlhZXktY3IyM0pxTFhyMmtlLVhfZzVZMG8yTTZjZl9nM2tEbHdpWXFNZHJKUHA4LXpsZmJUUWZxSFJlcmttUmY2ZWdOdGZnUzhQQjNJcVhuS1BYVkdwSEJPR0VZd3NlX0JSNHFjYW5wNHBlUE04aFJPVGxWWmhESWZXOU5KRVBudmVXY3ZWVQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2547]:
+              - generic [ref=e2548]:
+                - generic [ref=e2551]: Reuters
+                - generic [ref=e2555]:
+                  - generic:
+                    - 'button "More - Exclusive: Saudi warplanes struck militias in Iraq during war, sources say" [ref=e2556] [cursor=pointer]':
+                      - img [ref=e2558]
+                    - tooltip [ref=e2560]: More
+              - 'link "Exclusive: Saudi warplanes struck militias in Iraq during war, sources say - Reuters - 3 hours ago" [ref=e2561] [cursor=pointer]':
+                - /url: ./read/CBMiswFBVV95cUxOdm83YUM0dlJzbS1aT2Z0SHg2NUdKMDgyempPa3NKNEpMaXRiQjlhZXktY3IyM0pxTFhyMmtlLVhfZzVZMG8yTTZjZl9nM2tEbHdpWXFNZHJKUHA4LXpsZmJUUWZxSFJlcmttUmY2ZWdOdGZnUzhQQjNJcVhuS1BYVkdwSEJPR0VZd3NlX0JSNHFjYW5wNHBlUE04aFJPVGxWWmhESWZXOU5KRVBudmVXY3ZWVQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Exclusive: Saudi warplanes struck militias in Iraq during war, sources say"
+            - figure [ref=e2562]
+          - time [ref=e2564]: 3 hours ago
+      - generic [ref=e2565]:
+        - separator [ref=e2567]
+        - generic [ref=e2569]:
+          - generic [ref=e2570]:
+            - link [ref=e2572] [cursor=pointer]:
+              - /url: ./read/CBMiWkFVX3lxTE1GU0l6bTlScHhHeVhjaUpDYzFMS2ktYnRsNmVCa0daWXYyVVFER3dVc2pUSWIyX1hPU0xhclR4YTh0OW1qRHBQSXIwdEVQNHh2ZXU2VElraHZkdw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2574]:
+              - generic [ref=e2575]:
+                - generic [ref=e2578]: BBC
+                - generic [ref=e2582]:
+                  - generic:
+                    - button "More - Trade, Iran and Taiwan on the agenda as Trump lands in China for high-stakes summit with Xi Jinping" [ref=e2583] [cursor=pointer]:
+                      - img [ref=e2585]
+                    - tooltip [ref=e2587]: More
+              - link "Trade, Iran and Taiwan on the agenda as Trump lands in China for high-stakes summit with Xi Jinping - BBC - 5 hours ago - By Brandon Drenon" [ref=e2588] [cursor=pointer]:
+                - /url: ./read/CBMiWkFVX3lxTE1GU0l6bTlScHhHeVhjaUpDYzFMS2ktYnRsNmVCa0daWXYyVVFER3dVc2pUSWIyX1hPU0xhclR4YTh0OW1qRHBQSXIwdEVQNHh2ZXU2VElraHZkdw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trade, Iran and Taiwan on the agenda as Trump lands in China for high-stakes summit with Xi Jinping
+            - figure [ref=e2589]
+          - generic [ref=e2590]:
+            - time [ref=e2591]: 5 hours ago
+            - separator [ref=e2592]
+            - generic [ref=e2593]: By Brandon Drenon
+      - generic [ref=e2594]:
+        - separator [ref=e2596]
+        - generic [ref=e2598]:
+          - generic [ref=e2599]:
+            - link [ref=e2601] [cursor=pointer]:
+              - /url: ./read/CBMibkFVX3lxTFBNWW9zVTBkTENlVEY3Q0pvTDl5ekpWWmJHazJNS3gwd1FORmRaRHRoRU1vTTdaQl9JOXVFQVdyNkh1WV9QdndIeFpoWXNQRzRET0tEc0UwMFFwMnpCeFctdTBqWFVNS21OS1Bpa3hR?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2603]:
+              - generic [ref=e2604]:
+                - generic [ref=e2607]: Responsible Statecraft
+                - generic [ref=e2611]:
+                  - generic:
+                    - button "More - Why Gulf data centers became deliberate targets in Iran War" [ref=e2612] [cursor=pointer]:
+                      - img [ref=e2614]
+                    - tooltip [ref=e2616]: More
+              - link "Why Gulf data centers became deliberate targets in Iran War - Responsible Statecraft - 12 hours ago - By Saad Muhammad" [ref=e2617] [cursor=pointer]:
+                - /url: ./read/CBMibkFVX3lxTFBNWW9zVTBkTENlVEY3Q0pvTDl5ekpWWmJHazJNS3gwd1FORmRaRHRoRU1vTTdaQl9JOXVFQVdyNkh1WV9QdndIeFpoWXNQRzRET0tEc0UwMFFwMnpCeFctdTBqWFVNS21OS1Bpa3hR?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Why Gulf data centers became deliberate targets in Iran War
+            - figure [ref=e2618]
+          - generic [ref=e2619]:
+            - time [ref=e2620]: 12 hours ago
+            - separator [ref=e2621]
+            - generic [ref=e2622]: By Saad Muhammad
+      - generic [ref=e2623]:
+        - separator [ref=e2625]
+        - generic [ref=e2627]:
+          - generic [ref=e2628]:
+            - link [ref=e2630] [cursor=pointer]:
+              - /url: ./read/CBMihgFBVV95cUxOcDJ5UDBmb0lHUnVxM2dESkNqLXRSZjFTdUlkMTRSa04zcmRrMUxXckZXZVA0cTQzdWVTYmMwUTZnd3NqM21zcGQ2djZTWHFqa2VDRmJCMFZONWFRUTBIRE9ENUJ6ODlnenYwNmJlZldfUFlDVnJSck90X0Z2WEtqcHJGRWZhUQ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2632]:
+              - generic [ref=e2633]:
+                - generic [ref=e2636]: The New York Times
+                - generic [ref=e2640]:
+                  - generic:
+                    - button "More - Israel Says Netanyahu Made a Secret Trip to U.A.E., Which Says He Didn’t" [ref=e2641] [cursor=pointer]:
+                      - img [ref=e2643]
+                    - tooltip [ref=e2645]: More
+              - link "Israel Says Netanyahu Made a Secret Trip to U.A.E., Which Says He Didn’t - The New York Times - 49 minutes ago - By Johnatan Reiss & Pranav Baskar" [ref=e2646] [cursor=pointer]:
+                - /url: ./read/CBMihgFBVV95cUxOcDJ5UDBmb0lHUnVxM2dESkNqLXRSZjFTdUlkMTRSa04zcmRrMUxXckZXZVA0cTQzdWVTYmMwUTZnd3NqM21zcGQ2djZTWHFqa2VDRmJCMFZONWFRUTBIRE9ENUJ6ODlnenYwNmJlZldfUFlDVnJSck90X0Z2WEtqcHJGRWZhUQ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Israel Says Netanyahu Made a Secret Trip to U.A.E., Which Says He Didn’t
+            - figure [ref=e2647]
+          - generic [ref=e2648]:
+            - time [ref=e2649]: 49 minutes ago
+            - separator [ref=e2650]
+            - generic [ref=e2651]: By Johnatan Reiss & Pranav Baskar
+      - generic [ref=e2652]:
+        - separator [ref=e2654]
+        - generic [ref=e2656]:
+          - generic [ref=e2657]:
+            - link [ref=e2659] [cursor=pointer]:
+              - /url: ./read/CBMid0FVX3lxTFBuc29mOWtDMEg2MWtSMFNPeXdaaUUzZEJpQkRkVDd4WFplcGZTQkJaWmVYZjloZjVxMnRwbmk2MFZwMWItWGNvWWdGMXphQTBqbmlkbWJaS2ZxeXIyT1RDTzVVTHBmTnlkcnVyNTFTakEyMHVyQ1dZ?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2661]:
+              - generic [ref=e2662]:
+                - generic [ref=e2665]: Time Magazine
+                - generic [ref=e2669]:
+                  - generic:
+                    - button "More - The U.S. is Facing an Ammunition Shortage Due to the Iran War. Here’s What That Means" [ref=e2670] [cursor=pointer]:
+                      - img [ref=e2672]
+                    - tooltip [ref=e2674]: More
+              - link "The U.S. is Facing an Ammunition Shortage Due to the Iran War. Here’s What That Means - Time Magazine - Yesterday - By Rebecca Schneid" [ref=e2675] [cursor=pointer]:
+                - /url: ./read/CBMid0FVX3lxTFBuc29mOWtDMEg2MWtSMFNPeXdaaUUzZEJpQkRkVDd4WFplcGZTQkJaWmVYZjloZjVxMnRwbmk2MFZwMWItWGNvWWdGMXphQTBqbmlkbWJaS2ZxeXIyT1RDTzVVTHBmTnlkcnVyNTFTakEyMHVyQ1dZ?hl=en-US&gl=US&ceid=US%3Aen
+                - text: The U.S. is Facing an Ammunition Shortage Due to the Iran War. Here’s What That Means
+            - figure [ref=e2676]
+          - generic [ref=e2677]:
+            - time [ref=e2678]: Yesterday
+            - separator [ref=e2679]
+            - generic [ref=e2680]: By Rebecca Schneid
+      - generic [ref=e2681]:
+        - separator [ref=e2683]
+        - generic [ref=e2685]:
+          - generic [ref=e2686]:
+            - link [ref=e2688] [cursor=pointer]:
+              - /url: ./read/CBMif0FVX3lxTE9FZ2lab1lpZWdoZWExTm1GMEI0YmUzMHBYbkpxY3B3LU0zVS1fZ3dwQ3RvS1NaR3hLS0tQU2ZYNXl5X0dhSlZRQXBqR2Nhb2FDSGJCUzRwZi1UVjVGczUzcTg3YkZyMFkzV1hSN0lUT1UxWFo3VGIwOFF2YkFCZkk?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2690]:
+              - generic [ref=e2691]:
+                - generic [ref=e2694]: The Jerusalem Post
+                - generic [ref=e2698]:
+                  - generic:
+                    - 'button "More - Live Updates: Latest from Israel, Iran, and Middle East" [ref=e2699] [cursor=pointer]':
+                      - img [ref=e2701]
+                    - tooltip [ref=e2703]: More
+              - 'link "Live Updates: Latest from Israel, Iran, and Middle East - The Jerusalem Post - 42 minutes ago - By Post Staff" [ref=e2704] [cursor=pointer]':
+                - /url: ./read/CBMif0FVX3lxTE9FZ2lab1lpZWdoZWExTm1GMEI0YmUzMHBYbkpxY3B3LU0zVS1fZ3dwQ3RvS1NaR3hLS0tQU2ZYNXl5X0dhSlZRQXBqR2Nhb2FDSGJCUzRwZi1UVjVGczUzcTg3YkZyMFkzV1hSN0lUT1UxWFo3VGIwOFF2YkFCZkk?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Live Updates: Latest from Israel, Iran, and Middle East"
+            - figure [ref=e2705]
+          - generic [ref=e2706]:
+            - time [ref=e2707]: 42 minutes ago
+            - separator [ref=e2708]
+            - generic [ref=e2709]: By Post Staff
+      - generic [ref=e2710]:
+        - separator [ref=e2712]
+        - generic [ref=e2714]:
+          - generic [ref=e2715]:
+            - link [ref=e2717] [cursor=pointer]:
+              - /url: ./read/CBMi-gFBVV95cUxQeEhvam9odkd4RVVMYVBSZTRQR3hCQ29fX2h0WVFRRmlzRUtVeXY2R0R0Q0JDRG9CNnBwRFh2Z1BhUHIwQkFaa01jODBZWnp2Qm5RZkVmTjl2a1Bob2d0VC15dlZZZUpVRmVOTnR1UXI5bUwxUjNlbjlmX1ZhZmllaDlrVGREWE5hSE50azlzVjFmSTdZemNTeTlGVEhVMzlkQ3NJQ25kaTNGdjBHM3lnRU9xUUtLV044SXBuT3RBOFBxNFdYQ2ZpdzI3Mkl2YjlhdnN4RkxhZE9RX2hpRjd0dDQwMmljRmVuUFR0SlZnRlltUHdXa1p5NXFB?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2719]:
+              - generic [ref=e2720]:
+                - generic [ref=e2723]: Union-Bulletin
+                - generic [ref=e2727]:
+                  - generic:
+                    - 'button "More - The Latest: Trump in China for Xi meeting to focus on Iran war, trade and US arms sales to Taiwan" [ref=e2728] [cursor=pointer]':
+                      - img [ref=e2730]
+                    - tooltip [ref=e2732]: More
+              - 'link "The Latest: Trump in China for Xi meeting to focus on Iran war, trade and US arms sales to Taiwan - Union-Bulletin - 54 minutes ago" [ref=e2733] [cursor=pointer]':
+                - /url: ./read/CBMi-gFBVV95cUxQeEhvam9odkd4RVVMYVBSZTRQR3hCQ29fX2h0WVFRRmlzRUtVeXY2R0R0Q0JDRG9CNnBwRFh2Z1BhUHIwQkFaa01jODBZWnp2Qm5RZkVmTjl2a1Bob2d0VC15dlZZZUpVRmVOTnR1UXI5bUwxUjNlbjlmX1ZhZmllaDlrVGREWE5hSE50azlzVjFmSTdZemNTeTlGVEhVMzlkQ3NJQ25kaTNGdjBHM3lnRU9xUUtLV044SXBuT3RBOFBxNFdYQ2ZpdzI3Mkl2YjlhdnN4RkxhZE9RX2hpRjd0dDQwMmljRmVuUFR0SlZnRlltUHdXa1p5NXFB?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "The Latest: Trump in China for Xi meeting to focus on Iran war, trade and US arms sales to Taiwan"
+            - figure [ref=e2734]
+          - time [ref=e2736]: 54 minutes ago
+      - generic [ref=e2737]:
+        - separator [ref=e2739]
+        - generic [ref=e2741]:
+          - generic [ref=e2742]:
+            - link [ref=e2744] [cursor=pointer]:
+              - /url: ./read/CBMiqAFBVV95cUxPd1N4Nm94R2hUeWswalZRVDREV2NWYmt3QkR6Z2lNREx5M2lWXzdaLXlTdVdxX2RZeERSM2Z3R01oU0FEVU9PRDNXRi1RRVJOS0dnbFZDeG50VTg0SE9jMkhqbGZ3MFRESUo5QW1FXzJ5dFFfYmtnRWN4ZjB0ZWV2ZTFrTlZVZlVVTnp1X1R6RGdGT2pwQkJvdVJJN2hqQ0RtWHdBcndTd2HSAa4BQVVfeXFMT1ZRSVEyZ0dDVzVMTlZubFdNeTN4X2hIRy1RY3hCQ3NqSGdzRlZpOXMwWElvdGtGVUw0SGJsYW9LRks5alljV01FM01hc0J3cXROYVhFQ3V6Mm9LemMxY2lEb1hiMmszblJRSTBaR3dWMGFKbnI5R1ZuOWZtdl9mdFVOOVpEMVVxdy1RZHpOTDVlWldZd1NmcFJ3U2tPUGY4bUZJSVJ4R0tjSUN5c3p3?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2746]:
+              - generic [ref=e2747]:
+                - generic [ref=e2750]: Al Jazeera
+                - generic [ref=e2754]:
+                  - generic:
+                    - 'button "More - Iran war day 69: Tehran ‘reviewing’ US proposals; Israel bombs Beirut" [ref=e2755] [cursor=pointer]':
+                      - img [ref=e2757]
+                    - tooltip [ref=e2759]: More
+              - 'link "Iran war day 69: Tehran ‘reviewing’ US proposals; Israel bombs Beirut - Al Jazeera - 7 days ago - By Elizabeth Melimopoulos" [ref=e2760] [cursor=pointer]':
+                - /url: ./read/CBMiqAFBVV95cUxPd1N4Nm94R2hUeWswalZRVDREV2NWYmt3QkR6Z2lNREx5M2lWXzdaLXlTdVdxX2RZeERSM2Z3R01oU0FEVU9PRDNXRi1RRVJOS0dnbFZDeG50VTg0SE9jMkhqbGZ3MFRESUo5QW1FXzJ5dFFfYmtnRWN4ZjB0ZWV2ZTFrTlZVZlVVTnp1X1R6RGdGT2pwQkJvdVJJN2hqQ0RtWHdBcndTd2HSAa4BQVVfeXFMT1ZRSVEyZ0dDVzVMTlZubFdNeTN4X2hIRy1RY3hCQ3NqSGdzRlZpOXMwWElvdGtGVUw0SGJsYW9LRks5alljV01FM01hc0J3cXROYVhFQ3V6Mm9LemMxY2lEb1hiMmszblJRSTBaR3dWMGFKbnI5R1ZuOWZtdl9mdFVOOVpEMVVxdy1RZHpOTDVlWldZd1NmcFJ3U2tPUGY4bUZJSVJ4R0tjSUN5c3p3?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Iran war day 69: Tehran ‘reviewing’ US proposals; Israel bombs Beirut"
+            - figure [ref=e2761]
+          - generic [ref=e2762]:
+            - time [ref=e2763]: 7 days ago
+            - separator [ref=e2764]
+            - generic [ref=e2765]: By Elizabeth Melimopoulos
+      - generic [ref=e2766]:
+        - separator [ref=e2768]
+        - generic [ref=e2770]:
+          - generic [ref=e2771]:
+            - link [ref=e2773] [cursor=pointer]:
+              - /url: ./read/CBMihgFBVV95cUxNNlo4ZXFGTmU5azY5N0hXb2VjMzNpYWF0SlJwSjJqS05OaGVIUktaZW5Ua25QMEk4V2RPckpjYU5tbXVwcnBqbXdUMFdvQjQ0RUhLb3Y5Q09OYWFZUlFKSTVNM1M0YldaMTJuYkJ3VzU0c2JOUXVFUTlnaUVOT1dIU05mSWNvZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2775]:
+              - generic [ref=e2776]:
+                - generic [ref=e2779]: The New York Times
+                - generic [ref=e2783]:
+                  - generic:
+                    - button "More - Earthquake Shakes Tehran, Where Nerves Are Already Strained by Iran War" [ref=e2784] [cursor=pointer]:
+                      - img [ref=e2786]
+                    - tooltip [ref=e2788]: More
+              - link "Earthquake Shakes Tehran, Where Nerves Are Already Strained by Iran War - The New York Times - 4 hours ago - By Farnaz Fassihi" [ref=e2789] [cursor=pointer]:
+                - /url: ./read/CBMihgFBVV95cUxNNlo4ZXFGTmU5azY5N0hXb2VjMzNpYWF0SlJwSjJqS05OaGVIUktaZW5Ua25QMEk4V2RPckpjYU5tbXVwcnBqbXdUMFdvQjQ0RUhLb3Y5Q09OYWFZUlFKSTVNM1M0YldaMTJuYkJ3VzU0c2JOUXVFUTlnaUVOT1dIU05mSWNvZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Earthquake Shakes Tehran, Where Nerves Are Already Strained by Iran War
+            - figure [ref=e2790]
+          - generic [ref=e2791]:
+            - time [ref=e2792]: 4 hours ago
+            - separator [ref=e2793]
+            - generic [ref=e2794]: By Farnaz Fassihi
+      - generic [ref=e2795]:
+        - separator [ref=e2797]
+        - generic [ref=e2799]:
+          - generic [ref=e2800]:
+            - link [ref=e2802] [cursor=pointer]:
+              - /url: ./read/CBMihwFBVV95cUxPYWNoOVp2alhxaTZPbzZjUUxhb3FXZDZCczZ3YXhGQnhTMWZhbUh1cUd3dVVZcENOZ3pzREZrQlU5aGN2MVJtLXNfRF9LdDQ4ZV9XZWZWQjFSWXZMMkRESkhZeGFnRF9zaHU1OVJERUZjQnVFem9WcFRvMnlabUJzcDV3eTZmTEU?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2804]:
+              - generic [ref=e2805]:
+                - generic [ref=e2808]: CNN
+                - generic [ref=e2812]:
+                  - generic:
+                    - button "More - Israel is worried that Trump will strike a ‘bad deal’ with Iran, leaving war objectives unmet" [ref=e2813] [cursor=pointer]:
+                      - img [ref=e2815]
+                    - tooltip [ref=e2817]: More
+              - link "Israel is worried that Trump will strike a ‘bad deal’ with Iran, leaving war objectives unmet - CNN - Yesterday - By Tal Shalev" [ref=e2818] [cursor=pointer]:
+                - /url: ./read/CBMihwFBVV95cUxPYWNoOVp2alhxaTZPbzZjUUxhb3FXZDZCczZ3YXhGQnhTMWZhbUh1cUd3dVVZcENOZ3pzREZrQlU5aGN2MVJtLXNfRF9LdDQ4ZV9XZWZWQjFSWXZMMkRESkhZeGFnRF9zaHU1OVJERUZjQnVFem9WcFRvMnlabUJzcDV3eTZmTEU?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Israel is worried that Trump will strike a ‘bad deal’ with Iran, leaving war objectives unmet
+            - figure [ref=e2819]
+          - generic [ref=e2820]:
+            - time [ref=e2821]: Yesterday
+            - separator [ref=e2822]
+            - generic [ref=e2823]: By Tal Shalev
+      - generic [ref=e2824]:
+        - separator [ref=e2826]
+        - generic [ref=e2828]:
+          - generic [ref=e2829]:
+            - link [ref=e2831] [cursor=pointer]:
+              - /url: ./read/CBMiggFBVV95cUxNZFUyUjJjWGlOcUVZUTNGbVFSTnBqa2NXdGk2cVB0eUE1bGRLNlFRNVlMYUMzaF9OXzRFVU92Rl9yVVhBcEwxZVdhQWhvYXlIRVk0dk5xSXp2TXJlUm1jOUpPQ2pLMXpCTTNWeUdMY2pwcXcyT1pjbmF3VzFmMU5relZ3?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2833]:
+              - generic [ref=e2834]:
+                - generic [ref=e2837]: The Guardian
+                - generic [ref=e2841]:
+                  - generic:
+                    - button "More - Trump vows to pause federal gas tax after Iran war boosts US fuel prices to four-year high" [ref=e2842] [cursor=pointer]:
+                      - img [ref=e2844]
+                    - tooltip [ref=e2846]: More
+              - link "Trump vows to pause federal gas tax after Iran war boosts US fuel prices to four-year high - The Guardian - 2 days ago - By Rachel Leingang" [ref=e2847] [cursor=pointer]:
+                - /url: ./read/CBMiggFBVV95cUxNZFUyUjJjWGlOcUVZUTNGbVFSTnBqa2NXdGk2cVB0eUE1bGRLNlFRNVlMYUMzaF9OXzRFVU92Rl9yVVhBcEwxZVdhQWhvYXlIRVk0dk5xSXp2TXJlUm1jOUpPQ2pLMXpCTTNWeUdMY2pwcXcyT1pjbmF3VzFmMU5relZ3?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Trump vows to pause federal gas tax after Iran war boosts US fuel prices to four-year high
+            - figure [ref=e2848]
+          - generic [ref=e2849]:
+            - time [ref=e2850]: 2 days ago
+            - separator [ref=e2851]
+            - generic [ref=e2852]: By Rachel Leingang
+      - generic [ref=e2853]:
+        - separator [ref=e2855]
+        - generic [ref=e2857]:
+          - generic [ref=e2858]:
+            - link [ref=e2860] [cursor=pointer]:
+              - /url: ./read/CBMiWEFVX3lxTE9kbGYtcXpfRkN5aEw1VTRYVEkyM2tPdkhGWDh0ekI0aXFjUUhIY3BDWmx0TkliRmpUYmxxZmhTdndTd3gtR184YUd3OGtpX3V2OHh6ZU12M00?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2862]:
+              - generic [ref=e2863]:
+                - generic [ref=e2866]: TRT World
+                - generic [ref=e2870]:
+                  - generic:
+                    - button "More - Congressman tells Senate US lost 39 aircraft in Iran war, citing report" [ref=e2871] [cursor=pointer]:
+                      - img [ref=e2873]
+                    - tooltip [ref=e2875]: More
+              - link "Congressman tells Senate US lost 39 aircraft in Iran war, citing report - TRT World - 12 hours ago" [ref=e2876] [cursor=pointer]:
+                - /url: ./read/CBMiWEFVX3lxTE9kbGYtcXpfRkN5aEw1VTRYVEkyM2tPdkhGWDh0ekI0aXFjUUhIY3BDWmx0TkliRmpUYmxxZmhTdndTd3gtR184YUd3OGtpX3V2OHh6ZU12M00?hl=en-US&gl=US&ceid=US%3Aen
+                - text: Congressman tells Senate US lost 39 aircraft in Iran war, citing report
+            - figure [ref=e2877]
+          - time [ref=e2879]: 12 hours ago
+      - generic [ref=e2880]:
+        - separator [ref=e2882]
+        - generic [ref=e2884]:
+          - generic [ref=e2885]:
+            - link [ref=e2887] [cursor=pointer]:
+              - /url: ./read/CBMif0FVX3lxTE5wZDhPYkhQU0QyRnBnTjRrdkdQbFNsa3V1MnhtcGI5WW9hT19pc004Z2p4ejc1Z0RJMUVLTk9WYklhWlFFQ1hMRzFnWV9kVXptQUNLLWoyTmI2TUhPWmhRU3J6eWR3SjlNbzNyUWNYR0NLeEdNcVV4TkhPNHY1UHc?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2889]:
+              - generic [ref=e2890]:
+                - generic [ref=e2893]: The New York Times
+                - generic [ref=e2897]:
+                  - generic:
+                    - 'button "More - Europe Tries a Trumpian Tactic With Trump: No Apologies" [ref=e2898] [cursor=pointer]':
+                      - img [ref=e2900]
+                    - tooltip [ref=e2902]: More
+              - 'link "Europe Tries a Trumpian Tactic With Trump: No Apologies - The New York Times - 18 hours ago - By Jim Tankersley" [ref=e2903] [cursor=pointer]':
+                - /url: ./read/CBMif0FVX3lxTE5wZDhPYkhQU0QyRnBnTjRrdkdQbFNsa3V1MnhtcGI5WW9hT19pc004Z2p4ejc1Z0RJMUVLTk9WYklhWlFFQ1hMRzFnWV9kVXptQUNLLWoyTmI2TUhPWmhRU3J6eWR3SjlNbzNyUWNYR0NLeEdNcVV4TkhPNHY1UHc?hl=en-US&gl=US&ceid=US%3Aen
+                - text: "Europe Tries a Trumpian Tactic With Trump: No Apologies"
+            - figure [ref=e2904]
+          - generic [ref=e2905]:
+            - time [ref=e2906]: 18 hours ago
+            - separator [ref=e2907]
+            - generic [ref=e2908]: By Jim Tankersley
+      - generic [ref=e2909]:
+        - separator [ref=e2911]
+        - generic [ref=e2913]:
+          - generic [ref=e2914]:
+            - link [ref=e2916] [cursor=pointer]:
+              - /url: ./read/CBMioAFBVV95cUxPaFBjQW9pTXdJN0h3WTBlTjBueGVHelY1NjhQUzFUVVdmMU1mUW12NUgtZDlnN1IyQVdLaURPN2cwRE9ZUGRSX0dVeDhlVjZIaU0xNEpKclBrU2w0XzI5Q2VkbkV0Q2tUUzVRcDUtYXJzOGxfaFYtazBSWlVTVlZxdXFpdGxVZmZRb29taXJua2Q0LVlkd3V6UHRvbUlxaEtK?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2918]:
+              - generic [ref=e2919]:
+                - generic [ref=e2922]: AP News
+                - generic [ref=e2926]:
+                  - generic:
+                    - button "More - US grocery prices rose in April, but gas spikes weren’t the only reason" [ref=e2927] [cursor=pointer]:
+                      - img [ref=e2929]
+                    - tooltip [ref=e2931]: More
+              - link "US grocery prices rose in April, but gas spikes weren’t the only reason - AP News - 1 hour ago - By Dee-ann Durbin" [ref=e2932] [cursor=pointer]:
+                - /url: ./read/CBMioAFBVV95cUxPaFBjQW9pTXdJN0h3WTBlTjBueGVHelY1NjhQUzFUVVdmMU1mUW12NUgtZDlnN1IyQVdLaURPN2cwRE9ZUGRSX0dVeDhlVjZIaU0xNEpKclBrU2w0XzI5Q2VkbkV0Q2tUUzVRcDUtYXJzOGxfaFYtazBSWlVTVlZxdXFpdGxVZmZRb29taXJua2Q0LVlkd3V6UHRvbUlxaEtK?hl=en-US&gl=US&ceid=US%3Aen
+                - text: US grocery prices rose in April, but gas spikes weren’t the only reason
+            - figure [ref=e2933]
+          - generic [ref=e2934]:
+            - time [ref=e2935]: 1 hour ago
+            - separator [ref=e2936]
+            - generic [ref=e2937]: By Dee-ann Durbin
+      - generic [ref=e2938]:
+        - separator [ref=e2940]
+        - generic [ref=e2942]:
+          - generic [ref=e2943]:
+            - link [ref=e2945] [cursor=pointer]:
+              - /url: ./read/CBMiWkFVX3lxTE5NZlJkVl9LOWV1T1F0VGRhZEJIb0wxTWZfSjVXNDN4MjhudzhueXM3V3hlcWgydjRuZEZnRzdocDFWS0hQdmY4NklZQWpqOW9DcG8zbzBVUjAzZw?hl=en-US&gl=US&ceid=US%3Aen
+            - generic [ref=e2947]:
+              - generic [ref=e2948]:
+                - generic [ref=e2951]: BBC
+                - generic [ref=e2955]:
+                  - generic:
+                    - button "More - US inflation jumps to 3.8% as energy costs surge from Iran war" [ref=e2956] [cursor=pointer]:
+                      - img [ref=e2958]
+                    - tooltip [ref=e2960]: More
+              - link "US inflation jumps to 3.8% as energy costs surge from Iran war - BBC - Yesterday" [ref=e2961] [cursor=pointer]:
+                - /url: ./read/CBMiWkFVX3lxTE5NZlJkVl9LOWV1T1F0VGRhZEJIb0wxTWZfSjVXNDN4MjhudzhueXM3V3hlcWgydjRuZEZnRzdocDFWS0hQdmY4NklZQWpqOW9DcG8zbzBVUjAzZw?hl=en-US&gl=US&ceid=US%3Aen
+                - text: US inflation jumps to 3.8% as energy costs surge from Iran war
+            - figure [ref=e2962]
+          - time [ref=e2964]: Yesterday
+    - complementary [ref=e2965]:
+      - generic [ref=e2967]:
+        - generic [ref=e2968]:
+          - link "2025–2026 Iran–United States negotiations" [ref=e2969] [cursor=pointer]:
+            - /url: ./topics/CAAqKAgKIiJDQkFTRXdvTkwyY3ZNVEY0T0haMk5EbGpaeElDWlc0b0FBUAE?hl=en-US&gl=US&ceid=US%3Aen
+          - generic [ref=e2971]: 2‌I
+          - generic [ref=e2972]:
+            - heading "2025–2026 Iran–United States negotiations" [level=2] [ref=e2973]
+            - generic [ref=e2974]: Topic
+        - generic [ref=e2975]:
+          - generic [ref=e2977]:
+            - button "Follow this topic - 2025–2026 Iran–United States negotiations" [ref=e2979]:
+              - img [ref=e2983]
+              - generic [ref=e2985]: Follow
+            - tooltip [ref=e2986]: Follow this topic
+          - generic [ref=e2988]:
+            - button "Share" [ref=e2990]:
+              - img [ref=e2994]
+              - generic [ref=e2996]: Share
+            - tooltip [ref=e2997]: Share

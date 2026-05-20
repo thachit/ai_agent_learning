@@ -1,0 +1,370 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e4]:
+    - banner [ref=e5]:
+      - generic [ref=e9]:
+        - link "25% off Pizza On-Demand class with purchase of The Book of Pizza" [ref=e11] [cursor=pointer]:
+          - /url: https://shop.kingarthurbaking.com/items/king-arthur-baking-companys-the-book-of-pizza
+        - navigation "Utility Navigation" [ref=e13]:
+          - link "Visit Us" [ref=e14] [cursor=pointer]:
+            - /url: /visit
+            - text: Visit Us
+          - link "Baker's Rewards" [ref=e16] [cursor=pointer]:
+            - /url: /bakers-rewards
+      - generic [ref=e17]:
+        - link "King Arthur Baking Company home page" [ref=e20] [cursor=pointer]:
+          - /url: /
+          - img "King Arthur Baking Company" [ref=e21]
+          - img "King Arthur Baking Company" [ref=e22]
+        - navigation "Main Menu" [ref=e25]:
+          - list [ref=e28]:
+            - listitem [ref=e29]:
+              - link "Shop" [ref=e32] [cursor=pointer]:
+                - /url: https://shop.kingarthurbaking.com
+            - listitem [ref=e33]:
+              - link "Recipes" [ref=e36] [cursor=pointer]:
+                - /url: https://www.kingarthurbaking.com/recipes
+            - listitem [ref=e37]:
+              - link "Learn" [ref=e40] [cursor=pointer]:
+                - /url: https://www.kingarthurbaking.com/learn
+            - listitem [ref=e41]:
+              - link "Baking School" [ref=e44] [cursor=pointer]:
+                - /url: https://www.kingarthurbaking.com/baking-school
+            - listitem [ref=e45]:
+              - link "Impact" [ref=e48] [cursor=pointer]:
+                - /url: https://www.kingarthurbaking.com/impact
+        - generic [ref=e49]:
+          - link "Select to open search panel" [ref=e51] [cursor=pointer]:
+            - /url: "#"
+            - text: Search
+          - navigation "Secondary navigation" [ref=e54]:
+            - list [ref=e55]:
+              - listitem [ref=e56]:
+                - link "Sign in" [ref=e57] [cursor=pointer]:
+                  - /url: https://login.kingarthurbaking.com/authorize?client_id=FXBY7K1Hzpxa8q3wHbRVgfCyCi26cop7&redirect_uri=https%3A%2F%2Fwww.kingarthurbaking.com&response_type=code&state=cmVkaXJlY3Q9aHR0cHM6Ly93d3cua2luZ2FydGh1cmJha2luZy5jb20vcmVjaXBlcy9iYW5vZmZlZS1waWUtcmVjaXBl
+              - listitem [ref=e58]:
+                - link "View your cart" [ref=e59] [cursor=pointer]:
+                  - /url: https://shop.kingarthurbaking.com/cart.php
+      - navigation "Section Navigation Menu" [ref=e60]:
+        - 'navigation "Subnav: Recipes" [ref=e62]':
+          - list [ref=e63]:
+            - listitem [ref=e64]:
+              - link "Categories" [ref=e65] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e66]:
+              - link "Features" [ref=e67] [cursor=pointer]:
+                - /url: ""
+            - listitem [ref=e68]:
+              - link "Collections" [ref=e69] [cursor=pointer]:
+                - /url: /recipes/collections
+    - main [ref=e70]:
+      - article [ref=e73]:
+        - generic [ref=e74]:
+          - generic [ref=e75]:
+            - img "Pan of burnt cookies" [ref=e78]
+            - generic [ref=e80]:
+              - heading "Uh-Oh!" [level=1] [ref=e81]
+              - paragraph [ref=e82]: The page you're looking for can't be found.
+              - generic [ref=e84]:
+                - textbox "Search" [ref=e85]:
+                  - /placeholder: Search King Arthur Baking
+                - button "Search" [ref=e86]
+          - generic [ref=e88]:
+            - heading "Don't worry, we've got plenty of other great stuff." [level=3] [ref=e89]
+            - generic [ref=e90]:
+              - generic [ref=e91]:
+                - paragraph [ref=e92]:
+                  - link "Ultimate Sandwich Bagels" [ref=e93] [cursor=pointer]:
+                    - /url: /recipes?from-404
+                    - img "Ultimate Sandwich Bagels" [ref=e94]
+                - heading "Browse our 2,000+ recipes" [level=4] [ref=e95]:
+                  - link "Browse our 2,000+ recipes" [ref=e96] [cursor=pointer]:
+                    - /url: /recipes?from-404
+              - generic [ref=e97]:
+                - paragraph [ref=e98]:
+                  - link "Wheat field" [ref=e99] [cursor=pointer]:
+                    - /url: /impact?from-404
+                    - img "Wheat field" [ref=e100]
+                - heading "Discover our mission" [level=4] [ref=e101]:
+                  - link "Discover our mission" [ref=e102] [cursor=pointer]:
+                    - /url: /impact?from-404
+              - generic [ref=e103]:
+                - paragraph [ref=e104]:
+                  - link "Baker's Pantry" [ref=e105] [cursor=pointer]:
+                    - /url: https://shop.kingarthurbaking.com/?from-404
+                    - img "Baker's Pantry" [ref=e106]
+                - heading "Shop our baking essentials" [level=4] [ref=e107]:
+                  - link "Shop our baking essentials" [ref=e108] [cursor=pointer]:
+                    - /url: https://shop.kingarthurbaking.com/?from-404
+          - generic [ref=e109]:
+            - generic [ref=e113]:
+              - generic [ref=e114]: Baker's Hotline
+              - heading "Your bread fell flat. Your cookies crumbled. Who do you turn to?" [level=3] [ref=e115]
+              - generic [ref=e116]:
+                - link "Call" [ref=e117] [cursor=pointer]:
+                  - /url: /contact
+                - link "Chat | Email" [ref=e118] [cursor=pointer]:
+                  - /url: /launchchat
+            - link "Baker's Hotline" [ref=e120] [cursor=pointer]:
+              - /url: /bakers-hotline
+              - img "Baker's Hotline" [ref=e121]
+    - complementary [ref=e122]:
+      - generic [ref=e123]:
+        - generic [ref=e124]:
+          - heading "Download Our Recipe App" [level=3] [ref=e125]
+          - link "Download on the App Store" [ref=e126] [cursor=pointer]:
+            - /url: https://apps.apple.com/us/app/king-arthur-baking/id6753083711
+            - img "Download on the App Store" [ref=e127]
+          - paragraph [ref=e128]:
+            - link "Get it on Google Play" [ref=e129] [cursor=pointer]:
+              - /url: https://play.google.com/store/apps/details?id=com.kingarthurbaking.app
+              - img "Get it on Google Play" [ref=e130]
+        - generic [ref=e131]:
+          - heading "Receive Recipes & Special Offers" [level=3] [ref=e132]
+          - generic [ref=e133]:
+            - textbox "Email address" [ref=e135]
+            - button "submit" [ref=e137] [cursor=pointer]
+          - paragraph [ref=e138]:
+            - generic [ref=e139]:
+              - text: View our
+              - link "privacy policy" [ref=e140] [cursor=pointer]:
+                - /url: /policies/privacy-policy
+        - generic [ref=e141]:
+          - heading "Our Social Communities" [level=3] [ref=e142]
+          - paragraph [ref=e143]:
+            - link "Facebook" [ref=e144] [cursor=pointer]:
+              - /url: https://www.facebook.com/kingarthurbaking/
+              - img [ref=e145]
+              - generic [ref=e147]: Facebook
+            - link "TikTok" [ref=e148] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@kingarthurbakingcompany
+              - img [ref=e149]
+              - generic [ref=e152]: TikTok
+            - link "Instagram" [ref=e153] [cursor=pointer]:
+              - /url: https://www.instagram.com/kingarthurbaking/
+              - img [ref=e154]
+              - generic [ref=e156]: Instagram
+            - link "Threads" [ref=e157] [cursor=pointer]:
+              - /url: https://www.threads.net/@kingarthurbaking
+              - img [ref=e158]
+              - generic [ref=e162]: Threads
+            - link "Pinterest" [ref=e163] [cursor=pointer]:
+              - /url: https://www.pinterest.com/kingarthurbaking/
+              - img [ref=e164]
+              - generic [ref=e166]: Pinterest
+            - link "LinkedIn" [ref=e167] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/king-arthur-baking-company/
+              - img [ref=e168]
+              - generic [ref=e170]: LinkedIn
+            - link "YouTube" [ref=e171] [cursor=pointer]:
+              - /url: https://www.youtube.com/KingArthurBakingCompany
+              - img [ref=e172]
+              - generic [ref=e174]: YouTube
+            - link "Reddit" [ref=e175] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/KingArthurBaking/
+              - img [ref=e176]
+              - generic [ref=e179]: Reddit
+            - link "Substack" [ref=e180] [cursor=pointer]:
+              - /url: https://kingarthurbaking.substack.com/
+              - img [ref=e181]
+              - generic [ref=e185]: Substack
+        - generic [ref=e186]:
+          - heading "Get in Touch" [level=3] [ref=e187]
+          - paragraph [ref=e188]:
+            - link "Chat | Email" [ref=e189] [cursor=pointer]:
+              - /url: /launchchat
+    - generic [ref=e191]:
+      - generic [ref=e192]:
+        - img "b corporation logo"
+      - generic [ref=e193]:
+        - img "100% Employee-owned"
+      - generic [ref=e194]:
+        - img "1% For The Planet"
+      - generic [ref=e195]:
+        - img "100% Committed to Quality"
+    - contentinfo [ref=e196]:
+      - generic [ref=e197]:
+        - navigation "Shop Online" [ref=e200]:
+          - heading "Shop Online" [level=3] [ref=e201]:
+            - button "Shop Online" [expanded]
+          - list [ref=e202]:
+            - listitem [ref=e203]:
+              - link "Digital Catalog" [ref=e204] [cursor=pointer]:
+                - /url: https://shop.kingarthurbaking.com/digital-catalog
+            - listitem [ref=e205]:
+              - link "Current Promotions" [ref=e206] [cursor=pointer]:
+                - /url: https://shop.kingarthurbaking.com/current-promotions
+            - listitem [ref=e207]:
+              - link "Customer Service" [ref=e208] [cursor=pointer]:
+                - /url: /customer-service
+            - listitem [ref=e209]:
+              - link "Shipping" [ref=e210] [cursor=pointer]:
+                - /url: /customer-service/shipping
+            - listitem [ref=e211]:
+              - link "Returns & Refunds" [ref=e212] [cursor=pointer]:
+                - /url: /customer-service/returns
+            - listitem [ref=e213]:
+              - link "Gift Card Balance Lookup" [ref=e214] [cursor=pointer]:
+                - /url: https://shop.kingarthurbaking.com/giftcertificates.php?action=balance
+            - listitem [ref=e215]:
+              - link "Baker's Rewards" [ref=e216] [cursor=pointer]:
+                - /url: /bakers-rewards
+            - listitem [ref=e217]:
+              - link "Affiliate Program" [ref=e218] [cursor=pointer]:
+                - /url: https://shop.kingarthurbaking.com/affiliate-program
+        - navigation "For Home Bakers" [ref=e221]:
+          - heading "For Home Bakers" [level=3] [ref=e222]:
+            - button "For Home Bakers" [expanded]
+          - list [ref=e223]:
+            - listitem [ref=e224]:
+              - link "Recipes" [ref=e225] [cursor=pointer]:
+                - /url: /recipes
+            - listitem [ref=e226]:
+              - link "Baking Guides" [ref=e227] [cursor=pointer]:
+                - /url: /learn/guides
+            - listitem [ref=e228]:
+              - link "Baker's Hotline" [ref=e229] [cursor=pointer]:
+                - /url: /bakers-hotline
+            - listitem [ref=e230]:
+              - link "Say No to Raw Dough" [ref=e231] [cursor=pointer]:
+                - /url: /policies/flour-safety
+            - listitem [ref=e232]:
+              - link "Baking Classes" [ref=e233] [cursor=pointer]:
+                - /url: /baking-school/classes
+            - listitem [ref=e234]:
+              - link "Baking Contests" [ref=e235] [cursor=pointer]:
+                - /url: /baking-contests
+            - listitem [ref=e236]:
+              - link "Our Cookbooks" [ref=e237] [cursor=pointer]:
+                - /url: https://shop.kingarthurbaking.com/tools/cookbooks
+            - listitem [ref=e238]:
+              - link "Ask Merlin (New! AI Chatbot)" [ref=e239] [cursor=pointer]:
+                - /url: /ask-merlin
+        - navigation "For Professional Bakers" [ref=e242]:
+          - heading "For Professional Bakers" [level=3] [ref=e243]:
+            - button "For Professional Bakers" [expanded]
+          - list [ref=e244]:
+            - listitem [ref=e245]:
+              - link "Bakery & Food Service Sales" [ref=e246] [cursor=pointer]:
+                - /url: /pro
+            - listitem [ref=e247]:
+              - link "Commercial Product Lines" [ref=e248] [cursor=pointer]:
+                - /url: /pro/products
+            - listitem [ref=e249]:
+              - link "Foodservice Distributors" [ref=e250] [cursor=pointer]:
+                - /url: /pro/distributor
+            - listitem [ref=e251]:
+              - link "Bakery Formulas" [ref=e252] [cursor=pointer]:
+                - /url: /pro/formulas
+            - listitem [ref=e253]:
+              - link "Resources & Reference" [ref=e254] [cursor=pointer]:
+                - /url: /pro/reference
+        - navigation "Our Company" [ref=e257]:
+          - heading "Our Company" [level=3] [ref=e258]:
+            - button "Our Company" [expanded]
+          - list [ref=e259]:
+            - listitem [ref=e260]:
+              - link "Our Product Lines" [ref=e261] [cursor=pointer]:
+                - /url: /our-products
+            - listitem [ref=e262]:
+              - link "Find Products Near You" [ref=e263] [cursor=pointer]:
+                - /url: /wheretobuy
+            - listitem [ref=e264]:
+              - link "Visit Us" [ref=e265] [cursor=pointer]:
+                - /url: /visit
+            - listitem [ref=e266]:
+              - link "Jobs & Careers" [ref=e267] [cursor=pointer]:
+                - /url: /jobs
+            - listitem [ref=e268]:
+              - link "Our History" [ref=e269] [cursor=pointer]:
+                - /url: /history
+            - listitem [ref=e270]:
+              - link "Our Impact" [ref=e271] [cursor=pointer]:
+                - /url: /impact
+            - listitem [ref=e272]:
+              - link "Bake For Good (School Program)" [ref=e273] [cursor=pointer]:
+                - /url: /learn/bakeforgood
+            - listitem [ref=e274]:
+              - link "Newsroom" [ref=e275] [cursor=pointer]:
+                - /url: /newsroom
+            - listitem [ref=e276]:
+              - link "Contact Us" [ref=e277] [cursor=pointer]:
+                - /url: /contact-us
+      - generic [ref=e279]:
+        - paragraph [ref=e280]: Copyright © 2026 King Arthur Baking Company, Inc. All rights reserved.
+        - navigation "Footer - Legal" [ref=e281]:
+          - list [ref=e282]:
+            - listitem [ref=e283]:
+              - link "Supply Chain Disclosure" [ref=e284] [cursor=pointer]:
+                - /url: /policies/supply-chain-disclosure
+            - listitem [ref=e285]:
+              - link "Accessibility" [ref=e286] [cursor=pointer]:
+                - /url: /policies/accessibility
+            - listitem [ref=e287]:
+              - link "Privacy Policy" [ref=e288] [cursor=pointer]:
+                - /url: /policies/privacy-policy
+            - listitem [ref=e289]:
+              - link "Terms of Use" [ref=e290] [cursor=pointer]:
+                - /url: /policies/terms-of-use
+            - listitem [ref=e291]:
+              - link "Do Not Sell My Information" [ref=e292] [cursor=pointer]:
+                - /url: /policies/privacy/california#do-not-sell
+            - listitem [ref=e293]:
+              - link "My Privacy Choices" [ref=e294] [cursor=pointer]:
+                - /url: "#osano-cm"
+    - dialog "My Account" [ref=e295]:
+      - generic [ref=e296]:
+        - heading "My Account" [level=3] [ref=e297]
+        - button "Close Window" [ref=e298] [cursor=pointer]:
+          - generic [ref=e299]: Close
+      - generic [ref=e300]:
+        - generic [ref=e301]:
+          - heading "Welcome!" [level=4] [ref=e302]
+          - paragraph
+          - generic [ref=e303]:
+            - link "Sign In" [ref=e304] [cursor=pointer]:
+              - /url: https://login.kingarthurbaking.com/authorize?client_id=FXBY7K1Hzpxa8q3wHbRVgfCyCi26cop7&redirect_uri=https%3A%2F%2Fwww.kingarthurbaking.com&response_type=code&state=cmVkaXJlY3Q9aHR0cHM6Ly93d3cua2luZ2FydGh1cmJha2luZy5jb20vcmVjaXBlcy9iYW5vZmZlZS1waWUtcmVjaXBl
+            - link "Sign Up" [ref=e305] [cursor=pointer]:
+              - /url: https://login.kingarthurbaking.com/authorize?client_id=FXBY7K1Hzpxa8q3wHbRVgfCyCi26cop7&redirect_uri=https%3A%2F%2Fwww.kingarthurbaking.com&response_type=code&state=cmVkaXJlY3Q9aHR0cHM6Ly93d3cua2luZ2FydGh1cmJha2luZy5jb20vcmVjaXBlcy9iYW5vZmZlZS1waWUtcmVjaXBl&screen_hint=signup
+        - generic [ref=e306]:
+          - link "Account Overview Easy access to your account details." [ref=e308] [cursor=pointer]:
+            - /url: https://shop.kingarthurbaking.com/account
+            - generic [ref=e309]: Account Overview
+            - img [ref=e311]
+            - generic [ref=e319]: Easy access to your account details.
+          - link "Order History View your previous orders." [ref=e321] [cursor=pointer]:
+            - /url: /account/orders
+            - generic [ref=e322]: Order History
+            - img [ref=e324]
+            - generic [ref=e326]: View your previous orders.
+          - link "Recipe Box View or print your saved recipes." [ref=e328] [cursor=pointer]:
+            - /url: /recipebox
+            - generic [ref=e329]: Recipe Box
+            - img [ref=e331]
+            - generic [ref=e333]: View or print your saved recipes.
+          - link "Wishlist View or share your favorite products." [ref=e335] [cursor=pointer]:
+            - /url: https://shop.kingarthurbaking.com/pages/swym-wishlist
+            - generic [ref=e336]: Wishlist
+            - img [ref=e338]
+            - generic [ref=e340]: View or share your favorite products.
+          - link "Baker's Rewards View and redeem your loyalty points." [ref=e342] [cursor=pointer]:
+            - /url: https://shop.kingarthurbaking.com/rewards-dashboard
+            - generic [ref=e343]: Baker's Rewards
+            - img [ref=e345]
+            - generic [ref=e347]: View and redeem your loyalty points.
+          - link "My Classes Easy access to your On-Demand classes." [ref=e349] [cursor=pointer]:
+            - /url: https://shop.kingarthurbaking.com/account/my-classes
+            - generic [ref=e350]: My Classes
+            - img [ref=e352]
+            - generic [ref=e355]: Easy access to your On-Demand classes.
+        - link "Sign Out" [ref=e357] [cursor=pointer]:
+          - /url: https://login.kingarthurbaking.com/v2/logout?client_id=FXBY7K1Hzpxa8q3wHbRVgfCyCi26cop7&returnTo=https%3A%2F%2Fshop.kingarthurbaking.com%2Flogin.php%3Faction%3Dlogout
+      - list [ref=e360]:
+        - listitem [ref=e361]:
+          - link "Baking School Login" [ref=e362] [cursor=pointer]:
+            - /url: https://classes.kingarthurbaking.com/Login.aspx
+        - listitem [ref=e363]:
+          - link "Gift Card Balance Lookup" [ref=e364] [cursor=pointer]:
+            - /url: https://shop.kingarthurbaking.com/giftcertificates.php?action=balance
+  - button "Open chat and instant answers" [ref=e365]
